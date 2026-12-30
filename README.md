@@ -1,12 +1,16 @@
-# How do you make something out of nothing?
+# How do you make something *new* out of nothing?
 
 One-bit eye · Liquid Wood Labs
 
-Fold a sheet of paper, then open it again. Where did the crease come from?
+Fold a blank sheet of paper in half, then open it again. The crease is new to the sheet. The ability to hold a crease was there all along.
 
-There was paper before the fold. There was no crease. The fold supplied the work, and the paper kept a trace. If the sheet sprang back perfectly, we could still have made a fold without making a lasting mark.
+Now fold the sheet along the same line. That fold is a new event. Is it a new structure? What if you follow someone else’s folding instructions and make a shape you’ve never seen before?
 
-That is enough for an experiment here. A first boundary, a first memory or a first point of view can each be the whole subject.
+## What counts as new?
+
+Something can be new to an observer, new in the history of a system, or new in what the system can do. Each claim needs its own evidence.
+
+The hardest question here is whether a system can produce a possibility that was itself absent at the start. If a rule specifies every step in advance, how would we tell whether the result was already there in the rule?
 
 ## What counts as nothing?
 
