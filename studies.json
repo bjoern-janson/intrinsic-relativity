@@ -111,6 +111,16 @@
       "assumptions": "Fixed gestures, reliable directed delays and solicited binary replies. Serial adaptive requests or one fixed request launched per tick.",
       "result": "B and C answer in 6 and 8 ticks. Correction takes 18 and 16 serially or 8 and 9 with overlap. Equalizing menus removes this reversal.",
       "limit": "The ordering depends on the interface and schedule. Round trips alone need not reveal one-way delay. No location of experience is inferred."
+    },
+    {
+      "id": "11",
+      "document": "preparation/README.md",
+      "run": "preparation/run.py",
+      "test": "test_preparation.py",
+      "results": "preparation/results.json",
+      "assumptions": "NumPy, 16 seeded permutation worlds, two commands, three moves, full state observations and frozen models at evaluation.",
+      "result": "At sparse coverage table search solves 541/875 versus 432 for learned search. At high coverage the table, learned search and student solve 875/875. Replanning rescues 181 disturbed trials at high coverage.",
+      "limit": "Exploratory finite simulation. Synthetic training includes predicted goals. Work counts are not measured energy or timing."
     }
   ]
 }

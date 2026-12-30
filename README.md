@@ -27,7 +27,7 @@ Both readers know the rule. They want to recover the last input after the machin
 
 The machine responded differently to the two possible inputs in either starting state. What changed between readers was access to history. An observer can miss a distinction the machine is sensitive to.
 
-Run the example and the full test suite from the repository root with Python 3.10+ and no dependencies.
+Run from the repository root with Python 3.10+. Studies 00–10 use the standard library. Study 11 requires NumPy and its tests skip when NumPy is absent.
 
 ```sh
 python3 example.py
@@ -78,7 +78,13 @@ Run `python3 boundary.py` to reproduce the comparison.
 
 [Timed policies](distance.py) · [Results](distance.json) · [Tests](test_distance.py)
 
-## Eleven studies
+## Can practice move planning into a single response?
+
+[Study 11](preparation/README.md) trains a policy on routes imagined by a learned simulator. With near-complete transition coverage, it matches a three-step search in one forward pass. With sparse experience a simple table beats both.
+
+[Experiment](preparation/run.py) · [Results](preparation/results.json) · [Tests](test_preparation.py)
+
+## Twelve studies
 
 | Study | Question | Result within the model |
 |---|---|---|
@@ -93,6 +99,7 @@ Run `python3 boundary.py` to reproduce the comparison.
 | [08 · Theseus](THESEUS.md) | Can a history single out one successor? | An exchange symmetry forbids a unique invariant choice. Local and joint feedback tests disagree during division. |
 | [09 · Waking up](WAKING.md) | What can memory certify? | A finite reversible reader eventually loses a guaranteed activity signal. Fresh carriers inherit it exactly while it lasts. |
 | [10 · Distance](DISTANCE.md) | Does faster contact imply faster correction? | Serial and overlapping questions rank the same two partners differently. Reversing all links preserves every round-trip time. |
+| [11 · Preparation](preparation/README.md) | Can internal rehearsal substitute for acting? | With 511/512 transitions seen, planning, rehearsal and table search all solve 875 externally unseen goals. A surprise can still require replanning. |
 
 ## Where the evidence ends
 
