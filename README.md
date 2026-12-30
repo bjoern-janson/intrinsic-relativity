@@ -1,6 +1,6 @@
 # Intrinsic Relativity
 
-Liquid Wood Labs · [Research framework](FRAMEWORK.md) · [Study index (JSON)](studies.json)
+Liquid Wood Labs · [Research framework](FRAMEWORK.md) · [Evidence and attribution](EVIDENCE.md) · [Study index (JSON)](studies.json)
 
 **If every physical interaction has an experiential aspect, what makes some interactions belong to the same point of view?**
 
@@ -9,6 +9,8 @@ Imagine a computer running a universe in which another computer runs a second un
 **Intrinsic** names a hypothesis. We call the experiential aspect of physical interaction *witnessing*. A *witness* would be a distinct, unified perspective. Whether witnessing requires a witness is open.
 
 **Relative** names a question we can test. Which distinctions survive a change in what an observer can access? Here an observer can be as simple as a readout function. No experience is attributed to it by the code.
+
+The studies test which distinctions a reader can recover. None measures subjective experience. The [evidence guide](EVIDENCE.md) lists assumptions, possible counterexamples and earlier work.
 
 ## One machine, two readers
 
@@ -80,9 +82,9 @@ Run `python3 boundary.py` to reproduce the comparison.
 
 ## Can practice move planning into a single response?
 
-[Study 11](preparation/README.md) trains a policy on routes imagined by a learned simulator. With near-complete transition coverage, it matches a three-step search in one forward pass. With sparse experience a simple table beats both.
+[Study 11](preparation/README.md) trains a policy on routes imagined by a learned simulator. On 64 additional worlds at high coverage, the student solved 3,601 of 3,651 tasks absent from external practice. In a separate comparison, students solved 3,601 of 3,612 tasks when given the corresponding synthetic lesson and just **one** when trained on the opposite half. The student copied every included label, including mistakes.
 
-[Experiment](preparation/run.py) · [Results](preparation/results.json) · [Tests](test_preparation.py)
+[Replication and rehearsal test](preparation/AUDIT.md) · [Experiment](preparation/run.py) · [Original results](preparation/results.json) · [Tests](test_preparation.py)
 
 ## Twelve studies
 
@@ -91,7 +93,7 @@ Run `python3 boundary.py` to reproduce the comparison.
 | [00 · One substrate](SOUP.md) | Does calling experience an activity add information? | On a singleton, a property and a self-relation translate losslessly. Their interpretation remains open. |
 | [01 · A difference](EYE.md) | What can one bit tell us? | Two of four binary rules respond to the input. Reading the bit requires knowing the convention. |
 | [02 · A chain of hosts](HOSTS.md) | Can a simulator infer a base reality? | An unfinished finite path admits a base, an infinite extension or a loop when unseen links are unrestricted. |
-| [03 · The first response](GENESIS.md) | How little structure can sustain a new response? | Three internal states suffice and are necessary under the stated guarantee. |
+| [03 · The first response](GENESIS.md) | How little structure can sustain a new response? | Three states are necessary and sufficient for sensitivity on every continuation after onset. |
 | [04 · Leaf and tree](BOUNDARY.md) | Can a part and its whole both qualify? | Among 262,144 rules with identical passive histories, 768 gain exactly one reciprocal pair from zero while retaining feedback across the whole. |
 | [05 · Delayed observation](DELAYED.md) | When is a missed boundary recoverable? | Exact fixed and adaptive costs at three bits. A family with identical delayed maps and different feedback pairs from four bits onward. |
 | [06 · Reversible frames](FRAMES.md) | What makes a part the same part a tick later? | One displayed rule admits every cycle partition. Resolving even the single-cycle question costs as much as full calibration in this family. |
@@ -99,7 +101,7 @@ Run `python3 boundary.py` to reproduce the comparison.
 | [08 · Theseus](THESEUS.md) | Can a history single out one successor? | An exchange symmetry forbids a unique invariant choice. Local and joint feedback tests disagree during division. |
 | [09 · Waking up](WAKING.md) | What can memory certify? | A finite reversible reader eventually loses a guaranteed activity signal. Fresh carriers inherit it exactly while it lasts. |
 | [10 · Distance](DISTANCE.md) | Does faster contact imply faster correction? | Serial and overlapping questions rank the same two partners differently. Reversing all links preserves every round-trip time. |
-| [11 · Preparation](preparation/README.md) | Can internal rehearsal substitute for acting? | With 511/512 transitions seen, planning, rehearsal and table search all solve 875 externally unseen goals. A surprise can still require replanning. |
+| [11 · Preparation](preparation/README.md) | Can internal rehearsal substitute for acting? | Rehearsed routes transfer well to action. The student rarely solved goals omitted from rehearsal. Table search remained competitive. |
 
 ## Where the evidence ends
 

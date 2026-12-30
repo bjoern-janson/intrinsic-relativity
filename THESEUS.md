@@ -1,5 +1,7 @@
 # 08 · Theseus
 
+[Evidence, limits and prior work](EVIDENCE.md)
+
 **Can one history have two equally continuous successors?** In this model,
 yes under several precise tests. An exact symmetry prevents any deterministic
 rule that respects physical renaming from picking just one of them.

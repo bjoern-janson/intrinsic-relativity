@@ -1,0 +1,86 @@
+# Evidence and attribution
+
+[Study index](README.md) · [Assumptions and limits](studies.json) · [Study 11 replication](preparation/AUDIT.md)
+
+This is a collection of finite examples, proofs and simulations. The claims
+below describe what is checked here. Historical priority remains unassessed.
+The references are selected comparisons, not a systematic literature review.
+
+## Which results could fail?
+
+| Studies | Claim under test | What would overturn or narrow it? |
+|---|---|---|
+| [00](SOUP.md)–[02](HOSTS.md) | Translation on a singleton, binary decoding, consistent extensions of open records | Show incompatible assignments under the stated rules. Host resource limits would change the problem. |
+| [03](GENESIS.md) | Three states for uninterrupted sensitivity after onset on **every** continuation | A two-state rule meeting that guarantee. Repeated recovery after interruptions is a weaker requirement. |
+| [04](BOUNDARY.md)–[05](DELAYED.md) | Local feedback census, fixed versus adaptive probe costs and a higher-dimensional obstruction | A four-probe fixed decoder or a two-probe adaptive decoder under the formation promise, or a later map separating the constructed pair choices. |
+| [06](FRAMES.md) | Distinct physical cycle partitions with identical displayed dynamics | A display-only distinction inside the family, or a cheaper calibration scheme using the specified instruments. |
+| [07](MIRROR.md) | Equal-time choices recover a partition. Shared inputs can hide crossed wiring. | A separating shared input from equal starts. Independently disturbing one ring adds an instrument. |
+| [08](THESEUS.md) | No deterministic, renaming-invariant choice of one heir in the symmetric history | A unique choice fixed by the branch exchange. Naming a preferred branch breaks symmetry. |
+| [09](WAKING.md) | Message and activity bounds for a finite reader | More distinct messages with zero errors at the same horizon and state budget. An external clock changes the record. |
+| [10](DISTANCE.md) | Serial and overlapping request schedules reverse the ranking in a constructed example | A shorter permitted strategy. Equalizing the question menus already removes the reversal. |
+| [11](preparation/README.md) | Empirical scores from a specified finite training procedure | Reproduction failure on the specified setup, or sensitivity to other seeds and lesson splits. The latter is observed in the [extension](preparation/AUDIT.md). |
+
+A proof for all sizes and a test at a handful of sizes carry different
+weight. The all-size arguments in 05, 06 and 09 are in their documents.
+The code checks instances. Study 11 reports counts from sampled worlds.
+The 64-world extension is a follow-up by the same project using the same
+generator. It is neither independent peer review nor a preregistered study.
+
+## Where the ideas come from
+
+**00–03.** The [framework](FRAMEWORK.md#intellectual-neighbors) separates
+the philosophical premise from the elementary decoder criterion. If two
+histories have the same record, any function of that record returns the
+same answer. The early studies illustrate this fact. They supply no
+experimental test for the existence of experience.
+
+**04–07.** [Study 05](DELAYED.md#relation-to-previous-work) cites Boolean
+interaction graphs and causal undersampling. Lee and Yannakakis,
+[Testing Finite-State Machines](https://doi.org/10.1109/12.272431) (1994),
+give context for distinguishing states by experiments. Here the unknown
+in 05 is a rule's feedback pair, and every trial resets. [Study 06](FRAMES.md#prior-work-and-verification)
+credits prior work on isomorphic Boolean networks and separating systems.
+The specific objects to check here are the restricted probe costs and the
+weight-preserving construction. Study 07 uses reachability in a finite
+controlled graph with state recognition supplied.
+
+**08.** See Parfit's [Personal Identity](https://www.jstor.org/stable/2184309)
+(1971) and the [overview of fission](https://plato.stanford.edu/entries/identity-personal/).
+Deterministic selection in a symmetric setting has a mathematical parallel
+in [anonymous leader election](https://arxiv.org/abs/1604.05023). Our
+selector sees the entire history. The calculation compares joint and
+individual interventions on a two-input merge. It cannot settle whether
+there is one experiencing subject.
+
+**09.** The proof uses elementary permutation cycles and disjoint decoder
+records. Bennett's [Logical Reversibility of Computation](https://ieeexplore.ieee.org/document/5391327)
+(1973) gives context for preserving information during computation. Our
+hidden-phase example is a finite marker, with no thermodynamic claim.
+
+**10.** [RFC 2681](https://www.rfc-editor.org/rfc/rfc2681.html#section-1.1)
+discusses directional asymmetry in round-trip measurement. [Study 10](DISTANCE.md)
+links the exact MATRIX snapshot used for the distinction between pairwise
+and joint correction. Here we vary the request schedule and the question menu.
+
+**11.** Sutton's [Dyna](https://doi.org/10.1145/122344.122377) (1991)
+connects learning and planning through a model. Rusu et al.,
+[Policy Distillation](https://arxiv.org/abs/1511.06295), transfer behavior
+from a teacher to a student. Anthony, Tian and Barber's
+[Expert Iteration](https://proceedings.neurips.cc/paper/2017/hash/d8e1344e27a5b08cdfd5d027d9b8d6de-Abstract.html)
+(2017) trains a policy on search decisions and uses it to improve search.
+Our experiment runs one round of exhaustive three-step search followed by
+supervised fitting to hard labels. It does not implement that iterative
+algorithm. The question here is what survives when the student's own
+lesson for the tested pair is removed along with half the other lessons.
+
+## Interpretation
+
+An internal value trace is an observation available to a modelled reader.
+It is not a measurement of subjective experience. Identical traces are
+compatible with multiple accounts of persistence. A successful prediction
+does not by itself establish contact with another person. A network call
+counts an operation and says little about biological preparation time.
+
+The accompanying interpretations of flow, brain interfaces and simulated
+worlds motivated questions. No human, animal or brain recording appears in
+these studies. No model result establishes universal witnessing.

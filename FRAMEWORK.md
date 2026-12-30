@@ -1,5 +1,7 @@
 # From one physical reality to many perspectives
 
+[Evidence, limits and prior work](EVIDENCE.md)
+
 [Intrinsic Relativity](README.md) · [Studies](studies.json)
 
 ## The proposal

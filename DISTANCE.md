@@ -1,5 +1,7 @@
 # 10 · Who is closer?
 
+[Evidence, limits and prior work](EVIDENCE.md)
+
 Two partners are within arm's reach in a shared simulation. One can
 answer you sooner. Which one's touch can you reliably reconstruct first?
 

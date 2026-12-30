@@ -5,15 +5,33 @@ it acts? We separate three stages in a toy navigation task. Predict each
 move's consequence, search those predictions, then train a new network on
 the resulting plans. The last stage moves computation into training.
 
-**Result.** With extensive coverage, the new network picked the same plan
+**[Follow-up on 64 additional worlds](AUDIT.md).** The student scored
+3,601/3,651 with extensive practice. A separate paired test found a sharp
+distinction between tasks missing from external practice and tasks missing
+from the student's own synthetic training. Students copied every included
+label and solved just 1/3,612 omitted tasks at the higher budget. These
+counts measure different training conditions. All tables below retain
+the original 16-world results.
+
+**Original result.** With extensive coverage, the new network picked the same plan
 as the search on all 1,588 reachable tasks. With sparse coverage, simply
 refusing to plan through unobserved transitions helped more than guessing
 what they did. A table matched that cautious strategy at both budgets.
 
+## Prior work
+
+The use of a learned simulator follows the idea behind Sutton’s
+[Dyna](https://doi.org/10.1145/122344.122377). Training on another
+policy’s outputs is related to [policy distillation](https://arxiv.org/abs/1511.06295).
+[Expert Iteration](https://arxiv.org/abs/1705.08439) also uses search to
+teach a policy. Here we fit the student once, with a single label per
+predicted reachable pair. We do not feed it back into search. The
+[attribution guide](../EVIDENCE.md) explains the scope of the comparison.
+
 ## What was hidden
 
 Each of 16 seeded worlds has 16 anonymous sites. Each of two commands
-applies a different randomly drawn permutation. From a given start, reach
+applies an independently drawn permutation. From a given start, reach
 a requested destination in exactly three moves. There are eight possible
 command strings. The learner sees labelled states during practice and
 knows the action and state alphabets. It never gets a transition matrix.
@@ -80,7 +98,7 @@ In the sparse case the model gets only 4 of 93 unseen edges right.
 At the larger budget it guesses the sole unseen edge correctly. The worlds
 are nearly memorized. Neither outcome supports a general neural advantage.
 
-## What remains to learn after motion starts?
+## What can feedback correct after motion starts?
 
 Invert the planner's first command without warning. Compare continuing its
 chosen suffix with observing the resulting state and planning the last

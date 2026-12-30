@@ -1,5 +1,7 @@
 # 09 · Waking up
 
+[Evidence, limits and prior work](EVIDENCE.md)
+
 Suppose I leave a message for whoever wakes up. Can they tell whether I
 was running in the meantime? Can they tell whether the machine reading
 the message is the same one that wrote it?
