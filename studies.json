@@ -134,6 +134,16 @@
         "result": "Larger budget, full student 3601/3651. In a separate paired test students solved 3601/3612 included and 1/3612 omitted tasks.",
         "limit": "Other training examples vary with the split. Correct labels and teacher errors both transfer."
       }
+    },
+    {
+      "id": "12",
+      "document": "MORAL.md",
+      "run": "moral.py",
+      "test": "test_moral.py",
+      "results": "moral.json",
+      "assumptions": "Reset, deterministic transfers, eight independently set cues and known efficacy. 259 specified mechanisms.",
+      "result": "258 behaviors. Worst case 10 fixed or 9 adaptive offers. Direct and mediated history agree externally.",
+      "limit": "No learned motives. All 28 two-cue conjunctions fool both minimal plans."
     }
   ],
   "evidence": "EVIDENCE.md",

@@ -184,7 +184,7 @@ For the [four-bit hidden family](DELAYED.md),
 every pair survives every allowed delayed map. No member is common to all
 six pairs. The guarantee depends on the family and the available writes.
 
-## How the twelve studies fit
+## How the thirteen studies fit
 
 | Study | Question or stress test | What is supplied or withheld |
 |---|---|---|
@@ -200,6 +200,7 @@ six pairs. The guarantee depends on the family and the available writes.
 | [09](WAKING.md) | Did the carrier persist? | Internal values omit the carrier labels available to the auditor. |
 | [10](DISTANCE.md) | When is correction guaranteed? | The ranking reversal requires unequal question menus and depends on scheduling. |
 | [11](preparation/AUDIT.md) | What does a successful response establish? | An empirical stress test. Removing synthetic lessons changes performance. No exact equivalence theorem follows. |
+| [12](MORAL.md) | Does costly help reveal a mechanism? | Two distinct causal paths agree on every external offer. A selective register intervention separates them. |
 
 ## Scope and reproduction
 

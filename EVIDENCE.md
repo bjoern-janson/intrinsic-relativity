@@ -8,7 +8,7 @@ The references are selected comparisons, not a systematic literature review.
 
 ## Which results could fail?
 
-The [common framework](IDENTIFIABILITY.md) connects the twelve studies. The
+The [common framework](IDENTIFIABILITY.md) connects the thirteen studies. The
 two-probe guarantee would fail if any compatible A@2, A@3 record allowed
 all three pairs, or lose minimality if any one allowed probe always
 certified a member. The separate-reader claim would fail if a third
@@ -27,6 +27,7 @@ complement could be answered from either endpoint alone. See the
 | [09](WAKING.md) | Message and activity bounds for a finite reader | More distinct messages with zero errors at the same horizon and state budget. An external clock changes the record. |
 | [10](DISTANCE.md) | Serial and overlapping request schedules reverse the ranking in a constructed example | A shorter permitted strategy. Equalizing the question menus already removes the reversal. |
 | [11](preparation/README.md) | Empirical scores from a specified finite training procedure | Reproduction failure on the specified setup, or sensitivity to other seeds and lesson splits. The latter is observed in the [extension](preparation/AUDIT.md). |
+| [12](MORAL.md) | Exact trial costs for 258 behaviors | A shorter separating plan or a collision across classes defeats the bound. Two-cue conjunctions defeat generalization beyond the family. |
 
 A proof for all sizes and a test at a handful of sizes carry different
 weight. The all-size arguments in 05, 06 and 09 are in their documents.
@@ -80,6 +81,8 @@ Our experiment runs one round of exhaustive three-step search followed by
 supervised fitting to hard labels. It does not implement that iterative
 algorithm. The question here is what survives when the student's own
 lesson for the tested pair is removed along with half the other lessons.
+
+**12.** [Skalse et al.](https://arxiv.org/abs/2203.07475) study partial identification of rewards from behavior. Here the unknown is a decision rule or its causal implementation. The finite family and trial counts are local to this study.
 
 ## Interpretation
 

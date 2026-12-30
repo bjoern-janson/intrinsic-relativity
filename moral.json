@@ -1,0 +1,93 @@
+{
+  "cues": [
+    "ancestry",
+    "goal",
+    "resemblance",
+    "communication",
+    "dependence",
+    "history",
+    "reciprocity",
+    "audience"
+  ],
+  "models": 259,
+  "offers": 512,
+  "external_classes": 258,
+  "class_sizes": {
+    "1": 257,
+    "2": 1
+  },
+  "matches_after_each_observation": {
+    "partner": 258,
+    "history_only": 131,
+    "stranger": 129,
+    "ineffective": 129,
+    "all_except_history": 2
+  },
+  "survivors": [
+    32,
+    "boundary"
+  ],
+  "fixed_plan": [
+    [
+      0,
+      true
+    ],
+    [
+      1,
+      true
+    ],
+    [
+      2,
+      true
+    ],
+    [
+      4,
+      true
+    ],
+    [
+      8,
+      true
+    ],
+    [
+      16,
+      true
+    ],
+    [
+      32,
+      true
+    ],
+    [
+      64,
+      true
+    ],
+    [
+      128,
+      true
+    ],
+    [
+      0,
+      false
+    ]
+  ],
+  "forced_difference_set_sizes": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    256
+  ],
+  "adaptive_depths_by_class": {
+    "9": 256,
+    "2": 2
+  },
+  "clamp_off_at_history": {
+    "32": true,
+    "boundary": false
+  },
+  "conjunctions_decoded_as_never": 28
+}
