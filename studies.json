@@ -51,6 +51,17 @@
       "assumptions": "Named binary coordinates, fixed synchronous updates, single-bit flips at specified baselines, endpoint observations at a chosen delay.",
       "result": "Of 262144 rules with the same passive path, 768 gain exactly one reciprocal pair from zero while the triple stays strongly connected. At two ticks only 48 retain both the same pair and the triple.",
       "limit": "The selected feedback groups can overlap and change with sampling. Feedback and autonomy disagree. Neither measures subjective unity."
+    },
+    {
+      "id": "05",
+      "document": "DELAYED.md",
+      "run": "delayed.py",
+      "construction": "hidden.py",
+      "certificate": "plan.json",
+      "test": "test_delayed.py",
+      "assumptions": "Fixed deterministic Boolean rule, strongly connected baseline graphs, zero then one reciprocal pair. Reset and flip one bit at the fixed point. Read a full endpoint at any integer delay of at least two.",
+      "result": "Three bits require exactly five fixed or three adaptive probes. From four bits on, different pairs can agree on every delayed map. Timed writes recover the graph for the constructed family.",
+      "limit": "The costs require the stated formation promise. Timed writes assume extra access. No conclusion about subjective unity follows."
     }
   ]
 }

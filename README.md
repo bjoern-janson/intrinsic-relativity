@@ -42,7 +42,13 @@ python3 -m unittest -v
 
 Run `python3 boundary.py` to reproduce the comparison.
 
-## Five studies
+## Can you recover a boundary you never saw?
+
+[Study 05](DELAYED.md) asks what happens when an instrument misses the first tick. Within the 768 three-bit rules from Study 04, an adaptive reader needs exactly three trials to recover the original feedback pair. A fixed plan needs five. At four bits, six different pairs can produce identical observations at **every later delay**, even from every possible initial state. A timed write makes the hidden pair recoverable in that construction.
+
+[Decision tree](plan.json) · [Probe search](delayed.py) · [Hidden pairs](hidden.py) · [Verification](test_delayed.py)
+
+## Six studies
 
 | Study | Question | Result within the model |
 |---|---|---|
@@ -51,6 +57,7 @@ Run `python3 boundary.py` to reproduce the comparison.
 | [02 · A chain of hosts](HOSTS.md) | Can a simulator infer a base reality? | An unfinished finite path admits a base, an infinite extension or a loop when unseen links are unrestricted. |
 | [03 · The first response](GENESIS.md) | How little structure can sustain a new response? | Three internal states suffice and are necessary under the stated guarantee. |
 | [04 · Leaf and tree](BOUNDARY.md) | Can a part and its whole both qualify? | Among 262,144 rules with identical passive histories, 768 gain exactly one reciprocal pair from zero while retaining feedback across the whole. |
+| [05 · Delayed observation](DELAYED.md) | When is a missed boundary recoverable? | Exact fixed and adaptive costs at three bits. A family with identical delayed maps and different feedback pairs from four bits onward. |
 
 ## Where the evidence ends
 

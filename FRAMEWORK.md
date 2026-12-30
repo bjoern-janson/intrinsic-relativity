@@ -55,6 +55,12 @@ Consider two candidate principles. One accepts every group with internal feedbac
 
 Both principles also need a choice of observation delay. With the full dynamics held fixed, the example yields three different pairs across three delays. A proposal for an intrinsic witness boundary must justify its preferred scale or explain how it combines evidence across scales.
 
+## Is a missing boundary gone or hidden?
+
+[Study 05](DELAYED.md) separates three claims. A pair can be absent from a delayed response graph, inferable from a collection of delayed experiments, or impossible to recover without a different intervention. All three are relative to a target, a class of possible mechanisms and a specified instrument.
+
+For the three-bit promise, no original pair appears at every delay, yet every original pair is identifiable. In the larger construction any rule for counting units that depends on which coordinates form the pair needs more evidence than the entire collection of delayed maps can provide. This limits a reader's ability to locate a proposed unit. It leaves the experiential interpretation undecided.
+
 ## Intellectual neighbors
 
 - [Whitehead’s process philosophy](https://plato.stanford.edu/entries/whitehead/) offers a precedent for treating elementary events as experiential.
