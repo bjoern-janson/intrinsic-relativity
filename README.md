@@ -4,9 +4,11 @@ Liquid Wood Labs
 
 *What is the smallest change that could count as seeing?*
 
-Imagine a thermostat with a single contact. In the cold it closes. In the heat it opens. If we wire it the other way around, has it lost the ability to tell hot from cold?
+**[00 · One soup, one seeing](SOUP.md)** starts before the thermostat. If seeing is given, can we tell whether it is a property or an activity?
 
 ## 01 · A difference
+
+Imagine a thermostat with a single contact. In the cold it closes. In the heat it opens. If we wire it the other way around, has it lost the ability to tell hot from cold?
 
 Begin with one question. **Can changing the input change the response?**
 
@@ -53,7 +55,3 @@ python3 -m unittest -v
 ```
 
 [The experiment](eye.py) enumerates all four rules. [The tests](test_eye.py) also try every binary decoder and check that relabeling preserves sensitivity. These checks verify the logic of this model. They are not measurements of a physical thermostat.
-
-### Next question
-
-Can the input leave a difference after both trials return to the same conditions? Answering that requires adding time and deciding what can persist. We stop here before introducing either.
