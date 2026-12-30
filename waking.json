@@ -1,0 +1,110 @@
+{
+  "replacement": {
+    "ticks": 6,
+    "schedules": 64,
+    "histories": 16384,
+    "max_distinct_value_traces_per_start_and_input": 1
+  },
+  "capacity_histograms_by_horizon": {
+    "1": {
+      "reversible": [
+        1,
+        14,
+        9
+      ],
+      "irreversible": [
+        0,
+        100,
+        132
+      ]
+    },
+    "2": {
+      "reversible": [
+        10,
+        14,
+        0
+      ],
+      "irreversible": [
+        0,
+        220,
+        12
+      ]
+    },
+    "3": {
+      "reversible": [
+        18,
+        6,
+        0
+      ],
+      "irreversible": [
+        0,
+        220,
+        12
+      ]
+    },
+    "4": {
+      "reversible": [
+        24,
+        0,
+        0
+      ],
+      "irreversible": [
+        0,
+        220,
+        12
+      ]
+    },
+    "unbounded": {
+      "reversible": [
+        24,
+        0,
+        0
+      ],
+      "irreversible": [
+        0,
+        220,
+        12
+      ]
+    }
+  },
+  "bin_index": "maximum number of messages recoverable with the run flag",
+  "examples": {
+    "pulsed_swap": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "marker": [
+      2,
+      3,
+      2,
+      3
+    ],
+    "pulsed_swap_trace_from_zero": [
+      0,
+      2,
+      3,
+      1,
+      0
+    ],
+    "marker_reader": {
+      "0": [
+        0,
+        false
+      ],
+      "1": [
+        1,
+        false
+      ],
+      "2": [
+        0,
+        true
+      ],
+      "3": [
+        1,
+        true
+      ]
+    }
+  }
+}

@@ -91,6 +91,16 @@
       "assumptions": "Two binary roles, named physical sites, synchronous swaps, seven schedules and a deterministic memoryless merge.",
       "result": "Both symmetric descendants inherit all 32 early flips. Local feedback passes 8 of 16 histories and joint feedback passes all 16. No deterministic equivariant selector singles out one heir.",
       "limit": "Role grouping and interventions are supplied. Causal descent can branch. Subjective continuity is untested."
+    },
+    {
+      "id": "09",
+      "document": "WAKING.md",
+      "run": "waking.py",
+      "test": "test_waking.py",
+      "results": "waking.json",
+      "assumptions": "Exact handoffs without access to site identity. Separate memory test with N states, known rule, prepared code and zero versus 1 through H updates.",
+      "result": "All 64 replacement schedules match internally. Exact joint message and activity capacity is floor(N/(H+1)) for permutations and floor(N/2) for unrestricted maps.",
+      "limit": "An activity marker can transfer to a fresh carrier. It certifies neither uninterrupted operation nor subjective persistence."
     }
   ]
 }

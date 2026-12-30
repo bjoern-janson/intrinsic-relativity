@@ -66,7 +66,13 @@ Run `python3 boundary.py` to reproduce the comparison.
 
 [Seven worlds](theseus.py) · [Results](theseus.json) · [Tests](test_theseus.py)
 
-## Nine studies
+## Could I tell if I had been replaced?
+
+[Study 09](WAKING.md) puts the reader inside the machine. All 64 six-tick replacement schedules give it the same value history for each start and input. A prepared memory can still tell whether any updates ran. We calculate how much room that signal leaves for a personal message.
+
+[Internal reader](waking.py) · [Census](waking.json) · [Tests](test_waking.py)
+
+## Ten studies
 
 | Study | Question | Result within the model |
 |---|---|---|
@@ -79,6 +85,7 @@ Run `python3 boundary.py` to reproduce the comparison.
 | [06 · Reversible frames](FRAMES.md) | What makes a part the same part a tick later? | One displayed rule admits every cycle partition. Resolving even the single-cycle question costs as much as full calibration in this family. |
 | [07 · Mirror](MIRROR.md) | Can choices reveal a boundary without a body map? | Equal-time alternatives recover a clock split. Shared control can hide whether two parts affect each other. |
 | [08 · Theseus](THESEUS.md) | Can a history single out one successor? | An exchange symmetry forbids a unique invariant choice. Local and joint feedback tests disagree during division. |
+| [09 · Waking up](WAKING.md) | What can memory certify? | A finite reversible reader eventually loses a guaranteed activity signal. Fresh carriers inherit it exactly while it lasts. |
 
 ## Where the evidence ends
 
