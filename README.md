@@ -36,7 +36,13 @@ python3 -m unittest -v
 
 [Study 03](GENESIS.md) gives the proof and census. Of 729 three-state rules with a fixed start, eight gain permanent sensitivity after an insensitive start. Only four of those eight let a reader recover the latest input from the resulting state alone after onset.
 
-## Four studies
+## When does a leaf become a unit within a tree?
+
+[Study 04](BOUNDARY.md) tests whether the same system can sustain a smaller feedback loop inside a larger one. In one three-bit system, a pair gains internal feedback while the whole stays connected. The pair still depends on the third bit. Changing the observation delay selects a different pair.
+
+Run `python3 boundary.py` to reproduce the comparison.
+
+## Five studies
 
 | Study | Question | Result within the model |
 |---|---|---|
@@ -44,6 +50,7 @@ python3 -m unittest -v
 | [01 · A difference](EYE.md) | What can one bit tell us? | Two of four binary rules respond to the input. Reading the bit requires knowing the convention. |
 | [02 · A chain of hosts](HOSTS.md) | Can a simulator infer a base reality? | An unfinished finite path admits a base, an infinite extension or a loop when unseen links are unrestricted. |
 | [03 · The first response](GENESIS.md) | How little structure can sustain a new response? | Three internal states suffice and are necessary under the stated guarantee. |
+| [04 · Leaf and tree](BOUNDARY.md) | Can a part and its whole both qualify? | Among 262,144 rules with identical passive histories, 768 gain exactly one reciprocal pair from zero while retaining feedback across the whole. |
 
 ## Where the evidence ends
 

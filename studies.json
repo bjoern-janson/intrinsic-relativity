@@ -42,6 +42,15 @@
       "assumptions": "Fixed deterministic rule, binary probe, insensitive start, next state as the sole response.",
       "result": "Three states are necessary and sufficient for sustained sensitivity after onset. Four of eight minimal labelled solutions allow input recovery from the resulting state alone after onset.",
       "limit": "The rule already encodes the later ability. A passive host read has no effect on transitions."
+    },
+    {
+      "id": "04",
+      "document": "BOUNDARY.md",
+      "run": "boundary.py",
+      "test": "test_boundary.py",
+      "assumptions": "Named binary coordinates, fixed synchronous updates, single-bit flips at specified baselines, endpoint observations at a chosen delay.",
+      "result": "Of 262144 rules with the same passive path, 768 gain exactly one reciprocal pair from zero while the triple stays strongly connected. At two ticks only 48 retain both the same pair and the triple.",
+      "limit": "The selected feedback groups can overlap and change with sampling. Feedback and autonomy disagree. Neither measures subjective unity."
     }
   ]
 }

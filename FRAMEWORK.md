@@ -47,13 +47,13 @@ The original question was *How do you make something new out of nothing?* Any ex
 
 In [Study 03](GENESIS.md), the first response is new in the machine's history. The ability is already encoded in rows B and C before the machine reaches them. The open question is which sense of novelty, if any, describes the formation of a witness.
 
-## A test for a proposed way to count witnesses
+## What could make a part a unit?
 
-Suppose we observe a single bit through two names, x and its complement. Now compare two independently writable bits that happen to remain complementary throughout a recording. The same passive record fits both. A proposed count based on the number of named variables can double when we merely add an alias.
+[Study 04](BOUNDARY.md) starts with two names for one register and two independently writable registers. Their passive histories can agree forever. A write to one channel separates them under the stated interface. That intervention identifies a difference in storage. Equating it with a difference in experience would require another premise.
 
-A useful next study would hold the recording fixed and vary the allowed interventions. Can one value be changed while the other stays fixed? Under the stated model, that distinguishes independent storage from a second description of one register. The extra step from independent storage to independent experience would still need an argument.
+Consider two candidate principles. One accepts every group with internal feedback. The other requires such a group to determine its own next state as well. In the leaf example a pair qualifies under the first and fails under the second. Requiring exact autonomy would exclude every proper subgroup of a strongly connected whole at the same timescale. This matters if a leaf and its tree can both be units.
 
-This is a proposed test. The four existing studies do not count witnesses.
+Both principles also need a choice of observation delay. With the full dynamics held fixed, the example yields three different pairs across three delays. A proposal for an intrinsic witness boundary must justify its preferred scale or explain how it combines evidence across scales.
 
 ## Intellectual neighbors
 
