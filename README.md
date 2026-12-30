@@ -54,7 +54,13 @@ Run `python3 boundary.py` to reproduce the comparison.
 
 [Construction and calibration](frames.py) · [Census](frames.json) · [Tests](test_frames.py)
 
-## Seven studies
+## Can a system discover what it can change?
+
+[Study 07](MIRROR.md) gives a learner two buttons and scrambled names for whole states. It visits all 16 states and recovers a hidden clock split by comparing choices at equal elapsed time. In a second world, every possible button sequence fails to distinguish reciprocal feedback from a shared input.
+
+[Single-walk learner](mirror.py) · [Tests](test_mirror.py)
+
+## Eight studies
 
 | Study | Question | Result within the model |
 |---|---|---|
@@ -65,6 +71,7 @@ Run `python3 boundary.py` to reproduce the comparison.
 | [04 · Leaf and tree](BOUNDARY.md) | Can a part and its whole both qualify? | Among 262,144 rules with identical passive histories, 768 gain exactly one reciprocal pair from zero while retaining feedback across the whole. |
 | [05 · Delayed observation](DELAYED.md) | When is a missed boundary recoverable? | Exact fixed and adaptive costs at three bits. A family with identical delayed maps and different feedback pairs from four bits onward. |
 | [06 · Reversible frames](FRAMES.md) | What makes a part the same part a tick later? | One displayed rule admits every cycle partition. Resolving even the single-cycle question costs as much as full calibration in this family. |
+| [07 · Mirror](MIRROR.md) | Can choices reveal a boundary without a body map? | Equal-time alternatives recover a clock split. Shared control can hide whether two parts affect each other. |
 
 ## Where the evidence ends
 

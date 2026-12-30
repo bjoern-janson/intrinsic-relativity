@@ -72,6 +72,15 @@
       "assumptions": "Reversible Boolean dynamics, physical single-bit flips, unknown bijective display preserving Hamming weight and fixing each single-bit preparation from zero. Calibration costs refer to the constructed permutation family.",
       "result": "For n >= 3 every local cycle partition fits the same complete displayed complement map. Deciding single-cycle status takes n-1 individual flip trials or ceil(log2 n) distance vectors in the worst case.",
       "limit": "The physical coordinate structure is supplied. This is a local response graph, not a count of subjects or a demonstration of sustained circulation."
+    },
+    {
+      "id": "07",
+      "document": "MIRROR.md",
+      "run": "mirror.py",
+      "test": "test_mirror.py",
+      "assumptions": "Opaque stable state tokens, two repeatable moves, a clock for counting steps, finite reversible dynamics and memory.",
+      "result": "A single walk recovers two eight-state clock classes in the one-position world. Parallel and crossed twins agree under all shared commands from equal starts.",
+      "limit": "The choice interface is supplied. Reachable differences need not identify physical feedback or subjective unity."
     }
   ]
 }
