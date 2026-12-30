@@ -1,0 +1,496 @@
+{
+  "rules": 768,
+  "common_answers_2_3": [
+    {
+      "rules": 192,
+      "pairs": [
+        "AB",
+        "AC"
+      ],
+      "outputs": [
+        [
+          0,
+          7
+        ],
+        [
+          7
+        ]
+      ]
+    },
+    {
+      "rules": 576,
+      "pairs": [
+        "AB",
+        "AC",
+        "BC"
+      ],
+      "outputs": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      ]
+    }
+  ],
+  "common_classes_2_3_4": 1,
+  "single_probes": 195,
+  "best_single_coverage": 256,
+  "best_single_exact": 32,
+  "fixed_prefixes": [
+    {
+      "probes": [],
+      "exact": 0,
+      "one_member_only": 0,
+      "no_member": 768
+    },
+    {
+      "probes": [
+        "A@2"
+      ],
+      "exact": 0,
+      "one_member_only": 192,
+      "no_member": 576
+    },
+    {
+      "probes": [
+        "A@2",
+        "B@2"
+      ],
+      "exact": 384,
+      "one_member_only": 344,
+      "no_member": 40
+    },
+    {
+      "probes": [
+        "A@2",
+        "B@2",
+        "C@2"
+      ],
+      "exact": 696,
+      "one_member_only": 72,
+      "no_member": 0
+    },
+    {
+      "probes": [
+        "A@2",
+        "B@2",
+        "C@2",
+        "A@3"
+      ],
+      "exact": 752,
+      "one_member_only": 16,
+      "no_member": 0
+    },
+    {
+      "probes": [
+        "A@2",
+        "B@2",
+        "C@2",
+        "A@3",
+        "B@3"
+      ],
+      "exact": 768,
+      "one_member_only": 0,
+      "no_member": 0
+    }
+  ],
+  "first_probe": {
+    "000": {
+      "necessary": "A",
+      "possible": "ABC",
+      "excluded": "",
+      "pairs": [
+        "AB",
+        "AC"
+      ],
+      "rules": 64
+    },
+    "001": {
+      "necessary": "",
+      "possible": "ABC",
+      "excluded": "",
+      "pairs": [
+        "AB",
+        "AC",
+        "BC"
+      ],
+      "rules": 128
+    },
+    "010": {
+      "necessary": "",
+      "possible": "ABC",
+      "excluded": "",
+      "pairs": [
+        "AB",
+        "AC",
+        "BC"
+      ],
+      "rules": 96
+    },
+    "011": {
+      "necessary": "",
+      "possible": "ABC",
+      "excluded": "",
+      "pairs": [
+        "AB",
+        "AC",
+        "BC"
+      ],
+      "rules": 96
+    },
+    "100": {
+      "necessary": "",
+      "possible": "ABC",
+      "excluded": "",
+      "pairs": [
+        "AB",
+        "AC",
+        "BC"
+      ],
+      "rules": 96
+    },
+    "101": {
+      "necessary": "",
+      "possible": "ABC",
+      "excluded": "",
+      "pairs": [
+        "AB",
+        "AC",
+        "BC"
+      ],
+      "rules": 96
+    },
+    "110": {
+      "necessary": "",
+      "possible": "ABC",
+      "excluded": "",
+      "pairs": [
+        "AB",
+        "AC",
+        "BC"
+      ],
+      "rules": 64
+    },
+    "111": {
+      "necessary": "A",
+      "possible": "ABC",
+      "excluded": "",
+      "pairs": [
+        "AB",
+        "AC"
+      ],
+      "rules": 128
+    }
+  },
+  "short": {
+    "probes": [
+      "A@2",
+      "A@3"
+    ],
+    "exact": 32,
+    "one_member_only": 736,
+    "no_member": 0
+  },
+  "short_decoder": {
+    "000,111": {
+      "necessary": "A",
+      "possible": "ABC",
+      "excluded": "",
+      "pairs": [
+        "AB",
+        "AC"
+      ],
+      "rules": 64
+    },
+    "001,010": {
+      "necessary": "B",
+      "possible": "ABC",
+      "excluded": "",
+      "pairs": [
+        "AB",
+        "BC"
+      ],
+      "rules": 32
+    },
+    "001,011": {
+      "necessary": "B",
+      "possible": "ABC",
+      "excluded": "",
+      "pairs": [
+        "AB",
+        "BC"
+      ],
+      "rules": 32
+    },
+    "001,100": {
+      "necessary": "C",
+      "possible": "ABC",
+      "excluded": "",
+      "pairs": [
+        "AC",
+        "BC"
+      ],
+      "rules": 32
+    },
+    "001,101": {
+      "necessary": "C",
+      "possible": "ABC",
+      "excluded": "",
+      "pairs": [
+        "AC",
+        "BC"
+      ],
+      "rules": 32
+    },
+    "010,001": {
+      "necessary": "B",
+      "possible": "ABC",
+      "excluded": "",
+      "pairs": [
+        "AB",
+        "BC"
+      ],
+      "rules": 24
+    },
+    "010,011": {
+      "necessary": "B",
+      "possible": "ABC",
+      "excluded": "",
+      "pairs": [
+        "AB",
+        "BC"
+      ],
+      "rules": 24
+    },
+    "010,100": {
+      "necessary": "A",
+      "possible": "ABC",
+      "excluded": "",
+      "pairs": [
+        "AB",
+        "AC"
+      ],
+      "rules": 24
+    },
+    "010,110": {
+      "necessary": "A",
+      "possible": "ABC",
+      "excluded": "",
+      "pairs": [
+        "AB",
+        "AC"
+      ],
+      "rules": 24
+    },
+    "011,000": {
+      "necessary": "C",
+      "possible": "ABC",
+      "excluded": "",
+      "pairs": [
+        "AC",
+        "BC"
+      ],
+      "rules": 24
+    },
+    "011,001": {
+      "necessary": "B",
+      "possible": "ABC",
+      "excluded": "",
+      "pairs": [
+        "AB",
+        "BC"
+      ],
+      "rules": 16
+    },
+    "011,010": {
+      "necessary": "AC",
+      "possible": "AC",
+      "excluded": "B",
+      "pairs": [
+        "AC"
+      ],
+      "rules": 8
+    },
+    "011,100": {
+      "necessary": "C",
+      "possible": "ABC",
+      "excluded": "",
+      "pairs": [
+        "AC",
+        "BC"
+      ],
+      "rules": 24
+    },
+    "011,101": {
+      "necessary": "B",
+      "possible": "ABC",
+      "excluded": "",
+      "pairs": [
+        "AB",
+        "BC"
+      ],
+      "rules": 16
+    },
+    "011,110": {
+      "necessary": "AC",
+      "possible": "AC",
+      "excluded": "B",
+      "pairs": [
+        "AC"
+      ],
+      "rules": 8
+    },
+    "100,001": {
+      "necessary": "C",
+      "possible": "ABC",
+      "excluded": "",
+      "pairs": [
+        "AC",
+        "BC"
+      ],
+      "rules": 24
+    },
+    "100,010": {
+      "necessary": "A",
+      "possible": "ABC",
+      "excluded": "",
+      "pairs": [
+        "AB",
+        "AC"
+      ],
+      "rules": 24
+    },
+    "100,101": {
+      "necessary": "C",
+      "possible": "ABC",
+      "excluded": "",
+      "pairs": [
+        "AC",
+        "BC"
+      ],
+      "rules": 24
+    },
+    "100,110": {
+      "necessary": "A",
+      "possible": "ABC",
+      "excluded": "",
+      "pairs": [
+        "AB",
+        "AC"
+      ],
+      "rules": 24
+    },
+    "101,000": {
+      "necessary": "B",
+      "possible": "ABC",
+      "excluded": "",
+      "pairs": [
+        "AB",
+        "BC"
+      ],
+      "rules": 24
+    },
+    "101,001": {
+      "necessary": "C",
+      "possible": "ABC",
+      "excluded": "",
+      "pairs": [
+        "AC",
+        "BC"
+      ],
+      "rules": 16
+    },
+    "101,010": {
+      "necessary": "B",
+      "possible": "ABC",
+      "excluded": "",
+      "pairs": [
+        "AB",
+        "BC"
+      ],
+      "rules": 24
+    },
+    "101,011": {
+      "necessary": "C",
+      "possible": "ABC",
+      "excluded": "",
+      "pairs": [
+        "AC",
+        "BC"
+      ],
+      "rules": 16
+    },
+    "101,100": {
+      "necessary": "AB",
+      "possible": "AB",
+      "excluded": "C",
+      "pairs": [
+        "AB"
+      ],
+      "rules": 8
+    },
+    "101,110": {
+      "necessary": "AB",
+      "possible": "AB",
+      "excluded": "C",
+      "pairs": [
+        "AB"
+      ],
+      "rules": 8
+    },
+    "110,010": {
+      "necessary": "C",
+      "possible": "ABC",
+      "excluded": "",
+      "pairs": [
+        "AC",
+        "BC"
+      ],
+      "rules": 32
+    },
+    "110,100": {
+      "necessary": "B",
+      "possible": "ABC",
+      "excluded": "",
+      "pairs": [
+        "AB",
+        "BC"
+      ],
+      "rules": 32
+    },
+    "111,111": {
+      "necessary": "A",
+      "possible": "ABC",
+      "excluded": "",
+      "pairs": [
+        "AB",
+        "AC"
+      ],
+      "rules": 128
+    }
+  },
+  "distinct_probe_pairs": 18915,
+  "guaranteed_plans": 12,
+  "best_guaranteed_exact": {
+    "probes": [
+      "A@2",
+      "A@63"
+    ],
+    "exact": 50,
+    "one_member_only": 718,
+    "no_member": 0
+  }
+}

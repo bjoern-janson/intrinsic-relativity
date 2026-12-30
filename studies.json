@@ -136,5 +136,13 @@
       }
     }
   ],
-  "evidence": "EVIDENCE.md"
+  "evidence": "EVIDENCE.md",
+  "identifiability": {
+    "document": "IDENTIFIABILITY.md",
+    "run": "identifiability.py",
+    "test": "test_identifiability.py",
+    "results": "identification.json",
+    "scope": "Cross-study framework. Numerical results use Study 05, three-bit formation promise and reset access.",
+    "result": "Exactly two trials certify at least one member. Single readers at delays 2 and 3 after flipping A share one binary distinction up to complementation. Adding delay 4 as a separate reader leaves only constants."
+  }
 }

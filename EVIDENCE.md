@@ -8,6 +8,14 @@ The references are selected comparisons, not a systematic literature review.
 
 ## Which results could fail?
 
+The [common framework](IDENTIFIABILITY.md) connects the twelve studies. The
+two-probe guarantee would fail if any compatible A@2, A@3 record allowed
+all three pairs, or lose minimality if any one allowed probe always
+certified a member. The separate-reader claim would fail if a third
+nonconstant binary question besides the displayed question and its
+complement could be answered from either endpoint alone. See the
+[independent enumeration](test_identifiability.py).
+
 | Studies | Claim under test | What would overturn or narrow it? |
 |---|---|---|
 | [00](SOUP.md)–[02](HOSTS.md) | Translation on a singleton, binary decoding, consistent extensions of open records | Show incompatible assignments under the stated rules. Host resource limits would change the problem. |

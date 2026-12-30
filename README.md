@@ -1,8 +1,12 @@
 # Intrinsic Relativity
 
-Liquid Wood Labs · [Research framework](FRAMEWORK.md) · [Evidence and attribution](EVIDENCE.md) · [Study index (JSON)](studies.json)
+Liquid Wood Labs · [Identifiability](IDENTIFIABILITY.md) · [Research framework](FRAMEWORK.md) · [Evidence and attribution](EVIDENCE.md) · [Study index (JSON)](studies.json)
 
-**If every physical interaction has an experiential aspect, what makes some interactions belong to the same point of view?**
+**How much of a system’s organization can a reader establish with the observations and interventions available to it?**
+
+In the 768 three-bit machines allowed by Study 05, two experiments always identify at least one member of a hidden feedback pair. Naming the whole pair takes three adaptive experiments or five fixed ones. [Start with the argument](IDENTIFIABILITY.md) or run `python3 identifiability.py` for the decoder and counts.
+
+The motivating question is philosophical. If every physical interaction has an experiential aspect, what makes some interactions belong to the same point of view?
 
 Imagine a computer running a universe in which another computer runs a second universe. We can describe one physical process at three levels. How many witnesses have we described? What would justify counting them separately?
 
@@ -76,7 +80,7 @@ Run `python3 boundary.py` to reproduce the comparison.
 
 ## Who is closer in a shared simulation?
 
-[Study 10](DISTANCE.md) borrows MATRIX's test of whether one strategy can resolve every remaining possibility. The partner who answers first can take longer to identify a gesture. Overlapping the same requests reverses the order.
+[Study 10](DISTANCE.md) borrows MATRIX's test of whether one strategy can resolve every remaining possibility. With different question menus, the partner who answers first can take longer to identify a gesture. Overlapping the same requests reverses the order.
 
 [Timed policies](distance.py) · [Results](distance.json) · [Tests](test_distance.py)
 
@@ -100,7 +104,7 @@ Run `python3 boundary.py` to reproduce the comparison.
 | [07 · Mirror](MIRROR.md) | Can choices reveal a boundary without a body map? | Equal-time alternatives recover a clock split. Shared control can hide whether two parts affect each other. |
 | [08 · Theseus](THESEUS.md) | Can a history single out one successor? | An exchange symmetry forbids a unique invariant choice. Local and joint feedback tests disagree during division. |
 | [09 · Waking up](WAKING.md) | What can memory certify? | A finite reversible reader eventually loses a guaranteed activity signal. Fresh carriers inherit it exactly while it lasts. |
-| [10 · Distance](DISTANCE.md) | Does faster contact imply faster correction? | Serial and overlapping questions rank the same two partners differently. Reversing all links preserves every round-trip time. |
+| [10 · Distance](DISTANCE.md) | Does faster contact imply faster correction? | With unequal menus, serial and overlapping questions can rank partners differently. Reversing all links preserves every round-trip time. |
 | [11 · Preparation](preparation/README.md) | Can internal rehearsal substitute for acting? | Rehearsed routes transfer well to action. The student rarely solved goals omitted from rehearsal. Table search remained competitive. |
 
 ## Where the evidence ends

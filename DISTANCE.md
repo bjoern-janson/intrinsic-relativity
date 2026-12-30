@@ -11,8 +11,8 @@ answer you sooner. Which one's touch can you reliably reconstruct first?
 | C, farther in round trips | 8 | 16 | 9 |
 | B given C's interface | 6 | 12 | 7 |
 
-Times are worst-case ticks. **The order can reverse while the links stay
-fixed.** The third row is the matched control. With equal questions and
+Times are worst-case ticks. **With unequal question menus, changing the schedule can
+reverse the order while the links stay fixed.** The third row is the matched control. With equal questions and
 equal scheduling the shorter link wins in both comparisons.
 
 ## What the simulation supplies

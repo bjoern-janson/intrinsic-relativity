@@ -41,6 +41,12 @@ The [example](example.py) uses one transition as a history. The question is the 
 
 The same test explains why [Study 02](HOSTS.md) cannot identify a base. The question concerns the whole chain. The record contains only an open segment. Different completions agree on every inspected link.
 
+## From records to physical units
+
+The [identifiability framework](IDENTIFIABILITY.md) lifts the decoder test to whole experimental protocols. It keeps all answers compatible with a record, so a reader can identify part of a boundary even when its full extent remains open. It distinguishes answers that several readers can each establish independently from answers they can establish by pooling observations.
+
+An interaction occurrence is an event in one history. A response graph summarizes comparisons across alternative histories. A witness is a proposed subject of experience. The calculations concern the first two. Assigning a subject requires a further principle.
+
 ## What counts as new?
 
 Fold a sheet of paper and open it again. The crease is new to the sheet. The ability to hold a crease was there before the fold. A reader who first notices an old crease has acquired something else again.

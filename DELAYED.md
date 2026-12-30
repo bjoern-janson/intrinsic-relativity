@@ -26,6 +26,10 @@ Take all 768 labelled tables satisfying the promise. In each trial reset to 111,
 
 The first two counts follow the triple of perturbed states until it repeats. The last three answers concern identifying the original pair from records. Seeing a pair in a later graph and inferring which pair was present initially are different tasks.
 
+### If naming one member is enough
+
+[Partial identification](IDENTIFIABILITY.md#how-much-does-a-partial-answer-cost) requires exactly two trials. A@2 and A@3 suffice. The answer can depend on the transcript. A single A@2 reading already certifies A in 192 of the 768 rules.
+
 ### Upper bounds
 
 **Fixed.** Read all three flips at delay 2, then flips A and B at delay 3. Across the 768 tables there are 284 distinct five-answer records. Every table in a given record class has the same target. Use [identify](delayed.py) to construct the decoder.
