@@ -101,6 +101,16 @@
       "assumptions": "Exact handoffs without access to site identity. Separate memory test with N states, known rule, prepared code and zero versus 1 through H updates.",
       "result": "All 64 replacement schedules match internally. Exact joint message and activity capacity is floor(N/(H+1)) for permutations and floor(N/2) for unrestricted maps.",
       "limit": "An activity marker can transfer to a fresh carrier. It certifies neither uninterrupted operation nor subjective persistence."
+    },
+    {
+      "id": "10",
+      "document": "DISTANCE.md",
+      "run": "distance.py",
+      "test": "test_distance.py",
+      "results": "distance.json",
+      "assumptions": "Fixed gestures, reliable directed delays and solicited binary replies. Serial adaptive requests or one fixed request launched per tick.",
+      "result": "B and C answer in 6 and 8 ticks. Correction takes 18 and 16 serially or 8 and 9 with overlap. Equalizing menus removes this reversal.",
+      "limit": "The ordering depends on the interface and schedule. Round trips alone need not reveal one-way delay. No location of experience is inferred."
     }
   ]
 }

@@ -72,7 +72,13 @@ Run `python3 boundary.py` to reproduce the comparison.
 
 [Internal reader](waking.py) · [Census](waking.json) · [Tests](test_waking.py)
 
-## Ten studies
+## Who is closer in a shared simulation?
+
+[Study 10](DISTANCE.md) borrows MATRIX's test of whether one strategy can resolve every remaining possibility. The partner who answers first can take longer to identify a gesture. Overlapping the same requests reverses the order.
+
+[Timed policies](distance.py) · [Results](distance.json) · [Tests](test_distance.py)
+
+## Eleven studies
 
 | Study | Question | Result within the model |
 |---|---|---|
@@ -86,6 +92,7 @@ Run `python3 boundary.py` to reproduce the comparison.
 | [07 · Mirror](MIRROR.md) | Can choices reveal a boundary without a body map? | Equal-time alternatives recover a clock split. Shared control can hide whether two parts affect each other. |
 | [08 · Theseus](THESEUS.md) | Can a history single out one successor? | An exchange symmetry forbids a unique invariant choice. Local and joint feedback tests disagree during division. |
 | [09 · Waking up](WAKING.md) | What can memory certify? | A finite reversible reader eventually loses a guaranteed activity signal. Fresh carriers inherit it exactly while it lasts. |
+| [10 · Distance](DISTANCE.md) | Does faster contact imply faster correction? | Serial and overlapping questions rank the same two partners differently. Reversing all links preserves every round-trip time. |
 
 ## Where the evidence ends
 
