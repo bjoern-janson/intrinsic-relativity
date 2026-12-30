@@ -1,10 +1,40 @@
-# One-bit eye
+# How do you make something out of nothing?
 
-Liquid Wood Labs
+One-bit eye · Liquid Wood Labs
 
-*What is the smallest change that could count as seeing?*
+Fold a sheet of paper, then open it again. Where did the crease come from?
 
-**[00 · One soup, one seeing](SOUP.md)** starts before the thermostat. If seeing is given, can we tell whether it is a property or an activity?
+There was paper before the fold. There was no crease. The fold supplied the work, and the paper kept a trace. If the sheet sprang back perfectly, we could still have made a fold without making a lasting mark.
+
+That is enough for an experiment here. A first boundary, a first memory or a first point of view can each be the whole subject.
+
+## What counts as nothing?
+
+**Absolute nothing** would leave us without even a rule to run. The moment we write a program, we have already supplied something. Whether anything can arise from absolute nothing remains open.
+
+**Local absence** gives us a question we can test. What is missing here, what already exists, and what is the least we have to supply for the missing thing to appear?
+
+Even an empty container assumes a container. A zero assumes a possible value. If we start with either, we should say why. Sometimes the thing we want to explain is the container itself.
+
+## How we investigate
+
+1. Name one thing that would count as new. Say who could tell it had appeared.
+2. List what the construction starts with, including any distinctions available only to an outside observer.
+3. Remove one ingredient at a time. Find the smallest case that works and explain why a smaller one fails.
+4. Check whether we built the answer into the rule. A capability can be present in a design long before it first appears in behavior.
+
+## The first experiments
+
+This project began with a thermostat and a question about seeing. We use *seeing* to mean subjective experience. The experiments distinguish what we can measure from what we have to assume. A simulated universe is one setting in which to ask these questions. The thermostat is another.
+
+| Study | What we supplied | What we learned |
+|---|---|---|
+| [00 · One soup, one seeing](SOUP.md) | One distinguishable configuration and seeing as a premise | A property and a relation to oneself carry the same information here. Calling either an activity takes another assumption. |
+| [01 · A difference](#01--a-difference) | Two inputs and a fixed response rule | Two response levels suffice for sensitivity. Reversing their labels preserves it. |
+| [02 · A chain of hosts](HOSTS.md) | A finite inspection of distinct levels with no confirmed end | The same record can fit a base, an infinite chain or a loop. |
+| [03 · The first response](GENESIS.md) | An initially insensitive state, a fixed rule and the ability to change | Three states suffice and are necessary for sensitivity that, once gained, survives every input sequence in this model. |
+
+Study 03 leaves a useful question open. We supplied a rule that could already respond in states the system had yet to reach. **Did we create a capacity, or did we activate one?**
 
 ## 01 · A difference
 
@@ -55,11 +85,3 @@ python3 -m unittest -v
 ```
 
 [The experiment](eye.py) enumerates all four rules. [The tests](test_eye.py) also try every binary decoder and check that relabeling preserves sensitivity. These checks verify the logic of this model. They are not measurements of a physical thermostat.
-
-## 02 · Can a host tell whether there is a base?
-
-[Follow the same four rules up a chain of simulators](HOSTS.md). A finite inspection can reveal exactly how a bit depends on its host while leaving the existence of a base undecided.
-
-## 03 · From being seen to being sensitive
-
-[Start with a simulator looking once](GENESIS.md). A passive read leaves no trace in the system. Allow one unconditional change and we can ask how few states suffice for lasting sensitivity.
