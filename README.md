@@ -55,3 +55,7 @@ python3 -m unittest -v
 ```
 
 [The experiment](eye.py) enumerates all four rules. [The tests](test_eye.py) also try every binary decoder and check that relabeling preserves sensitivity. These checks verify the logic of this model. They are not measurements of a physical thermostat.
+
+## 02 · Can a host tell whether there is a base?
+
+[Follow the same four rules up a chain of simulators](HOSTS.md). A finite inspection can reveal exactly how a bit depends on its host while leaving the existence of a base undecided.
