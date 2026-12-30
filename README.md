@@ -59,3 +59,7 @@ python3 -m unittest -v
 ## 02 · Can a host tell whether there is a base?
 
 [Follow the same four rules up a chain of simulators](HOSTS.md). A finite inspection can reveal exactly how a bit depends on its host while leaving the existence of a base undecided.
+
+## 03 · From being seen to being sensitive
+
+[Start with a simulator looking once](GENESIS.md). A passive read leaves no trace in the system. Allow one unconditional change and we can ask how few states suffice for lasting sensitivity.
