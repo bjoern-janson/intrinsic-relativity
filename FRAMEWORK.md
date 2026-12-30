@@ -61,6 +61,12 @@ Both principles also need a choice of observation delay. With the full dynamics 
 
 For the three-bit promise, no original pair appears at every delay, yet every original pair is identifiable. In the larger construction any rule for counting units that depends on which coordinates form the pair needs more evidence than the entire collection of delayed maps can provide. This limits a reader's ability to locate a proposed unit. It leaves the experiential interpretation undecided.
 
+## Can the reader identify the parts themselves?
+
+In [Study 06](FRAMES.md), even a complete reversible transition table leaves every cycle partition possible when the reader lacks a calibrated map between displayed and physical channels. This differs from a missing tick. The entire displayed history agrees. What differs is the intervention that counts as changing the same physical part in two contexts.
+
+A candidate criterion should specify which changes in description must preserve its answer. If a reader renames states, the intervention operators must be translated too. Otherwise the reader can manufacture a feedback group by changing the display. This constraint can reject a proposed inference without identifying the correct witness boundary.
+
 ## Intellectual neighbors
 
 - [Whitehead’s process philosophy](https://plato.stanford.edu/entries/whitehead/) offers a precedent for treating elementary events as experiential.

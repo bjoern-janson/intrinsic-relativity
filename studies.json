@@ -62,6 +62,16 @@
       "assumptions": "Fixed deterministic Boolean rule, strongly connected baseline graphs, zero then one reciprocal pair. Reset and flip one bit at the fixed point. Read a full endpoint at any integer delay of at least two.",
       "result": "Three bits require exactly five fixed or three adaptive probes. From four bits on, different pairs can agree on every delayed map. Timed writes recover the graph for the constructed family.",
       "limit": "The costs require the stated formation promise. Timed writes assume extra access. No conclusion about subjective unity follows."
+    },
+    {
+      "id": "06",
+      "document": "FRAMES.md",
+      "run": "frames.py",
+      "test": "test_frames.py",
+      "results": "frames.json",
+      "assumptions": "Reversible Boolean dynamics, physical single-bit flips, unknown bijective display preserving Hamming weight and fixing each single-bit preparation from zero. Calibration costs refer to the constructed permutation family.",
+      "result": "For n >= 3 every local cycle partition fits the same complete displayed complement map. Deciding single-cycle status takes n-1 individual flip trials or ceil(log2 n) distance vectors in the worst case.",
+      "limit": "The physical coordinate structure is supplied. This is a local response graph, not a count of subjects or a demonstration of sustained circulation."
     }
   ]
 }

@@ -48,7 +48,13 @@ Run `python3 boundary.py` to reproduce the comparison.
 
 [Decision tree](plan.json) · [Probe search](delayed.py) · [Hidden pairs](hidden.py) · [Verification](test_delayed.py)
 
-## Six studies
+## Does knowing every transition identify the parts?
+
+[Study 06](FRAMES.md) gives the reader every tick in a reversible world. Three bits appear to invert independently. The same complete display fits a physical feedback cycle A → B → C → A. The ambiguity concerns which physical channel a displayed bit refers to across states. At seven bits all 877 partitions fit, even with correct labels for every single flip at the start.
+
+[Construction and calibration](frames.py) · [Census](frames.json) · [Tests](test_frames.py)
+
+## Seven studies
 
 | Study | Question | Result within the model |
 |---|---|---|
@@ -58,6 +64,7 @@ Run `python3 boundary.py` to reproduce the comparison.
 | [03 · The first response](GENESIS.md) | How little structure can sustain a new response? | Three internal states suffice and are necessary under the stated guarantee. |
 | [04 · Leaf and tree](BOUNDARY.md) | Can a part and its whole both qualify? | Among 262,144 rules with identical passive histories, 768 gain exactly one reciprocal pair from zero while retaining feedback across the whole. |
 | [05 · Delayed observation](DELAYED.md) | When is a missed boundary recoverable? | Exact fixed and adaptive costs at three bits. A family with identical delayed maps and different feedback pairs from four bits onward. |
+| [06 · Reversible frames](FRAMES.md) | What makes a part the same part a tick later? | One displayed rule admits every cycle partition. Resolving even the single-cycle question costs as much as full calibration in this family. |
 
 ## Where the evidence ends
 

@@ -1,0 +1,51 @@
+{
+  "control": {
+    "qualifying_rules": 6,
+    "distinct_squares": 6,
+    "periods": [
+      10
+    ]
+  },
+  "census": [
+    {
+      "bits": 3,
+      "frames": 6,
+      "partitions": 5,
+      "single_cycle": 2,
+      "single_flips": 2,
+      "references": 2
+    },
+    {
+      "bits": 4,
+      "frames": 24,
+      "partitions": 15,
+      "single_cycle": 6,
+      "single_flips": 3,
+      "references": 2
+    },
+    {
+      "bits": 5,
+      "frames": 120,
+      "partitions": 52,
+      "single_cycle": 24,
+      "single_flips": 4,
+      "references": 3
+    },
+    {
+      "bits": 6,
+      "frames": 720,
+      "partitions": 203,
+      "single_cycle": 120,
+      "single_flips": 5,
+      "references": 3
+    },
+    {
+      "bits": 7,
+      "frames": 5040,
+      "partitions": 877,
+      "single_cycle": 720,
+      "single_flips": 6,
+      "references": 3
+    }
+  ]
+}
