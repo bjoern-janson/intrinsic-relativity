@@ -1,12 +1,16 @@
-# 00 · One soup, one seeing
+# 00 · One substrate, one occurrence
 
-Suppose there is one undivided reality and seeing occurs once. We grant no ability to remember, report, compare or act on it. “Once” means one stipulated fact. We have no clock with which to count events.
+[Intrinsic Relativity](README.md) · [Research framework](FRAMEWORK.md)
+
+**Interpretation.** We hold one occurrence of witnessing fixed and vary how we describe it. This is a question about the language of the model.
+
+Suppose there is one undivided reality, the “soup,” and witnessing occurs once. Here the original term *seeing* means witnessing. We grant no ability to remember, report, compare or act on it. “Once” means one stipulated fact. We have no clock with which to count events.
 
 Is seeing what the soup **is**, what it **does**, both, or neither?
 
 ## Start with the limit
 
-One soup need not have only one possible state. For this first model we make the stronger assumption that we can distinguish just one configuration, s. We have no input, output or before-and-after record. The two trials in [01](README.md#01--a-difference) already require more.
+One soup need not have only one possible state. For this first model we make the stronger assumption that we can distinguish just one configuration, s. We have no input, output or before-and-after record. The two trials in [01](EYE.md) already require more.
 
 There are two different questions here. Can we express the same fact in two ways? Must we interpret those expressions the same way?
 

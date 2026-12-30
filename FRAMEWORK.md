@@ -1,0 +1,64 @@
+# From one physical reality to many perspectives
+
+[Intrinsic Relativity](README.md) · [Studies](studies.json)
+
+## The proposal
+
+Take a whirlpool. It has a location and a history. Water moves through it. A second whirlpool can form in the same water. The fact that there is one ocean settles very little about how many whirlpools exist.
+
+The analogy gives us a question about individuation. It gives us no test for whether a whirlpool experiences anything.
+
+We call the underlying physical reality the **base substrate**. A local world can have its own apparent laws and boundaries while sharing that substrate with its host. The motivating thought experiment places us inside such a simulation. The finite proofs also apply to ordinary devices.
+
+**Working hypothesis.** Witnessing is intrinsic to physical interaction. In the strongest reading every interaction has an experiential aspect. Intelligence, verbal report and a model of oneself are unnecessary on this account. Whether a rock, a person or a running simulation forms one unified witness is a further question. Counting interactions alone supplies no rule for grouping them.
+
+## Terms that do different jobs
+
+| Term | Meaning here | How we use it |
+|---|---|---|
+| Witnessing | The hypothesized experiential aspect of interaction, originally called *seeing* | Philosophical premise |
+| Witness | A unified point of view | What would individuate one remains open |
+| Observer | A specified way of reading a system | Determines which histories look identical |
+| Sensitivity | Changing a controlled input can change a response with the starting state fixed | Compare two trials |
+| Recoverability | The available record determines the answer to a specified question | Look for two compatible histories with different answers |
+| Instantiation | A particular realization of a structure in a host | A description by itself does not establish a separate realization |
+
+In Study 03 the host witnesses a system at its inception by stipulation. A passive read changes no modeled state. The study also allows the system to change without discriminating its inputs. These assumptions play different roles. Neither establishes that the host's observation brought the system into existence.
+
+## What relative means mathematically
+
+Fix a nonempty set H of allowed histories. A reader gets a record r(h) of history h and wants to answer q(h). Exact recovery is possible precisely when
+
+$$
+r(h)=r(h') \implies q(h)=q(h') \qquad \text{for all } h,h' \in H.
+$$
+
+A decoder must return one answer per record. Conversely, when every compatible history agrees, assign that common answer to the record. This proves both directions.
+
+The [example](example.py) uses one transition as a history. The question is the last input. A final-state reader merges two histories with different inputs. A transition reader separates them. If we include the initial step from A, even that richer reader fails because both inputs lead to B. Changing the allowed histories matters as much as changing the reader.
+
+The same test explains why [Study 02](HOSTS.md) cannot identify a base. The question concerns the whole chain. The record contains only an open segment. Different completions agree on every inspected link.
+
+## What counts as new?
+
+Fold a sheet of paper and open it again. The crease is new to the sheet. The ability to hold a crease was there before the fold. A reader who first notices an old crease has acquired something else again.
+
+The original question was *How do you make something new out of nothing?* Any executable model already supplies rules. We can investigate **local absence** by naming what was missing, the conditions under which it can appear and the resources supplied to make that happen.
+
+In [Study 03](GENESIS.md), the first response is new in the machine's history. The ability is already encoded in rows B and C before the machine reaches them. The open question is which sense of novelty, if any, describes the formation of a witness.
+
+## A test for a proposed way to count witnesses
+
+Suppose we observe a single bit through two names, x and its complement. Now compare two independently writable bits that happen to remain complementary throughout a recording. The same passive record fits both. A proposed count based on the number of named variables can double when we merely add an alias.
+
+A useful next study would hold the recording fixed and vary the allowed interventions. Can one value be changed while the other stays fixed? Under the stated model, that distinguishes independent storage from a second description of one register. The extra step from independent storage to independent experience would still need an argument.
+
+This is a proposed test. The four existing studies do not count witnesses.
+
+## Intellectual neighbors
+
+- [Whitehead’s process philosophy](https://plato.stanford.edu/entries/whitehead/) offers a precedent for treating elementary events as experiential.
+- [Russellian monism](https://plato.stanford.edu/entries/russellian-monism/) asks how the intrinsic nature of reality relates to the structure described by physics.
+- [Panpsychism and the combination problem](https://plato.stanford.edu/entries/panpsychism/) provide context for the difficulty of explaining one perspective in terms of many experiential constituents.
+
+These are starting points for comparison. No historical priority or empirical confirmation of universal witnessing is claimed.

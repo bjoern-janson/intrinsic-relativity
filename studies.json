@@ -1,0 +1,47 @@
+{
+  "project": "Intrinsic Relativity",
+  "framework": "FRAMEWORK.md",
+  "question": "If witnessing is intrinsic to physical interaction, what individuates a witness?",
+  "hypothesis": "Witnessing is the experiential aspect of physical interaction.",
+  "evidence_limit": "No study tests the presence, absence or number of subjective experiences.",
+  "example": "example.py",
+  "verify": "python3 -m unittest -v",
+  "studies": [
+    {
+      "id": "00",
+      "document": "SOUP.md",
+      "run": "soup.py",
+      "test": "test_soup.py",
+      "assumptions": "One distinguishable configuration. One occurrence of witnessing is stipulated.",
+      "result": "A unary property and its diagonal relation translate losslessly on a singleton.",
+      "limit": "Whether either denotes activity depends on interpretation."
+    },
+    {
+      "id": "01",
+      "document": "EYE.md",
+      "run": "eye.py",
+      "test": "test_eye.py",
+      "assumptions": "Deterministic binary input and response, no previous state.",
+      "result": "Two of four rules are sensitive. Each admits an exact decoder when the rule is known.",
+      "limit": "The input boundary and readout are supplied."
+    },
+    {
+      "id": "02",
+      "document": "HOSTS.md",
+      "run": "hosts.py",
+      "test": "test_hosts.py",
+      "assumptions": "An open finite path of distinct hosts. Uninspected links are unrestricted.",
+      "result": "Every valid record admits a base, an infinite extension and a cyclic completion.",
+      "limit": "The constructions establish logical consistency of bit assignments, not physical realizability."
+    },
+    {
+      "id": "03",
+      "document": "GENESIS.md",
+      "run": "genesis.py",
+      "test": "test_genesis.py",
+      "assumptions": "Fixed deterministic rule, binary probe, insensitive start, next state as the sole response.",
+      "result": "Three states are necessary and sufficient for sustained sensitivity after onset. Four of eight minimal labelled solutions allow input recovery from the resulting state alone after onset.",
+      "limit": "The rule already encodes the later ability. A passive host read has no effect on transitions."
+    }
+  ]
+}

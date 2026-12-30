@@ -1,5 +1,9 @@
 # 02 · Can a host tell whether there is a base?
 
+[Intrinsic Relativity](README.md) · [Research framework](FRAMEWORK.md)
+
+**Conditional proof and finite checks.** Here we relax the project’s base-reality assumption to ask whether a local record could establish it independently.
+
 Suppose a simulator can inspect its world and the world it simulates. Grant it even more access. Let it inspect a finite stretch of the host chain in either direction, including the exact rules linking those levels. What would let it tell whether the chain ends?
 
 ## First, without bits
@@ -16,7 +20,7 @@ We assumed one immediate host per non-base level and allowed cycles. An inspecti
 
 ## What if we know exactly how each host affects the next level?
 
-Reuse [01](README.md#01--a-difference). Let x_i be one binary quantity at level i. Index 0 is our starting level. The next index is its host. For each inspected link we know a rule
+Reuse [01](EYE.md). Let x_i be one binary quantity at level i. Index 0 is our starting level. The next index is its host. For each inspected link we know a rule
 
 $$
 x_i=f_i(x_{i+1}).
@@ -53,7 +57,7 @@ For n positive links, composition gives one of the original four rules. Any cons
 
 The table counts ordered strings of rules. It gives no probabilities for actual universes. A constant link can screen off the influence of everything beyond it on this bit while still having a host. Losing evidence of dependence is different from finding its end.
 
-## What changed for the eye?
+## What can a host infer?
 
 Being observed by a simulator, being computed by it and having a value depend on it are three separate claims. Here we modeled only the last. A simulator can invert a bit without being assumed to experience anything. The existence of a first observer remains a separate question.
 

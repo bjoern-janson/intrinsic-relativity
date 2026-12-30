@@ -1,8 +1,12 @@
 # 03 · From being seen to being sensitive
 
+[Intrinsic Relativity](README.md) · [Research framework](FRAMEWORK.md)
+
+**Minimum and exhaustive check.** A fixed rule can first display sensitivity after an insensitive start. The minimum depends on what counts as a lasting ability.
+
 At conception the simulator sees the system. Leave later observation unspecified. What, if anything, can follow from the first observation alone?
 
-We use **seeing** for subjective experience, as in [00](SOUP.md). The simulator's seeing is a premise. The system's seeing remains an open question. The measurable property below is **sensitivity** from [01](README.md#01--a-difference).
+We use **seeing** in the sense of witnessing, the proposed experiential aspect of interaction, as in [00](SOUP.md). The simulator's seeing is a premise. The system's seeing remains an open question. The measurable property below is **sensitivity** from [01](EYE.md).
 
 ## A read leaves no cause unless something carries it forward
 
