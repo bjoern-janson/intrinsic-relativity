@@ -14,6 +14,12 @@ We call the underlying physical reality the **base substrate**. A local world ca
 
 **Working hypothesis.** Witnessing is intrinsic to physical interaction. In the strongest reading every interaction has an experiential aspect. Intelligence, verbal report and a model of oneself are unnecessary on this account. Whether a rock, a person or a running simulation forms one unified witness is a further question. Counting interactions alone supplies no rule for grouping them.
 
+## What stays after an encounter?
+
+Imagine an object passing through the whirlpool. It participates in the flow while present. A fragment might remain in circulation for the life of the whirlpool. Even after all its material leaves, the changed current might steer the next object differently.
+
+**Historical organization hypothesis.** A process may remain recognizable partly through the consequences of its encounters that still shape what it does next. [Study 15](PASSAGE.md) separates participation, material retention and changed future response. It asks which later encounters reveal or erase a difference. Membership in a self remains a separate question.
+
 ## Terms that do different jobs
 
 | Term | Meaning here | How we use it |

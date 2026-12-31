@@ -164,6 +164,16 @@
       "assumptions": "Minimum sufficient sensor subsets, four resources, one flipped bit, fixed mixture of connected and disconnected payoffs.",
       "result": "576 unanimous costly errors among 10560 uniquely decodable probes. 9280 disagreements among 23296 total probes.",
       "limit": "Sensor selection learned. Weight on prior experience supplied. No evidence of subjective concern."
+    },
+    {
+      "id": "15",
+      "document": "PASSAGE.md",
+      "run": "passage.py",
+      "test": "test_passage.py",
+      "results": "passage.json",
+      "assumptions": "Four states, fixed binary display, histories ending at 0 and 1, two deterministic maps, no passive drift.",
+      "result": "11008 inaccessible, 48644 accessible but erasable, 5884 persistently accessible. Order changes final visibility in 28160 tables.",
+      "limit": "Initial difference assumed. No test of material retention, source recognition or experiential unity."
     }
   ],
   "evidence": "EVIDENCE.md",

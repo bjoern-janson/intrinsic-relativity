@@ -1,0 +1,13 @@
+{
+  "rules": 65536,
+  "counts": {
+    "inaccessible": 11008,
+    "erasable": 48644,
+    "different_final_visibility_by_order": 28160,
+    "persistent": 5884
+  },
+  "shortest_reveal": {
+    "1": 49152,
+    "2": 5376
+  }
+}
