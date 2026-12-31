@@ -33,7 +33,7 @@ Both readers know the rule. They want to recover the last input after the machin
 
 The machine responded differently to the two possible inputs in either starting state. What changed between readers was access to history. An observer can miss a distinction the machine is sensitive to.
 
-Run from the repository root with Python 3.10+. Studies 00–10 and 12–13 use the standard library. Study 11 requires NumPy and its tests skip when NumPy is absent.
+Run from the repository root with Python 3.10+. Studies 00–10 and 12–14 use the standard library. Study 11 requires NumPy and its tests skip when NumPy is absent.
 
 ```sh
 python3 example.py
@@ -90,7 +90,7 @@ Run `python3 boundary.py` to reproduce the comparison.
 
 [Replication and rehearsal test](preparation/AUDIT.md) · [Experiment](preparation/run.py) · [Original results](preparation/results.json) · [Tests](test_preparation.py)
 
-## Fourteen studies
+## Fifteen studies
 
 | Study | Question | Result within the model |
 |---|---|---|
@@ -108,6 +108,7 @@ Run `python3 boundary.py` to reproduce the comparison.
 | [11 · Preparation](preparation/README.md) | Can internal rehearsal substitute for acting? | Rehearsed routes transfer well to action. The student rarely solved goals omitted from rehearsal. Table search remained competitive. |
 | [12 · The moral boundary](MORAL.md) | Why help a former partner? | 10 fixed or 9 adaptive offers identify behavior. Direct history and a mediated decision still agree on every external offer. |
 | [13 · After separation](SEVERANCE.md) | Does helping persist after private returns stop? | Two learners pay equally often after a silent cut. Only one follows a changed request. Machine replay duplicates the training effect. |
+| [14 · Paying a predicted cost](FORECAST.md) | Does accurate loss prediction imply effective help? | In 576 probes with a unique source under one bit flip, every shortest sensor subset leads to the wrong costly action. |
 
 ## Where the evidence ends
 

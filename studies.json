@@ -154,6 +154,16 @@
       "assumptions": "Forced practice, route-specific sample averages, private bonus, separate accounting of incoming gifts.",
       "result": "After silent separation both pay in 3942/4096 high-route histories by probability weight. Only the match learner follows a changed request.",
       "limit": "Representations supplied. Identical private payoffs from a machine reproduce the effect."
+    },
+    {
+      "id": "14",
+      "document": "FORECAST.md",
+      "run": "forecast.py",
+      "test": "test_forecast.py",
+      "results": "forecast.json",
+      "assumptions": "Minimum sufficient sensor subsets, four resources, one flipped bit, fixed mixture of connected and disconnected payoffs.",
+      "result": "576 unanimous costly errors among 10560 uniquely decodable probes. 9280 disagreements among 23296 total probes.",
+      "limit": "Sensor selection learned. Weight on prior experience supplied. No evidence of subjective concern."
     }
   ],
   "evidence": "EVIDENCE.md",

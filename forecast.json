@@ -1,0 +1,46 @@
+{
+  "unique_source": {
+    "right": 4800,
+    "skip": 1728,
+    "disagree": 3456,
+    "wrong": 576
+  },
+  "uniform_fit_expected_hits": "11168",
+  "source_multiplicity": {
+    "0": 5280,
+    "1": 10560,
+    "2": 5280,
+    "3": 704,
+    "4": 16
+  },
+  "total": {
+    "fit_probe_pairs": 42368,
+    "exact_loss_vector": 32384,
+    "paid": 32384,
+    "helped": 18944,
+    "paid_with_forecast_only": 0,
+    "paid_at_two_thirds": 0,
+    "paid_with_extra_cost_3": 0,
+    "paid_without_exact_loss": 0,
+    "helped_after_three_other_targets": 13440,
+    "probes": 23296,
+    "disagreement": 9280,
+    "unanimous_help": 7104,
+    "unanimous_wrong_send": 3456,
+    "unanimous_abstain": 3456
+  },
+  "by_width": {
+    "2": {
+      "fit_probe_pairs": 21504,
+      "exact_loss_vector": 21504,
+      "paid": 21504,
+      "helped": 12288
+    },
+    "3": {
+      "fit_probe_pairs": 20864,
+      "exact_loss_vector": 10880,
+      "paid": 10880,
+      "helped": 6656
+    }
+  }
+}

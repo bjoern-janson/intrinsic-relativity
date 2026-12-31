@@ -184,7 +184,7 @@ For the [four-bit hidden family](DELAYED.md),
 every pair survives every allowed delayed map. No member is common to all
 six pairs. The guarantee depends on the family and the available writes.
 
-## How the fourteen studies fit
+## How the fifteen studies fit
 
 | Study | Question or stress test | What is supplied or withheld |
 |---|---|---|
@@ -202,6 +202,7 @@ six pairs. The guarantee depends on the family and the available writes.
 | [11](preparation/AUDIT.md) | What does a successful response establish? | An empirical stress test. Removing synthetic lessons changes performance. No exact equivalence theorem follows. |
 | [12](MORAL.md) | Does costly help reveal a mechanism? | Two distinct causal paths agree on every external offer. A selective register intervention separates them. |
 | [13](SEVERANCE.md) | Does persistence identify what was learned? | Reversing the request separates action and match estimates. Replaying payoffs reproduces both without a recipient. |
+| [14](FORECAST.md) | Can all shortest representations agree and still fail? | A single bit flip can leave the source identifiable to a full reader while every minimum training projection selects the wrong action. |
 
 ## Scope and reproduction
 
