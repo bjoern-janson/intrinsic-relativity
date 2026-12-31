@@ -184,7 +184,7 @@ For the [four-bit hidden family](DELAYED.md),
 every pair survives every allowed delayed map. No member is common to all
 six pairs. The guarantee depends on the family and the available writes.
 
-## How the twenty-four studies fit
+## How the twenty-five studies fit
 
 | Study | Question or stress test | What is supplied or withheld |
 |---|---|---|
@@ -212,6 +212,7 @@ six pairs. The guarantee depends on the family and the available writes.
 | [21](ADAPT.md) | Can the requested distinction guide the intervention before a record forms? | Choosing exposure and memory settings by task and delay improves a frozen reader by 1.54 percentage points. The task is supplied. |
 | [22](BLIND.md) | How much of a copy must a reader inspect? | In the eight-site Rule 150 channel five outputs suffice and are necessary to decode a given source bit. All single-site pairs are independent under uniform inputs. |
 | [23](MOVING.md) | Can two readers decode equally well yet identify different tables? | Both decode each probe exactly. The display can change which probe comes next and whether the record identifies a unique table. |
+| [24](FORCE.md) | Is identifying the rule worth its cost? | At budget four and one flip per reference bit, buying one bit outperforms full identification. The remaining actions matter. |
 
 ## Scope and reproduction
 

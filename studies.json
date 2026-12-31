@@ -285,6 +285,19 @@
       "assumptions": "Independent fair tables, supplied histories, calibrated probes and odd majority memory.",
       "result": "32/64 recover the table. Inverting the display only for preference updates reverses every outcome. Decoding before both updates restores every trajectory.",
       "limit": "The preference update rule and probes are supplied. No measurement of experience or new interaction."
+    },
+    {
+      "id": "24",
+      "document": "FORCE.md",
+      "run": "force.py",
+      "test": "test_force.py",
+      "results": "force.json",
+      "assumptions": "Uniform sources, goals and eight invertible encoders. Precommitted flips. Calibration or permanent sensors consume action budget.",
+      "result": "At four units the hidden-rule full reader scores 13.28%, the supplied-rule reader 63.67%. Under per-site pricing one reference bit raises the former to 20.23%.",
+      "limit": "Specified goals, priors, probe menu and prices. Sensor investment uses a separate repeated bit task. No hypothesis about subjective experience is tested.",
+      "extensions": [
+        "FORCE_PLAN.md"
+      ]
     }
   ],
   "evidence": "EVIDENCE.md",
