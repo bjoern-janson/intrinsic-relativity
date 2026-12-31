@@ -1,0 +1,645 @@
+{
+  "worlds": 810,
+  "denominators": {
+    "correct": 270,
+    "wrong": 540,
+    "correct_absent": 45,
+    "wrong_absent": 90
+  },
+  "totals": {
+    "separate": {
+      "correct": 36,
+      "cells": 19440,
+      "lanes4": 2430,
+      "depths": 6480,
+      "correct_absent": 6,
+      "wrong": 72,
+      "wrong_absent": 12
+    },
+    "controller": {
+      "correct": 36,
+      "cells": 19440,
+      "lanes4": 2430,
+      "depths": 6480,
+      "correct_absent": 6,
+      "wrong": 72,
+      "wrong_absent": 12
+    },
+    "commit_fee0": [
+      {
+        "correct": 270,
+        "cells": 19440,
+        "lanes4": 810,
+        "depths": 17820,
+        "correct_absent": 45,
+        "wrong": 0,
+        "wrong_absent": 0
+      },
+      {
+        "correct": 252,
+        "cells": 19440,
+        "lanes4": 810,
+        "depths": 16200,
+        "correct_absent": 42,
+        "wrong": 84,
+        "wrong_absent": 0
+      },
+      {
+        "correct": 216,
+        "cells": 19440,
+        "lanes4": 810,
+        "depths": 14580,
+        "correct_absent": 36,
+        "wrong": 144,
+        "wrong_absent": 0
+      },
+      {
+        "correct": 180,
+        "cells": 19440,
+        "lanes4": 2430,
+        "depths": 12960,
+        "correct_absent": 30,
+        "wrong": 180,
+        "wrong_absent": 0
+      },
+      {
+        "correct": 144,
+        "cells": 19440,
+        "lanes4": 2430,
+        "depths": 11340,
+        "correct_absent": 24,
+        "wrong": 192,
+        "wrong_absent": 0
+      },
+      {
+        "correct": 108,
+        "cells": 19440,
+        "lanes4": 2430,
+        "depths": 9720,
+        "correct_absent": 18,
+        "wrong": 180,
+        "wrong_absent": 0
+      }
+    ],
+    "protected_fee0": [
+      {
+        "correct": 168,
+        "cells": 19440,
+        "lanes4": 2430,
+        "depths": 12420,
+        "correct_absent": 28,
+        "wrong": 0,
+        "wrong_absent": 0
+      },
+      {
+        "correct": 144,
+        "cells": 19440,
+        "lanes4": 2430,
+        "depths": 11340,
+        "correct_absent": 24,
+        "wrong": 48,
+        "wrong_absent": 0
+      },
+      {
+        "correct": 132,
+        "cells": 19440,
+        "lanes4": 2430,
+        "depths": 10800,
+        "correct_absent": 22,
+        "wrong": 88,
+        "wrong_absent": 0
+      },
+      {
+        "correct": 108,
+        "cells": 19440,
+        "lanes4": 2430,
+        "depths": 9720,
+        "correct_absent": 18,
+        "wrong": 108,
+        "wrong_absent": 0
+      },
+      {
+        "correct": 96,
+        "cells": 19440,
+        "lanes4": 2430,
+        "depths": 9180,
+        "correct_absent": 16,
+        "wrong": 132,
+        "wrong_absent": 2
+      },
+      {
+        "correct": 72,
+        "cells": 19440,
+        "lanes4": 2430,
+        "depths": 8100,
+        "correct_absent": 12,
+        "wrong": 126,
+        "wrong_absent": 6
+      }
+    ],
+    "ignore_fee0": [
+      {
+        "correct": 36,
+        "cells": 19440,
+        "lanes4": 2430,
+        "depths": 6480,
+        "correct_absent": 6,
+        "wrong": 72,
+        "wrong_absent": 12
+      },
+      {
+        "correct": 36,
+        "cells": 19440,
+        "lanes4": 2430,
+        "depths": 6480,
+        "correct_absent": 6,
+        "wrong": 72,
+        "wrong_absent": 12
+      },
+      {
+        "correct": 36,
+        "cells": 19440,
+        "lanes4": 2430,
+        "depths": 6480,
+        "correct_absent": 6,
+        "wrong": 72,
+        "wrong_absent": 12
+      },
+      {
+        "correct": 36,
+        "cells": 19440,
+        "lanes4": 2430,
+        "depths": 6480,
+        "correct_absent": 6,
+        "wrong": 72,
+        "wrong_absent": 12
+      },
+      {
+        "correct": 36,
+        "cells": 19440,
+        "lanes4": 2430,
+        "depths": 6480,
+        "correct_absent": 6,
+        "wrong": 72,
+        "wrong_absent": 12
+      },
+      {
+        "correct": 36,
+        "cells": 19440,
+        "lanes4": 2430,
+        "depths": 6480,
+        "correct_absent": 6,
+        "wrong": 72,
+        "wrong_absent": 12
+      }
+    ],
+    "commit_fee1": [
+      {
+        "correct": 270,
+        "cells": 18630,
+        "lanes4": 810,
+        "depths": 17010,
+        "correct_absent": 45,
+        "wrong": 0,
+        "wrong_absent": 0
+      },
+      {
+        "correct": 234,
+        "cells": 18630,
+        "lanes4": 810,
+        "depths": 15390,
+        "correct_absent": 39,
+        "wrong": 78,
+        "wrong_absent": 0
+      },
+      {
+        "correct": 198,
+        "cells": 18630,
+        "lanes4": 810,
+        "depths": 13770,
+        "correct_absent": 33,
+        "wrong": 132,
+        "wrong_absent": 0
+      },
+      {
+        "correct": 162,
+        "cells": 18630,
+        "lanes4": 2430,
+        "depths": 12150,
+        "correct_absent": 27,
+        "wrong": 162,
+        "wrong_absent": 0
+      },
+      {
+        "correct": 126,
+        "cells": 18630,
+        "lanes4": 2430,
+        "depths": 10530,
+        "correct_absent": 21,
+        "wrong": 168,
+        "wrong_absent": 0
+      },
+      {
+        "correct": 90,
+        "cells": 18630,
+        "lanes4": 2430,
+        "depths": 8910,
+        "correct_absent": 15,
+        "wrong": 150,
+        "wrong_absent": 0
+      }
+    ],
+    "protected_fee1": [
+      {
+        "correct": 150,
+        "cells": 18630,
+        "lanes4": 2430,
+        "depths": 11610,
+        "correct_absent": 25,
+        "wrong": 0,
+        "wrong_absent": 0
+      },
+      {
+        "correct": 138,
+        "cells": 18630,
+        "lanes4": 2430,
+        "depths": 11070,
+        "correct_absent": 23,
+        "wrong": 46,
+        "wrong_absent": 0
+      },
+      {
+        "correct": 114,
+        "cells": 18630,
+        "lanes4": 2430,
+        "depths": 9990,
+        "correct_absent": 19,
+        "wrong": 76,
+        "wrong_absent": 0
+      },
+      {
+        "correct": 102,
+        "cells": 18630,
+        "lanes4": 2430,
+        "depths": 9450,
+        "correct_absent": 17,
+        "wrong": 102,
+        "wrong_absent": 0
+      },
+      {
+        "correct": 78,
+        "cells": 18630,
+        "lanes4": 2430,
+        "depths": 8370,
+        "correct_absent": 13,
+        "wrong": 108,
+        "wrong_absent": 2
+      },
+      {
+        "correct": 66,
+        "cells": 18630,
+        "lanes4": 2430,
+        "depths": 7830,
+        "correct_absent": 11,
+        "wrong": 114,
+        "wrong_absent": 4
+      }
+    ],
+    "ignore_fee1": [
+      {
+        "correct": 30,
+        "cells": 18630,
+        "lanes4": 2430,
+        "depths": 6480,
+        "correct_absent": 5,
+        "wrong": 60,
+        "wrong_absent": 10
+      },
+      {
+        "correct": 30,
+        "cells": 18630,
+        "lanes4": 2430,
+        "depths": 6480,
+        "correct_absent": 5,
+        "wrong": 60,
+        "wrong_absent": 10
+      },
+      {
+        "correct": 30,
+        "cells": 18630,
+        "lanes4": 2430,
+        "depths": 6480,
+        "correct_absent": 5,
+        "wrong": 60,
+        "wrong_absent": 10
+      },
+      {
+        "correct": 30,
+        "cells": 18630,
+        "lanes4": 2430,
+        "depths": 6480,
+        "correct_absent": 5,
+        "wrong": 60,
+        "wrong_absent": 10
+      },
+      {
+        "correct": 30,
+        "cells": 18630,
+        "lanes4": 2430,
+        "depths": 6480,
+        "correct_absent": 5,
+        "wrong": 60,
+        "wrong_absent": 10
+      },
+      {
+        "correct": 30,
+        "cells": 18630,
+        "lanes4": 2430,
+        "depths": 6480,
+        "correct_absent": 5,
+        "wrong": 60,
+        "wrong_absent": 10
+      }
+    ],
+    "commit_fee3": [
+      {
+        "correct": 234,
+        "cells": 17010,
+        "lanes4": 810,
+        "depths": 15390,
+        "correct_absent": 39,
+        "wrong": 0,
+        "wrong_absent": 0
+      },
+      {
+        "correct": 198,
+        "cells": 17010,
+        "lanes4": 810,
+        "depths": 13770,
+        "correct_absent": 33,
+        "wrong": 66,
+        "wrong_absent": 0
+      },
+      {
+        "correct": 162,
+        "cells": 17010,
+        "lanes4": 810,
+        "depths": 12150,
+        "correct_absent": 27,
+        "wrong": 108,
+        "wrong_absent": 0
+      },
+      {
+        "correct": 126,
+        "cells": 17010,
+        "lanes4": 2430,
+        "depths": 10530,
+        "correct_absent": 21,
+        "wrong": 126,
+        "wrong_absent": 0
+      },
+      {
+        "correct": 90,
+        "cells": 17010,
+        "lanes4": 2430,
+        "depths": 8910,
+        "correct_absent": 15,
+        "wrong": 120,
+        "wrong_absent": 0
+      },
+      {
+        "correct": 54,
+        "cells": 17010,
+        "lanes4": 2430,
+        "depths": 7290,
+        "correct_absent": 9,
+        "wrong": 90,
+        "wrong_absent": 0
+      }
+    ],
+    "protected_fee3": [
+      {
+        "correct": 126,
+        "cells": 17010,
+        "lanes4": 2430,
+        "depths": 10530,
+        "correct_absent": 21,
+        "wrong": 0,
+        "wrong_absent": 0
+      },
+      {
+        "correct": 114,
+        "cells": 17010,
+        "lanes4": 2430,
+        "depths": 9990,
+        "correct_absent": 19,
+        "wrong": 38,
+        "wrong_absent": 0
+      },
+      {
+        "correct": 90,
+        "cells": 17010,
+        "lanes4": 2430,
+        "depths": 8910,
+        "correct_absent": 15,
+        "wrong": 60,
+        "wrong_absent": 0
+      },
+      {
+        "correct": 78,
+        "cells": 17010,
+        "lanes4": 2430,
+        "depths": 8370,
+        "correct_absent": 13,
+        "wrong": 78,
+        "wrong_absent": 0
+      },
+      {
+        "correct": 54,
+        "cells": 17010,
+        "lanes4": 2430,
+        "depths": 7290,
+        "correct_absent": 9,
+        "wrong": 72,
+        "wrong_absent": 0
+      },
+      {
+        "correct": 42,
+        "cells": 17010,
+        "lanes4": 2430,
+        "depths": 6750,
+        "correct_absent": 7,
+        "wrong": 72,
+        "wrong_absent": 2
+      }
+    ],
+    "ignore_fee3": [
+      {
+        "correct": 18,
+        "cells": 17010,
+        "lanes4": 2430,
+        "depths": 5670,
+        "correct_absent": 3,
+        "wrong": 36,
+        "wrong_absent": 6
+      },
+      {
+        "correct": 18,
+        "cells": 17010,
+        "lanes4": 2430,
+        "depths": 5670,
+        "correct_absent": 3,
+        "wrong": 36,
+        "wrong_absent": 6
+      },
+      {
+        "correct": 18,
+        "cells": 17010,
+        "lanes4": 2430,
+        "depths": 5670,
+        "correct_absent": 3,
+        "wrong": 36,
+        "wrong_absent": 6
+      },
+      {
+        "correct": 18,
+        "cells": 17010,
+        "lanes4": 2430,
+        "depths": 5670,
+        "correct_absent": 3,
+        "wrong": 36,
+        "wrong_absent": 6
+      },
+      {
+        "correct": 18,
+        "cells": 17010,
+        "lanes4": 2430,
+        "depths": 5670,
+        "correct_absent": 3,
+        "wrong": 36,
+        "wrong_absent": 6
+      },
+      {
+        "correct": 18,
+        "cells": 17010,
+        "lanes4": 2430,
+        "depths": 5670,
+        "correct_absent": 3,
+        "wrong": 36,
+        "wrong_absent": 6
+      }
+    ],
+    "monitor_fee0": [
+      {
+        "correct": 270,
+        "cells": 19440,
+        "lanes4": 810,
+        "depths": 17820,
+        "correct_absent": 45,
+        "wrong": 0,
+        "wrong_absent": 0
+      },
+      {
+        "correct": 252,
+        "cells": 19440,
+        "lanes4": 810,
+        "depths": 16200,
+        "correct_absent": 42,
+        "wrong": 84,
+        "wrong_absent": 0
+      },
+      {
+        "correct": 222,
+        "cells": 19440,
+        "lanes4": 810,
+        "depths": 14850,
+        "correct_absent": 36,
+        "wrong": 156,
+        "wrong_absent": 0
+      },
+      {
+        "correct": 198,
+        "cells": 19440,
+        "lanes4": 1890,
+        "depths": 13770,
+        "correct_absent": 30,
+        "wrong": 216,
+        "wrong_absent": 0
+      },
+      {
+        "correct": 180,
+        "cells": 19440,
+        "lanes4": 1890,
+        "depths": 12960,
+        "correct_absent": 24,
+        "wrong": 264,
+        "wrong_absent": 0
+      },
+      {
+        "correct": 168,
+        "cells": 19440,
+        "lanes4": 1890,
+        "depths": 12420,
+        "correct_absent": 18,
+        "wrong": 300,
+        "wrong_absent": 0
+      }
+    ],
+    "monitor_fee1": [
+      {
+        "correct": 270,
+        "cells": 18630,
+        "lanes4": 810,
+        "depths": 17010,
+        "correct_absent": 45,
+        "wrong": 0,
+        "wrong_absent": 0
+      },
+      {
+        "correct": 216,
+        "cells": 17820,
+        "lanes4": 810,
+        "depths": 14580,
+        "correct_absent": 36,
+        "wrong": 72,
+        "wrong_absent": 0
+      },
+      {
+        "correct": 171,
+        "cells": 17145,
+        "lanes4": 810,
+        "depths": 12555,
+        "correct_absent": 27,
+        "wrong": 126,
+        "wrong_absent": 0
+      },
+      {
+        "correct": 135,
+        "cells": 16605,
+        "lanes4": 1890,
+        "depths": 10935,
+        "correct_absent": 18,
+        "wrong": 162,
+        "wrong_absent": 0
+      },
+      {
+        "correct": 108,
+        "cells": 16200,
+        "lanes4": 1890,
+        "depths": 9720,
+        "correct_absent": 9,
+        "wrong": 180,
+        "wrong_absent": 0
+      },
+      {
+        "correct": 90,
+        "cells": 15930,
+        "lanes4": 1890,
+        "depths": 8910,
+        "correct_absent": 0,
+        "wrong": 180,
+        "wrong_absent": 0
+      }
+    ]
+  }
+}

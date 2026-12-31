@@ -33,7 +33,7 @@ Both readers know the rule. They want to recover the last input after the machin
 
 The machine responded differently to the two possible inputs in either starting state. What changed between readers was access to history. An observer can miss a distinction the machine is sensitive to.
 
-Run from the repository root with Python 3.10+. Studies 00–10 and 12–16 use the standard library. Study 11 requires NumPy and its tests skip when NumPy is absent.
+Run from the repository root with Python 3.10+. Studies 00–10 and 12–17 use the standard library. Study 11 requires NumPy and its tests skip when NumPy is absent.
 
 ```sh
 python3 example.py
@@ -90,7 +90,7 @@ Run `python3 boundary.py` to reproduce the comparison.
 
 [Replication and rehearsal test](preparation/AUDIT.md) · [Experiment](preparation/run.py) · [Original results](preparation/results.json) · [Tests](test_preparation.py)
 
-## Seventeen studies
+## Eighteen studies
 
 | Study | Question | Result within the model |
 |---|---|---|
@@ -111,6 +111,9 @@ Run `python3 boundary.py` to reproduce the comparison.
 | [14 · Paying a predicted cost](FORECAST.md) | Does accurate loss prediction imply effective help? | In 576 probes with a unique source under one bit flip, every shortest sensor subset leads to the wrong costly action. |
 | [15 · Passage through a whirlpool](PASSAGE.md) | What survives when a visitor leaves? | Of 65,536 map pairs, 5,884 preserve some way to reveal an initial difference after every finite continuation. |
 | [16 · Balance](BALANCE.md) | Can private choices reach a joint optimum? | 5,135 worlds allow it. In 2,548 every starting configuration and improvement order reaches one. |
+| [17 · Exploration](EXPLORATION.md) | When should a shared lead redirect everyone? | At a four-round deadline, monitoring beats one meeting when free and loses when each report costs one unit. |
+
+[Which claims survive the whirlpool analogy?](ARGUMENTS.md) compares the philosophical proposals with prior work, counterexamples and the limits of these experiments.
 
 ## Where the evidence ends
 

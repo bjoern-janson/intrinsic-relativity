@@ -1,6 +1,6 @@
 # From one physical reality to many perspectives
 
-[Evidence, limits and prior work](EVIDENCE.md)
+[Evidence, limits and prior work](EVIDENCE.md) · [Arguments and counterexamples](ARGUMENTS.md)
 
 [Intrinsic Relativity](README.md) · [Studies](studies.json)
 

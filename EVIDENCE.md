@@ -8,7 +8,7 @@ The references are selected comparisons, not a systematic literature review.
 
 ## Which results could fail?
 
-The [common framework](IDENTIFIABILITY.md) connects the seventeen studies. The
+The [common framework](IDENTIFIABILITY.md) connects the eighteen studies. The
 two-probe guarantee would fail if any compatible A@2, A@3 record allowed
 all three pairs, or lose minimality if any one allowed probe always
 certified a member. The separate-reader claim would fail if a third
@@ -32,6 +32,7 @@ complement could be answered from either endpoint alone. See the
 | [14](FORECAST.md) | Exact census of minimum sensor subsets and a supplied decision rule | A shorter sufficient subset or different count of unanimous misses under the same channel challenges the result. The decision weight controls payment. |
 | [15](PASSAGE.md) | Exact reachability of a visible difference after an assumed encounter | A future display difference from an erased pair or an erasing path in a persistent case defeats the classification. Material retention and subjectivity are untested. |
 | [16](BALANCE.md) | Exact improvement paths and a threshold criterion from zero | A violating path under strict unilateral gains would refute the criterion. Changing the viability score or update rule changes the question. |
+| [17](EXPLORATION.md) | Exact schedules over 810 search worlds | A conflicting trajectory or incorrect crossover challenges the counts. Monitoring was added after the initial census. No human test of the numerical predictions. |
 
 A proof for all sizes and a test at a handful of sizes carry different
 weight. The all-size arguments in 05, 06 and 09 are in their documents.

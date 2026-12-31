@@ -184,6 +184,16 @@
       "assumptions": "Four binary contributors, threshold viability, strict unilateral private gains and exact payoff comparisons.",
       "result": "5135 of 9720 worlds admit a viable joint optimum with positive gains. 2548 reach one from every start under every improvement order.",
       "limit": "Fixed preferences and supplied payoff structure. No learned morality or general welfare criterion."
+    },
+    {
+      "id": "17",
+      "document": "EXPLORATION.md",
+      "run": "exploration.py",
+      "test": "test_exploration.py",
+      "results": "exploration.json",
+      "assumptions": "Three paths and 24 work units. One early hint, optional reliable marker. One meeting or follow-up monitoring.",
+      "result": "A single meeting after three rounds gives 330 hits in 810 worlds at unit cost. At a four-round deadline, monitoring wins at zero cost and loses at unit cost.",
+      "limit": "Supplied schedules, no learned motives. Monitoring added after initial comparison."
     }
   ],
   "evidence": "EVIDENCE.md",
