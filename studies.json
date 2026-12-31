@@ -275,6 +275,16 @@
       "assumptions": "Eight classical sites, fixed wiring, deterministic gates, uniform sources for statistical claims. Behavioral probes compare adjacent bits.",
       "result": "Eight of 256 local rules preserve every pattern. Rule 150 makes all 64 single-site pairs independent while five output sites recover a source bit. Two channels preserving the same original behavior information diverge after copying again.",
       "limit": "Rule 150 loses two bits on rings divisible by three. Repeated copying uses an external mechanism. No witness identity or atomic duplication test."
+    },
+    {
+      "id": "23",
+      "document": "MOVING.md",
+      "run": "moving.py",
+      "test": "test_moving.py",
+      "results": "moving.json",
+      "assumptions": "Independent fair tables, supplied histories, calibrated probes and odd majority memory.",
+      "result": "32/64 recover the table. Inverting the display only for preference updates reverses every outcome. Decoding before both updates restores every trajectory.",
+      "limit": "The preference update rule and probes are supplied. No measurement of experience or new interaction."
     }
   ],
   "evidence": "EVIDENCE.md",

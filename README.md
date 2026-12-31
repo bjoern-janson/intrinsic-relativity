@@ -37,7 +37,7 @@ Both readers know the rule. They want to recover the last input after the machin
 
 The machine responded differently to the two possible inputs in either starting state. What changed between readers was access to history. An observer can miss a distinction the machine is sensitive to.
 
-Run from the repository root with Python 3.10+. Studies 00–10, 12–17 and 22 use the standard library. Studies 11 and 18–21 require NumPy and their tests skip when NumPy is absent. Study 11’s [recorded training runs](preparation/AUDIT.md#reproduce) used Python 3.12.16 and NumPy 2.3.5. Exact replay can depend on the numerical platform.
+Run from the repository root with Python 3.10+. Studies 00–10, 12–17 and 22–23 use the standard library. Studies 11 and 18–21 require NumPy and their tests skip when NumPy is absent. Study 11’s [recorded training runs](preparation/AUDIT.md#reproduce) used Python 3.12.16 and NumPy 2.3.5. Exact replay can depend on the numerical platform.
 
 ```sh
 python3 example.py
@@ -94,7 +94,7 @@ Run `python3 boundary.py` to reproduce the comparison.
 
 [Replication and rehearsal test](preparation/AUDIT.md) · [Experiment](preparation/run.py) · [Original results](preparation/results.json) · [Tests](test_preparation.py)
 
-## Twenty-three studies
+## Twenty-four studies
 
 | Study | Question | Result within the model |
 |---|---|---|
@@ -121,6 +121,7 @@ Run `python3 boundary.py` to reproduce the comparison.
 | [20 · Daylight](PLANET.md) | Can a spinning sphere keep two cues in contact? | Tilting the axis from 0° to 30° leaves ten shared sites at half a turn. Pair accuracy rises from 25.83% to 93.80%. |
 | [21 · Environmental intelligence](ADAPT.md) | Can a controller improve a frozen reader by changing how cues arrive? | Task and delay selection raises accuracy from 94.82% to 96.36%. A separately trained fixed specialist wins the follow-up. |
 | [22 · The blind copy](BLIND.md) | Can a copier preserve an entire pattern while every single-site comparison looks independent? | Rule 150 preserves all 256 sources on eight sites. Any four output sites leave the first source bit unpredictable under uniform inputs. |
+| [23 · The moving question](MOVING.md) | Can a display change what a reader learns? | Inverting the signal to preferences reverses all 64 outcomes while both readers recover 32 tables. Decoding before both updates restores every trajectory. |
 
 [Which claims survive the whirlpool analogy?](ARGUMENTS.md) compares the philosophical proposals with prior work, counterexamples and the limits of these experiments.
 

@@ -92,6 +92,19 @@ to compute both the display invariant and the partial information about
 channel groups. This program evaluates criteria. It leaves open which
 criterion, if any, individuates a witness.
 
+## When the reader selects the next probe
+
+[Study 23](MOVING.md) separates the record used to identify a world from
+the history used to choose the next experiment. Evaluate both the final
+fraction of successes and which individual cases succeeded.
+
+- **Demonstrated in this controller.** An observation can change the
+  preference that selects the next probe. The update rule stays fixed.
+- **Open.** Which comparisons of scientific competence survive changes
+  in available probes, task weights and tolerances?
+- **Open.** At fixed resources, how much does acquiring a better model
+  change which physical outcomes a system can bring about?
+
 ## Intellectual neighbors
 
 - [Whitehead’s process philosophy](https://plato.stanford.edu/entries/whitehead/) offers a precedent for treating elementary events as experiential.

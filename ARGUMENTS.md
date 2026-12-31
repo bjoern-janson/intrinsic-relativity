@@ -80,6 +80,25 @@ say which assignments it excludes, why, and what independent observation
 would favor it. A thermometer meeting a proposed criterion is a
 consequence to accept or a reason to revise the criterion.
 
+## Could witnessing influence physical outcomes?
+
+Four proposals deserve separate treatment. They can overlap.
+
+1. Organized physical processes might give rise to experience.
+2. Experience might be intrinsic to physical interactions, even in the
+   absence of any unified witness.
+3. Witnessing might supply an additional physical interaction. This
+   fifth-force conjecture needs a specified coupling, a quantitative
+   observable and a prediction distinguishable from existing dynamics.
+4. An observer might use acquired knowledge to build better instruments
+   and so increase its influence. Ordinary feedback could suffice.
+
+[Study 23](MOVING.md) supplies a feedback mechanism. Every change follows
+from the declared transitions. It gives no evidence for a fifth force,
+for experience, or for an increase in physical influence. To test the
+fourth proposal, compare achievable outcomes at equal resources with and
+without the learned information.
+
 ## Merger and the missing denominator
 
 [Parfit's fission cases](https://plato.stanford.edu/entries/identity-ethics/)

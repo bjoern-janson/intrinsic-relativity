@@ -1,0 +1,53 @@
+{
+  "live_to_invert": {
+    "1 to 2": 32,
+    "2 to 1": 32
+  },
+  "odd_lengths": {
+    "1": {
+      "complete": 8,
+      "total": 16
+    },
+    "3": {
+      "complete": 32,
+      "total": 64
+    },
+    "5": {
+      "complete": 128,
+      "total": 256
+    },
+    "7": {
+      "complete": 512,
+      "total": 1024
+    },
+    "9": {
+      "complete": 2048,
+      "total": 4096
+    }
+  },
+  "remaining_tables": {
+    "blind": {
+      "1": 16,
+      "2": 16,
+      "4": 32
+    },
+    "decoded": {
+      "1": 32,
+      "2": 32
+    },
+    "explore": {
+      "1": 64
+    },
+    "frozen": {
+      "2": 64
+    },
+    "invert": {
+      "1": 32,
+      "2": 32
+    },
+    "live": {
+      "1": 32,
+      "2": 32
+    }
+  }
+}
