@@ -250,6 +250,21 @@
       "result": "At half a turn the fixed-vector pair score rises from 529 to 1921 of 2048 when tilt increases from 0 to 30 degrees.",
       "limit": "Designed sampling geometry. A separate readout per delay does not test transfer to unseen phases.",
       "visual": "planet.html"
+    },
+    {
+      "id": "21",
+      "document": "ADAPT.md",
+      "run": "adapt.py",
+      "test": "test_adapt.py",
+      "results": "adapt.json",
+      "assumptions": "Known task and delay, shared frozen decoder, full feedback on 32 configurations.",
+      "result": "Context selection scores 96.36% versus 94.82% for one calibrated setting across 32 worlds.",
+      "limit": "New noise on familiar pairs. A separately fitted fixed specialist beats local context selection in all 16 follow-up worlds.",
+      "extensions": [
+        "ADAPT_PLAN.md",
+        "adapt_check.py",
+        "adapt_check.json"
+      ]
     }
   ],
   "evidence": "EVIDENCE.md",

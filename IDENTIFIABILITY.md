@@ -184,7 +184,7 @@ For the [four-bit hidden family](DELAYED.md),
 every pair survives every allowed delayed map. No member is common to all
 six pairs. The guarantee depends on the family and the available writes.
 
-## How the twenty-one studies fit
+## How the twenty-two studies fit
 
 | Study | Question or stress test | What is supplied or withheld |
 |---|---|---|
@@ -209,6 +209,7 @@ six pairs. The guarantee depends on the family and the available writes.
 | [18](SPIN.md) | Does improved prediction locate the memory? | Resetting fast state leaves learned readout statistics intact. The boost inverse assumes a fixed field. |
 | [19](VORTEX.md) | Is separate readability sufficient for a joint decision? | A linear head can recover each identity but cannot strictly solve the full noiseless Latin square from disjoint additive features. |
 | [20](PLANET.md) | Does recoverability at every sampled delay imply a shared linear reader generalizes? | At 90° with internal rotation, delay-specific fits score 99.79% versus 26.04% at unseen delays for a shared reader. |
+| [21](ADAPT.md) | Can the requested distinction guide the intervention before a record forms? | Choosing exposure and memory settings by task and delay improves a frozen reader by 1.54 percentage points. The task is supplied. |
 
 ## Scope and reproduction
 

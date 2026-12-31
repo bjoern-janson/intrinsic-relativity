@@ -8,7 +8,7 @@ The references are selected comparisons, not a systematic literature review.
 
 ## Which results could fail?
 
-The [common framework](IDENTIFIABILITY.md) connects the twenty-one studies. The
+The [common framework](IDENTIFIABILITY.md) connects the twenty-two studies. The
 two-probe guarantee would fail if any compatible A@2, A@3 record allowed
 all three pairs, or lose minimality if any one allowed probe always
 certified a member. The separate-reader claim would fail if a third
@@ -36,6 +36,7 @@ complement could be answered from either endpoint alone. See the
 | [18](SPIN.md) | Exploratory paired comparisons of fixed reservoirs | The ranking reverses with loop count. Delay results depend on coupling and refitting. No replication of a language benchmark. |
 | [19](VORTEX.md) | Synthetic paired-cue test with known delays | Uniform-speed exchange reproduces the rebound. Individual decoding is a follow-up. Joint access or nonlinear readouts change the question. |
 | [20](PLANET.md) | Rotating binary exposure mask with fixed or internally rotating memories | A full-turn return is imposed for fixed vectors. Separate delay fits can conceal failure on unseen phases. |
+| [21](ADAPT.md) | Full calibration feedback across 32 settings, known task and delay, shared frozen decoder | A nonpositive paired gain defeats the primary prediction. A fixed specialist wins all 16 follow-up worlds, limiting the claim to the shared decoder. |
 
 A proof for all sizes and a test at a handful of sizes carry different
 weight. The all-size arguments in 05, 06 and 09 are in their documents.

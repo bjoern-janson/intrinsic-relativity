@@ -1,0 +1,160 @@
+{
+  "transfer": [
+    [
+      7,
+      0,
+      20
+    ],
+    [
+      7,
+      3,
+      28
+    ]
+  ],
+  "rows": [
+    {
+      "seed": 160,
+      "context": 743,
+      "fixed": 733,
+      "transferred": 746,
+      "specialist": 766,
+      "specialist_oracle": 766,
+      "fixed_oracle": 733
+    },
+    {
+      "seed": 161,
+      "context": 737,
+      "fixed": 724,
+      "transferred": 740,
+      "specialist": 757,
+      "specialist_oracle": 760,
+      "fixed_oracle": 727
+    },
+    {
+      "seed": 162,
+      "context": 725,
+      "fixed": 722,
+      "transferred": 735,
+      "specialist": 745,
+      "specialist_oracle": 757,
+      "fixed_oracle": 734
+    },
+    {
+      "seed": 163,
+      "context": 743,
+      "fixed": 709,
+      "transferred": 738,
+      "specialist": 755,
+      "specialist_oracle": 762,
+      "fixed_oracle": 714
+    },
+    {
+      "seed": 164,
+      "context": 746,
+      "fixed": 738,
+      "transferred": 750,
+      "specialist": 765,
+      "specialist_oracle": 767,
+      "fixed_oracle": 738
+    },
+    {
+      "seed": 165,
+      "context": 738,
+      "fixed": 733,
+      "transferred": 739,
+      "specialist": 761,
+      "specialist_oracle": 762,
+      "fixed_oracle": 733
+    },
+    {
+      "seed": 166,
+      "context": 725,
+      "fixed": 717,
+      "transferred": 736,
+      "specialist": 755,
+      "specialist_oracle": 755,
+      "fixed_oracle": 722
+    },
+    {
+      "seed": 167,
+      "context": 735,
+      "fixed": 714,
+      "transferred": 738,
+      "specialist": 758,
+      "specialist_oracle": 759,
+      "fixed_oracle": 723
+    },
+    {
+      "seed": 168,
+      "context": 753,
+      "fixed": 736,
+      "transferred": 744,
+      "specialist": 757,
+      "specialist_oracle": 763,
+      "fixed_oracle": 740
+    },
+    {
+      "seed": 169,
+      "context": 735,
+      "fixed": 732,
+      "transferred": 741,
+      "specialist": 756,
+      "specialist_oracle": 763,
+      "fixed_oracle": 732
+    },
+    {
+      "seed": 170,
+      "context": 755,
+      "fixed": 755,
+      "transferred": 762,
+      "specialist": 763,
+      "specialist_oracle": 763,
+      "fixed_oracle": 755
+    },
+    {
+      "seed": 171,
+      "context": 730,
+      "fixed": 711,
+      "transferred": 741,
+      "specialist": 760,
+      "specialist_oracle": 760,
+      "fixed_oracle": 720
+    },
+    {
+      "seed": 172,
+      "context": 732,
+      "fixed": 710,
+      "transferred": 736,
+      "specialist": 755,
+      "specialist_oracle": 758,
+      "fixed_oracle": 721
+    },
+    {
+      "seed": 173,
+      "context": 731,
+      "fixed": 730,
+      "transferred": 736,
+      "specialist": 759,
+      "specialist_oracle": 759,
+      "fixed_oracle": 741
+    },
+    {
+      "seed": 174,
+      "context": 729,
+      "fixed": 726,
+      "transferred": 738,
+      "specialist": 757,
+      "specialist_oracle": 760,
+      "fixed_oracle": 736
+    },
+    {
+      "seed": 175,
+      "context": 749,
+      "fixed": 729,
+      "transferred": 752,
+      "specialist": 758,
+      "specialist_oracle": 766,
+      "fixed_oracle": 732
+    }
+  ]
+}
