@@ -102,3 +102,40 @@ OPENBLAS_NUM_THREADS=1 python3 -m unittest -v test_preparation
 [Tests](../test_preparation.py) regenerate both result sets, check disjoint
 splits, reconcile totals and exercise the conflict diagnostic with a wrong
 teacher. Exact training outputs may differ across numerical platforms.
+
+## Follow-up · Do the lessons flag mistakes without an oracle?
+
+The earlier diagnostic uses verified labels. This makes a conflict a
+proof of failure. It also guarantees that **every success is unflagged**.
+Among one-route predictions passing this check, only 47 of 250 were
+correct. At three routes it was one of six. Neither fraction establishes
+what the network computed.
+
+We repeated the one-route split using every training label as written,
+including teacher mistakes. Mark a chosen route if a lesson for that route
+shares exactly one endpoint with the query. The flag sees no true edges.
+The evaluator still uses them to define eligible tasks and score answers.
+We also ran 64 additional seeds from the same generator.
+
+| World seeds | Flagged choices | Hits among flagged | Hits among clear | Expected flags under uniform route choice |
+|---|---:|---:|---:|---:|
+| 16–79 | 2,192 / 2,201 | 44 / 2,192 | 3 / 9 | 987 |
+| 80–143 | 2,189 / 2,211 | 66 / 2,189 | 4 / 22 | 994.5 |
+
+The uniform expectation sums the number of distinct flagged routes per
+query and divides by eight. The earlier cohort has 7,896 such options,
+the additional cohort 7,956. These are pooled descriptive comparisons.
+The clear group is small and tasks within each world share training.
+
+The student overwhelmingly **selects** routes with endpoint conflicts.
+An unverified flag catches many errors partly because it flags almost
+everything. Rejecting flagged predictions would also discard 44 of 47
+and 66 of 70 successes. A correct answer with a flag proves at least
+one conflicting teacher label is wrong. One possible explanation for
+the pattern is reuse of labels associated with either endpoint. Testing
+that mechanism would require intervening on the training associations.
+
+[Code](conflicts.py) · [Per-world counts](conflicts.json) · [Checks](../test_conflicts.py)
+
+Run `OPENBLAS_NUM_THREADS=1 python3 -m preparation.conflicts` from the root.
+The original audit and trainer are unchanged.

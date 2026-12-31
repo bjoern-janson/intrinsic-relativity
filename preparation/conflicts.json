@@ -1,0 +1,968 @@
+{
+  "16": {
+    "totals": {
+      "flag": 2192,
+      "flag_hit": 44,
+      "verified_conflicts": 1951,
+      "flagged_options": 7896,
+      "valid_options": 2568,
+      "clear": 9,
+      "clear_hit": 3
+    },
+    "worlds": [
+      {
+        "flag": 23,
+        "flag_hit": 1,
+        "verified_conflicts": 18,
+        "flagged_options": 53,
+        "valid_options": 30
+      },
+      {
+        "flag": 29,
+        "flag_hit": 0,
+        "verified_conflicts": 29,
+        "flagged_options": 101,
+        "valid_options": 33
+      },
+      {
+        "flag": 44,
+        "flag_hit": 1,
+        "verified_conflicts": 40,
+        "flagged_options": 183,
+        "valid_options": 49
+      },
+      {
+        "flag": 34,
+        "flag_hit": 0,
+        "verified_conflicts": 32,
+        "flagged_options": 114,
+        "valid_options": 44,
+        "clear": 2,
+        "clear_hit": 1
+      },
+      {
+        "flag": 46,
+        "flag_hit": 0,
+        "verified_conflicts": 42,
+        "flagged_options": 169,
+        "valid_options": 54
+      },
+      {
+        "flag": 34,
+        "flag_hit": 0,
+        "verified_conflicts": 29,
+        "flagged_options": 118,
+        "valid_options": 40
+      },
+      {
+        "flag": 39,
+        "flag_hit": 0,
+        "verified_conflicts": 37,
+        "flagged_options": 168,
+        "valid_options": 43
+      },
+      {
+        "flag": 31,
+        "flag_hit": 0,
+        "verified_conflicts": 29,
+        "flagged_options": 108,
+        "valid_options": 37
+      },
+      {
+        "flag": 36,
+        "flag_hit": 1,
+        "verified_conflicts": 32,
+        "flagged_options": 117,
+        "valid_options": 41
+      },
+      {
+        "flag": 27,
+        "flag_hit": 2,
+        "verified_conflicts": 18,
+        "flagged_options": 83,
+        "valid_options": 33,
+        "clear": 1,
+        "clear_hit": 1
+      },
+      {
+        "flag": 43,
+        "flag_hit": 1,
+        "verified_conflicts": 40,
+        "flagged_options": 196,
+        "valid_options": 45
+      },
+      {
+        "flag": 41,
+        "flag_hit": 1,
+        "verified_conflicts": 37,
+        "flagged_options": 143,
+        "valid_options": 47
+      },
+      {
+        "flag": 43,
+        "flag_hit": 0,
+        "verified_conflicts": 40,
+        "flagged_options": 163,
+        "valid_options": 48
+      },
+      {
+        "flag": 39,
+        "flag_hit": 2,
+        "verified_conflicts": 34,
+        "flagged_options": 132,
+        "valid_options": 47
+      },
+      {
+        "flag": 25,
+        "flag_hit": 0,
+        "verified_conflicts": 23,
+        "flagged_options": 73,
+        "valid_options": 30
+      },
+      {
+        "flag": 40,
+        "flag_hit": 0,
+        "verified_conflicts": 37,
+        "flagged_options": 141,
+        "valid_options": 46
+      },
+      {
+        "flag": 41,
+        "flag_hit": 0,
+        "verified_conflicts": 39,
+        "flagged_options": 148,
+        "valid_options": 51
+      },
+      {
+        "flag": 30,
+        "flag_hit": 0,
+        "verified_conflicts": 28,
+        "flagged_options": 99,
+        "valid_options": 38
+      },
+      {
+        "flag": 36,
+        "flag_hit": 3,
+        "verified_conflicts": 29,
+        "flagged_options": 126,
+        "valid_options": 40
+      },
+      {
+        "flag": 29,
+        "flag_hit": 0,
+        "verified_conflicts": 29,
+        "flagged_options": 100,
+        "valid_options": 35,
+        "clear": 1,
+        "clear_hit": 0
+      },
+      {
+        "flag": 59,
+        "flag_hit": 0,
+        "verified_conflicts": 59,
+        "flagged_options": 287,
+        "valid_options": 66
+      },
+      {
+        "flag": 43,
+        "flag_hit": 0,
+        "verified_conflicts": 41,
+        "flagged_options": 158,
+        "valid_options": 49
+      },
+      {
+        "flag": 26,
+        "flag_hit": 0,
+        "verified_conflicts": 18,
+        "flagged_options": 80,
+        "valid_options": 28
+      },
+      {
+        "flag": 33,
+        "flag_hit": 0,
+        "verified_conflicts": 32,
+        "flagged_options": 127,
+        "valid_options": 35
+      },
+      {
+        "flag": 44,
+        "flag_hit": 1,
+        "verified_conflicts": 39,
+        "flagged_options": 176,
+        "valid_options": 48
+      },
+      {
+        "flag": 33,
+        "flag_hit": 0,
+        "verified_conflicts": 33,
+        "flagged_options": 122,
+        "valid_options": 42
+      },
+      {
+        "flag": 36,
+        "flag_hit": 0,
+        "verified_conflicts": 31,
+        "flagged_options": 131,
+        "valid_options": 37
+      },
+      {
+        "flag": 40,
+        "flag_hit": 0,
+        "verified_conflicts": 37,
+        "flagged_options": 136,
+        "valid_options": 45
+      },
+      {
+        "flag": 34,
+        "flag_hit": 2,
+        "verified_conflicts": 30,
+        "flagged_options": 112,
+        "valid_options": 39
+      },
+      {
+        "flag": 36,
+        "flag_hit": 1,
+        "verified_conflicts": 31,
+        "flagged_options": 142,
+        "valid_options": 37
+      },
+      {
+        "flag": 31,
+        "flag_hit": 1,
+        "verified_conflicts": 29,
+        "flagged_options": 101,
+        "valid_options": 39,
+        "clear": 1,
+        "clear_hit": 0
+      },
+      {
+        "flag": 22,
+        "flag_hit": 2,
+        "verified_conflicts": 20,
+        "flagged_options": 58,
+        "valid_options": 28
+      },
+      {
+        "flag": 21,
+        "flag_hit": 1,
+        "verified_conflicts": 17,
+        "flagged_options": 75,
+        "valid_options": 28
+      },
+      {
+        "flag": 25,
+        "flag_hit": 2,
+        "verified_conflicts": 17,
+        "flagged_options": 75,
+        "valid_options": 31,
+        "clear": 1,
+        "clear_hit": 0
+      },
+      {
+        "flag": 38,
+        "flag_hit": 1,
+        "verified_conflicts": 35,
+        "flagged_options": 144,
+        "valid_options": 51
+      },
+      {
+        "flag": 38,
+        "flag_hit": 0,
+        "verified_conflicts": 36,
+        "flagged_options": 127,
+        "valid_options": 43
+      },
+      {
+        "flag": 54,
+        "flag_hit": 0,
+        "verified_conflicts": 53,
+        "flagged_options": 237,
+        "valid_options": 63
+      },
+      {
+        "flag": 23,
+        "flag_hit": 1,
+        "verified_conflicts": 16,
+        "flagged_options": 59,
+        "valid_options": 32,
+        "clear": 1,
+        "clear_hit": 0
+      },
+      {
+        "flag": 34,
+        "flag_hit": 1,
+        "verified_conflicts": 32,
+        "flagged_options": 123,
+        "valid_options": 42
+      },
+      {
+        "flag": 37,
+        "flag_hit": 0,
+        "verified_conflicts": 37,
+        "flagged_options": 139,
+        "valid_options": 43
+      },
+      {
+        "flag": 40,
+        "flag_hit": 2,
+        "verified_conflicts": 36,
+        "flagged_options": 136,
+        "valid_options": 46
+      },
+      {
+        "flag": 44,
+        "flag_hit": 1,
+        "verified_conflicts": 39,
+        "flagged_options": 146,
+        "valid_options": 51
+      },
+      {
+        "flag": 28,
+        "flag_hit": 2,
+        "verified_conflicts": 24,
+        "flagged_options": 91,
+        "valid_options": 34
+      },
+      {
+        "flag": 39,
+        "flag_hit": 1,
+        "verified_conflicts": 36,
+        "flagged_options": 136,
+        "valid_options": 42
+      },
+      {
+        "flag": 31,
+        "flag_hit": 2,
+        "verified_conflicts": 19,
+        "flagged_options": 116,
+        "valid_options": 42
+      },
+      {
+        "flag": 14,
+        "flag_hit": 1,
+        "verified_conflicts": 12,
+        "flagged_options": 38,
+        "valid_options": 18,
+        "clear": 1,
+        "clear_hit": 0
+      },
+      {
+        "flag": 51,
+        "flag_hit": 0,
+        "verified_conflicts": 50,
+        "flagged_options": 220,
+        "valid_options": 58
+      },
+      {
+        "flag": 34,
+        "flag_hit": 1,
+        "verified_conflicts": 23,
+        "flagged_options": 126,
+        "valid_options": 37
+      },
+      {
+        "flag": 33,
+        "flag_hit": 0,
+        "verified_conflicts": 31,
+        "flagged_options": 103,
+        "valid_options": 38
+      },
+      {
+        "flag": 24,
+        "flag_hit": 0,
+        "verified_conflicts": 20,
+        "flagged_options": 92,
+        "valid_options": 28
+      },
+      {
+        "flag": 17,
+        "flag_hit": 0,
+        "verified_conflicts": 13,
+        "flagged_options": 53,
+        "valid_options": 20
+      },
+      {
+        "flag": 35,
+        "flag_hit": 2,
+        "verified_conflicts": 31,
+        "flagged_options": 103,
+        "valid_options": 39
+      },
+      {
+        "flag": 29,
+        "flag_hit": 0,
+        "verified_conflicts": 22,
+        "flagged_options": 93,
+        "valid_options": 38,
+        "clear": 1,
+        "clear_hit": 1
+      },
+      {
+        "flag": 26,
+        "flag_hit": 0,
+        "verified_conflicts": 23,
+        "flagged_options": 79,
+        "valid_options": 32
+      },
+      {
+        "flag": 33,
+        "flag_hit": 0,
+        "verified_conflicts": 29,
+        "flagged_options": 131,
+        "valid_options": 40
+      },
+      {
+        "flag": 28,
+        "flag_hit": 2,
+        "verified_conflicts": 22,
+        "flagged_options": 86,
+        "valid_options": 35
+      },
+      {
+        "flag": 38,
+        "flag_hit": 2,
+        "verified_conflicts": 33,
+        "flagged_options": 160,
+        "valid_options": 47
+      },
+      {
+        "flag": 32,
+        "flag_hit": 0,
+        "verified_conflicts": 29,
+        "flagged_options": 115,
+        "valid_options": 35
+      },
+      {
+        "flag": 37,
+        "flag_hit": 1,
+        "verified_conflicts": 30,
+        "flagged_options": 140,
+        "valid_options": 40
+      },
+      {
+        "flag": 31,
+        "flag_hit": 1,
+        "verified_conflicts": 28,
+        "flagged_options": 97,
+        "valid_options": 39
+      },
+      {
+        "flag": 28,
+        "flag_hit": 0,
+        "verified_conflicts": 27,
+        "flagged_options": 91,
+        "valid_options": 32
+      },
+      {
+        "flag": 51,
+        "flag_hit": 0,
+        "verified_conflicts": 51,
+        "flagged_options": 236,
+        "valid_options": 59
+      },
+      {
+        "flag": 24,
+        "flag_hit": 1,
+        "verified_conflicts": 18,
+        "flagged_options": 63,
+        "valid_options": 29
+      },
+      {
+        "flag": 28,
+        "flag_hit": 0,
+        "verified_conflicts": 20,
+        "flagged_options": 101,
+        "valid_options": 32
+      }
+    ]
+  },
+  "80": {
+    "totals": {
+      "flag": 2189,
+      "flag_hit": 66,
+      "verified_conflicts": 1893,
+      "flagged_options": 7956,
+      "valid_options": 2544,
+      "clear": 22,
+      "clear_hit": 4
+    },
+    "worlds": [
+      {
+        "flag": 19,
+        "flag_hit": 1,
+        "verified_conflicts": 13,
+        "flagged_options": 64,
+        "valid_options": 19
+      },
+      {
+        "flag": 19,
+        "flag_hit": 1,
+        "verified_conflicts": 11,
+        "flagged_options": 47,
+        "valid_options": 24
+      },
+      {
+        "flag": 43,
+        "flag_hit": 0,
+        "verified_conflicts": 38,
+        "flagged_options": 171,
+        "valid_options": 46
+      },
+      {
+        "flag": 41,
+        "flag_hit": 0,
+        "verified_conflicts": 34,
+        "flagged_options": 148,
+        "valid_options": 45
+      },
+      {
+        "clear": 1,
+        "clear_hit": 0,
+        "verified_conflicts": 30,
+        "flagged_options": 140,
+        "valid_options": 40,
+        "flag": 36,
+        "flag_hit": 3
+      },
+      {
+        "flag": 41,
+        "flag_hit": 0,
+        "verified_conflicts": 37,
+        "flagged_options": 161,
+        "valid_options": 46
+      },
+      {
+        "flag": 22,
+        "flag_hit": 2,
+        "verified_conflicts": 14,
+        "flagged_options": 63,
+        "valid_options": 28
+      },
+      {
+        "flag": 31,
+        "flag_hit": 2,
+        "verified_conflicts": 27,
+        "flagged_options": 101,
+        "valid_options": 34
+      },
+      {
+        "flag": 50,
+        "flag_hit": 0,
+        "verified_conflicts": 44,
+        "flagged_options": 212,
+        "valid_options": 54
+      },
+      {
+        "flag": 26,
+        "flag_hit": 3,
+        "verified_conflicts": 19,
+        "flagged_options": 88,
+        "valid_options": 32
+      },
+      {
+        "flag": 40,
+        "flag_hit": 0,
+        "verified_conflicts": 34,
+        "flagged_options": 172,
+        "valid_options": 44
+      },
+      {
+        "flag": 30,
+        "flag_hit": 1,
+        "verified_conflicts": 26,
+        "flagged_options": 99,
+        "valid_options": 38
+      },
+      {
+        "flag": 23,
+        "flag_hit": 1,
+        "verified_conflicts": 18,
+        "flagged_options": 81,
+        "valid_options": 25
+      },
+      {
+        "flag": 41,
+        "flag_hit": 0,
+        "verified_conflicts": 40,
+        "flagged_options": 164,
+        "valid_options": 49
+      },
+      {
+        "flag": 44,
+        "flag_hit": 2,
+        "verified_conflicts": 34,
+        "flagged_options": 182,
+        "valid_options": 48
+      },
+      {
+        "flag": 42,
+        "flag_hit": 1,
+        "verified_conflicts": 37,
+        "flagged_options": 165,
+        "valid_options": 48,
+        "clear": 2,
+        "clear_hit": 0
+      },
+      {
+        "flag": 34,
+        "flag_hit": 0,
+        "verified_conflicts": 31,
+        "flagged_options": 124,
+        "valid_options": 44
+      },
+      {
+        "flag": 44,
+        "flag_hit": 2,
+        "verified_conflicts": 40,
+        "flagged_options": 156,
+        "valid_options": 49
+      },
+      {
+        "clear": 1,
+        "clear_hit": 0,
+        "verified_conflicts": 15,
+        "flagged_options": 51,
+        "valid_options": 36,
+        "flag": 21,
+        "flag_hit": 0
+      },
+      {
+        "flag": 30,
+        "flag_hit": 1,
+        "verified_conflicts": 22,
+        "flagged_options": 99,
+        "valid_options": 33
+      },
+      {
+        "flag": 35,
+        "flag_hit": 0,
+        "verified_conflicts": 33,
+        "flagged_options": 128,
+        "valid_options": 39,
+        "clear": 1,
+        "clear_hit": 1
+      },
+      {
+        "flag": 45,
+        "flag_hit": 0,
+        "verified_conflicts": 45,
+        "flagged_options": 198,
+        "valid_options": 49
+      },
+      {
+        "flag": 33,
+        "flag_hit": 0,
+        "verified_conflicts": 29,
+        "flagged_options": 105,
+        "valid_options": 38
+      },
+      {
+        "flag": 26,
+        "flag_hit": 2,
+        "verified_conflicts": 21,
+        "flagged_options": 78,
+        "valid_options": 31
+      },
+      {
+        "clear": 3,
+        "clear_hit": 0,
+        "verified_conflicts": 5,
+        "flagged_options": 27,
+        "valid_options": 18,
+        "flag": 14,
+        "flag_hit": 1
+      },
+      {
+        "flag": 23,
+        "flag_hit": 0,
+        "verified_conflicts": 19,
+        "flagged_options": 68,
+        "valid_options": 31,
+        "clear": 4,
+        "clear_hit": 1
+      },
+      {
+        "flag": 48,
+        "flag_hit": 1,
+        "verified_conflicts": 47,
+        "flagged_options": 217,
+        "valid_options": 50
+      },
+      {
+        "flag": 28,
+        "flag_hit": 2,
+        "verified_conflicts": 20,
+        "flagged_options": 100,
+        "valid_options": 35
+      },
+      {
+        "flag": 29,
+        "flag_hit": 1,
+        "verified_conflicts": 27,
+        "flagged_options": 89,
+        "valid_options": 39
+      },
+      {
+        "flag": 39,
+        "flag_hit": 5,
+        "verified_conflicts": 32,
+        "flagged_options": 135,
+        "valid_options": 44
+      },
+      {
+        "flag": 38,
+        "flag_hit": 1,
+        "verified_conflicts": 35,
+        "flagged_options": 155,
+        "valid_options": 42
+      },
+      {
+        "flag": 47,
+        "flag_hit": 3,
+        "verified_conflicts": 40,
+        "flagged_options": 191,
+        "valid_options": 51
+      },
+      {
+        "flag": 33,
+        "flag_hit": 1,
+        "verified_conflicts": 27,
+        "flagged_options": 113,
+        "valid_options": 35
+      },
+      {
+        "flag": 54,
+        "flag_hit": 1,
+        "verified_conflicts": 52,
+        "flagged_options": 251,
+        "valid_options": 59
+      },
+      {
+        "flag": 38,
+        "flag_hit": 1,
+        "verified_conflicts": 37,
+        "flagged_options": 138,
+        "valid_options": 42
+      },
+      {
+        "flag": 40,
+        "flag_hit": 3,
+        "verified_conflicts": 30,
+        "flagged_options": 128,
+        "valid_options": 49
+      },
+      {
+        "flag": 28,
+        "flag_hit": 0,
+        "verified_conflicts": 25,
+        "flagged_options": 97,
+        "valid_options": 33
+      },
+      {
+        "flag": 33,
+        "flag_hit": 1,
+        "verified_conflicts": 24,
+        "flagged_options": 118,
+        "valid_options": 38
+      },
+      {
+        "flag": 47,
+        "flag_hit": 0,
+        "verified_conflicts": 45,
+        "flagged_options": 197,
+        "valid_options": 49
+      },
+      {
+        "flag": 40,
+        "flag_hit": 1,
+        "verified_conflicts": 34,
+        "flagged_options": 142,
+        "valid_options": 50
+      },
+      {
+        "flag": 40,
+        "flag_hit": 0,
+        "verified_conflicts": 38,
+        "flagged_options": 158,
+        "valid_options": 47
+      },
+      {
+        "flag": 30,
+        "flag_hit": 2,
+        "verified_conflicts": 24,
+        "flagged_options": 115,
+        "valid_options": 37,
+        "clear": 1,
+        "clear_hit": 1
+      },
+      {
+        "flag": 36,
+        "flag_hit": 2,
+        "verified_conflicts": 33,
+        "flagged_options": 113,
+        "valid_options": 42
+      },
+      {
+        "flag": 46,
+        "flag_hit": 0,
+        "verified_conflicts": 44,
+        "flagged_options": 185,
+        "valid_options": 55,
+        "clear": 1,
+        "clear_hit": 0
+      },
+      {
+        "flag": 33,
+        "flag_hit": 0,
+        "verified_conflicts": 33,
+        "flagged_options": 93,
+        "valid_options": 48,
+        "clear": 1,
+        "clear_hit": 0
+      },
+      {
+        "flag": 39,
+        "flag_hit": 0,
+        "verified_conflicts": 39,
+        "flagged_options": 152,
+        "valid_options": 45
+      },
+      {
+        "flag": 29,
+        "flag_hit": 1,
+        "verified_conflicts": 27,
+        "flagged_options": 119,
+        "valid_options": 34
+      },
+      {
+        "flag": 28,
+        "flag_hit": 2,
+        "verified_conflicts": 22,
+        "flagged_options": 78,
+        "valid_options": 33,
+        "clear": 1,
+        "clear_hit": 0
+      },
+      {
+        "flag": 27,
+        "flag_hit": 0,
+        "verified_conflicts": 27,
+        "flagged_options": 86,
+        "valid_options": 29
+      },
+      {
+        "flag": 45,
+        "flag_hit": 1,
+        "verified_conflicts": 42,
+        "flagged_options": 163,
+        "valid_options": 49
+      },
+      {
+        "flag": 43,
+        "flag_hit": 0,
+        "verified_conflicts": 43,
+        "flagged_options": 172,
+        "valid_options": 50
+      },
+      {
+        "flag": 22,
+        "flag_hit": 0,
+        "verified_conflicts": 21,
+        "flagged_options": 70,
+        "valid_options": 28
+      },
+      {
+        "flag": 42,
+        "flag_hit": 1,
+        "verified_conflicts": 36,
+        "flagged_options": 140,
+        "valid_options": 49,
+        "clear": 1,
+        "clear_hit": 1
+      },
+      {
+        "flag": 41,
+        "flag_hit": 2,
+        "verified_conflicts": 35,
+        "flagged_options": 154,
+        "valid_options": 48
+      },
+      {
+        "flag": 27,
+        "flag_hit": 2,
+        "verified_conflicts": 13,
+        "flagged_options": 59,
+        "valid_options": 31
+      },
+      {
+        "flag": 51,
+        "flag_hit": 0,
+        "verified_conflicts": 45,
+        "flagged_options": 219,
+        "valid_options": 56
+      },
+      {
+        "flag": 23,
+        "flag_hit": 1,
+        "verified_conflicts": 16,
+        "flagged_options": 71,
+        "valid_options": 31
+      },
+      {
+        "flag": 28,
+        "flag_hit": 0,
+        "verified_conflicts": 26,
+        "flagged_options": 79,
+        "valid_options": 30
+      },
+      {
+        "flag": 19,
+        "flag_hit": 1,
+        "verified_conflicts": 16,
+        "flagged_options": 54,
+        "valid_options": 29,
+        "clear": 1,
+        "clear_hit": 0
+      },
+      {
+        "flag": 31,
+        "flag_hit": 3,
+        "verified_conflicts": 28,
+        "flagged_options": 111,
+        "valid_options": 33
+      },
+      {
+        "flag": 18,
+        "flag_hit": 1,
+        "verified_conflicts": 15,
+        "flagged_options": 43,
+        "valid_options": 26,
+        "clear": 3,
+        "clear_hit": 0
+      },
+      {
+        "flag": 31,
+        "flag_hit": 2,
+        "verified_conflicts": 22,
+        "flagged_options": 117,
+        "valid_options": 34
+      },
+      {
+        "flag": 37,
+        "flag_hit": 0,
+        "verified_conflicts": 34,
+        "flagged_options": 145,
+        "valid_options": 43
+      },
+      {
+        "flag": 28,
+        "flag_hit": 1,
+        "verified_conflicts": 23,
+        "flagged_options": 97,
+        "valid_options": 33,
+        "clear": 1,
+        "clear_hit": 0
+      }
+    ]
+  }
+}

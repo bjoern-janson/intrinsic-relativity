@@ -86,6 +86,8 @@ There is also a temporal limitation. The arrows at zero come from separate trial
 
 **Consequence for witnessing.** A proposal cannot both infer a unique partition from the abstract reversible state transitions alone and always agree with physical one-step cycle groups. It must specify what makes a channel the same part across contexts, give up agreement with that criterion, or leave multiple assignments open. The argument does not force any particular number of experiences. It also leaves open whether the physically privileged bit decomposition can itself be justified.
 
+[Complete invariant and partial calibration](INVARIANTS.md) gives the general reversible classification and the exact set of compatible partitions after any subset of individual flip queries.
+
 ## Prior work and verification
 
 [Isomorphic Boolean networks and dense interaction graphs](https://arxiv.org/abs/2105.01914) studies the variation of interaction graphs under state isomorphism. [Integrated Information Theory and Isomorphic Feed-Forward Philosophical Zombies](https://arxiv.org/abs/1908.09621) discusses relabelling and feedback in a consciousness context. [On separating systems of a finite set](https://www.sciencedirect.com/science/article/pii/S0021980066800248) concerns the combinatorial calibration problem. The broad objection to representation-dependent feedback has precedents. The specific comparison here joins fixed starting interventions, weight preservation, all cycle partitions and two exact calibration costs. No priority claim is made.

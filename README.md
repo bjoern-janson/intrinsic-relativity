@@ -6,6 +6,8 @@ Liquid Wood Labs · [Identifiability](IDENTIFIABILITY.md) · [Research framework
 
 In the 768 three-bit machines allowed by Study 05, two experiments always identify at least one member of a hidden feedback pair. Naming the whole pair takes three adaptive experiments or five fixed ones. [Start with the argument](IDENTIFIABILITY.md) or run `python3 identifiability.py` for the decoder and counts.
 
+We evaluate proposed ways of identifying units. [What survives a change of display?](INVARIANTS.md) gives a complete classification for reversible rules under Study 06's display constraints and describes exactly which channel groupings remain after partial calibration.
+
 The motivating question is philosophical. If every physical interaction has an experiential aspect, what makes some interactions belong to the same point of view?
 
 Imagine a computer running a universe in which another computer runs a second universe. We can describe one physical process at three levels. How many witnesses have we described? What would justify counting them separately?
@@ -33,7 +35,7 @@ Both readers know the rule. They want to recover the last input after the machin
 
 The machine responded differently to the two possible inputs in either starting state. What changed between readers was access to history. An observer can miss a distinction the machine is sensitive to.
 
-Run from the repository root with Python 3.10+. Studies 00–10 and 12–17 use the standard library. Study 11 requires NumPy and its tests skip when NumPy is absent.
+Run from the repository root with Python 3.10+. Studies 00–10 and 12–17 use the standard library. Study 11 requires NumPy and its tests skip when NumPy is absent. Its [recorded training runs](preparation/AUDIT.md#reproduce) used Python 3.12.16 and NumPy 2.3.5. Exact replay can depend on the numerical platform.
 
 ```sh
 python3 example.py

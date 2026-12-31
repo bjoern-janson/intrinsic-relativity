@@ -63,7 +63,7 @@ In [Study 03](GENESIS.md), the first response is new in the machine's history. T
 
 ## What could make a part a unit?
 
-[Study 04](BOUNDARY.md) starts with two names for one register and two independently writable registers. Their passive histories can agree forever. A write to one channel separates them under the stated interface. That intervention identifies a difference in storage. Equating it with a difference in experience would require another premise.
+A [separate control in Study 04](BOUNDARY.md#control--one-register-or-two) compares two names for one register with two independently writable registers. Their passive histories can agree forever. A write to one channel separates them under the stated interface. That intervention identifies a difference in storage. Equating it with a difference in experience would require another premise.
 
 Consider two candidate principles. One accepts every group with internal feedback. The other requires such a group to determine its own next state as well. In the leaf example a pair qualifies under the first and fails under the second. Requiring exact autonomy would exclude every proper subgroup of a strongly connected whole at the same timescale. This matters if a leaf and its tree can both be units.
 
@@ -80,6 +80,17 @@ For the three-bit promise, no original pair appears at every delay, yet every or
 In [Study 06](FRAMES.md), even a complete reversible transition table leaves every cycle partition possible when the reader lacks a calibrated map between displayed and physical channels. This differs from a missing tick. The entire displayed history agrees. What differs is the intervention that counts as changing the same physical part in two contexts.
 
 A candidate criterion should specify which changes in description must preserve its answer. If a reader renames states, the intervention operators must be translated too. Otherwise the reader can manufacture a feedback group by changing the display. This constraint can reject a proposed inference without identifying the correct witness boundary.
+
+## Invariance and access
+
+A scalar criterion should agree on isomorphic descriptions of the
+dynamics and the specified interventions. A partition of named parts
+should move with those names. Recoverability then asks a second question.
+Could physically different structures fit the same observations and
+give different answers? [The reversible case](INVARIANTS.md) shows how
+to compute both the display invariant and the partial information about
+channel groups. This program evaluates criteria. It leaves open which
+criterion, if any, individuates a witness.
 
 ## Intellectual neighbors
 

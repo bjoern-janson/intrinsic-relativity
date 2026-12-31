@@ -71,7 +71,13 @@
       "results": "frames.json",
       "assumptions": "Reversible Boolean dynamics, physical single-bit flips, unknown bijective display preserving Hamming weight and fixing each single-bit preparation from zero. Calibration costs refer to the constructed permutation family.",
       "result": "For n >= 3 every local cycle partition fits the same complete displayed complement map. Deciding single-cycle status takes n-1 individual flip trials or ceil(log2 n) distance vectors in the worst case.",
-      "limit": "The physical coordinate structure is supplied. This is a local response graph, not a count of subjects or a demonstration of sustained circulation."
+      "limit": "The physical coordinate structure is supplied. This is a local response graph, not a count of subjects or a demonstration of sustained circulation.",
+      "invariants": {
+        "document": "INVARIANTS.md",
+        "run": "invariants.py",
+        "test": "test_invariants.py",
+        "result": "7560 display classes on three bits. Within the complement family, k individual calibrations leave B(n−k) possible channel partitions."
+      }
     },
     {
       "id": "07",
@@ -133,6 +139,14 @@
         "design": "Exploratory extension, inclusive seed range, same world generator. Two complementary sets of synthetic examples per world.",
         "result": "Larger budget, full student 3601/3651. In a separate paired test students solved 3601/3612 included and 1/3612 omitted tasks.",
         "limit": "Other training examples vary with the split. Correct labels and teacher errors both transfer."
+      },
+      "diagnostic": {
+        "document": "preparation/AUDIT.md",
+        "run": "preparation/conflicts.py",
+        "command": "python3 -m preparation.conflicts",
+        "results": "preparation/conflicts.json",
+        "test": "test_conflicts.py",
+        "result": "Unverified endpoint conflicts also flag 44 of 47 original and 66 of 70 additional one-route successes."
       }
     },
     {
