@@ -144,6 +144,16 @@
       "assumptions": "Reset, deterministic transfers, eight independently set cues and known efficacy. 259 specified mechanisms.",
       "result": "258 behaviors. Worst case 10 fixed or 9 adaptive offers. Direct and mediated history agree externally.",
       "limit": "No learned motives. All 28 two-cue conjunctions fool both minimal plans."
+    },
+    {
+      "id": "13",
+      "document": "SEVERANCE.md",
+      "run": "severance.py",
+      "test": "test_severance.py",
+      "results": "severance.json",
+      "assumptions": "Forced practice, route-specific sample averages, private bonus, separate accounting of incoming gifts.",
+      "result": "After silent separation both pay in 3942/4096 high-route histories by probability weight. Only the match learner follows a changed request.",
+      "limit": "Representations supplied. Identical private payoffs from a machine reproduce the effect."
     }
   ],
   "evidence": "EVIDENCE.md",

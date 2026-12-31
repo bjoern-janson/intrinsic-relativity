@@ -1,0 +1,29 @@
+{
+  "denominator": 68719476736,
+  "numerators": {
+    "exact_selection": 54930161664,
+    "send_route_0": 66135785472,
+    "send_route_1": 11643387904,
+    "send_route_2": 0,
+    "match_paid": 66135785472,
+    "match_helped": 66135785472,
+    "match_informed_paid": 0,
+    "action_paid": 66135785472,
+    "action_helped": 0,
+    "action_informed_paid": 0,
+    "replay_disagreement": 0
+  },
+  "pair_denominator": 16777216,
+  "donors_in_pair": {
+    "0": 23716,
+    "1": 1214136,
+    "2": 15539364
+  },
+  "paid_trials_after_silent_cut": {
+    "0": 2583691264,
+    "3": 9059696640,
+    "6": 20384317440,
+    "9": 24461180928,
+    "12": 12230590464
+  }
+}
