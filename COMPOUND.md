@@ -136,6 +136,14 @@ and goals are supplied. No strategy learns how to build a new kind of
 sensor. The task measures neither subjective experience nor general
 intelligence.
 
+## Follow-ups
+
+[Study 26](POTENTIAL.md) keeps the lamps static and asks what can be
+reconstructed by varying the measurement budget. It requires the selected
+lamps to agree, a different goal from controlling one parity on a larger set.
+[Study 27](PERPLEXITY.md) uses the pair task to compare prediction with
+action, then changes the observation channel.
+
 ## Replay
 
 Python 3.10+ and the standard library, from the repository root.

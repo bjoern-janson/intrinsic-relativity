@@ -1,0 +1,274 @@
+{
+  "max_n": 12,
+  "counts": {
+    "profiles": 270,
+    "reconstructed": 270,
+    "profile_goals": 2375,
+    "matched_pairs": 7557,
+    "reach_vs_gain": 1509,
+    "matched_curve": 13,
+    "matched_pair_curve": 13,
+    "reach_vs_savings": 79,
+    "overtake": 109,
+    "budget_cross": 104,
+    "pair_overtake": 14
+  },
+  "first": {
+    "reach_vs_gain": [
+      {
+        "sizes": [
+          3,
+          1
+        ],
+        "bits": 2,
+        "m": 2,
+        "total": 6,
+        "curve": [
+          3,
+          6
+        ],
+        "saved_total": 3,
+        "best_gain": 3,
+        "after": 6
+      },
+      {
+        "sizes": [
+          2,
+          2
+        ],
+        "bits": 2,
+        "m": 2,
+        "total": 6,
+        "curve": [
+          2,
+          6
+        ],
+        "saved_total": 2,
+        "best_gain": 4,
+        "after": 6
+      }
+    ],
+    "matched_curve": [
+      {
+        "sizes": [
+          5,
+          2,
+          2
+        ],
+        "bits": 6,
+        "m": 2,
+        "total": 36,
+        "curve": [
+          12,
+          36
+        ],
+        "saved_total": 12,
+        "best_gain": 10,
+        "after": 22
+      },
+      {
+        "sizes": [
+          4,
+          4,
+          1
+        ],
+        "bits": 6,
+        "m": 2,
+        "total": 36,
+        "curve": [
+          12,
+          36
+        ],
+        "saved_total": 12,
+        "best_gain": 16,
+        "after": 28
+      }
+    ],
+    "matched_pair_curve": [
+      {
+        "sizes": [
+          5,
+          2,
+          2
+        ],
+        "bits": 6,
+        "m": 2,
+        "total": 36,
+        "curve": [
+          12,
+          36
+        ],
+        "saved_total": 12,
+        "best_gain": 10,
+        "after": 22
+      },
+      {
+        "sizes": [
+          4,
+          4,
+          1
+        ],
+        "bits": 6,
+        "m": 2,
+        "total": 36,
+        "curve": [
+          12,
+          36
+        ],
+        "saved_total": 12,
+        "best_gain": 16,
+        "after": 28
+      }
+    ],
+    "reach_vs_savings": [
+      {
+        "sizes": [
+          5,
+          2,
+          2
+        ],
+        "bits": 6,
+        "m": 3,
+        "total": 84,
+        "curve": [
+          10,
+          64,
+          84
+        ],
+        "saved_total": 74,
+        "best_gain": 25,
+        "after": 35
+      },
+      {
+        "sizes": [
+          4,
+          4,
+          1
+        ],
+        "bits": 6,
+        "m": 3,
+        "total": 84,
+        "curve": [
+          8,
+          68,
+          84
+        ],
+        "saved_total": 76,
+        "best_gain": 48,
+        "after": 56
+      }
+    ],
+    "overtake": [
+      {
+        "sizes": [
+          5,
+          2,
+          2
+        ],
+        "bits": 6,
+        "m": 3,
+        "total": 84,
+        "curve": [
+          10,
+          64,
+          84
+        ],
+        "saved_total": 74,
+        "best_gain": 25,
+        "after": 35
+      },
+      {
+        "sizes": [
+          4,
+          4,
+          1
+        ],
+        "bits": 6,
+        "m": 3,
+        "total": 84,
+        "curve": [
+          8,
+          68,
+          84
+        ],
+        "saved_total": 76,
+        "best_gain": 48,
+        "after": 56
+      }
+    ],
+    "budget_cross": [
+      {
+        "sizes": [
+          5,
+          2,
+          2
+        ],
+        "bits": 6,
+        "m": 3,
+        "total": 84,
+        "curve": [
+          10,
+          64,
+          84
+        ],
+        "saved_total": 74,
+        "best_gain": 25,
+        "after": 35
+      },
+      {
+        "sizes": [
+          4,
+          4,
+          1
+        ],
+        "bits": 6,
+        "m": 3,
+        "total": 84,
+        "curve": [
+          8,
+          68,
+          84
+        ],
+        "saved_total": 76,
+        "best_gain": 48,
+        "after": 56
+      }
+    ],
+    "pair_overtake": [
+      {
+        "sizes": [
+          6,
+          2,
+          2
+        ],
+        "bits": 7,
+        "m": 2,
+        "total": 45,
+        "curve": [
+          17,
+          45
+        ],
+        "saved_total": 17,
+        "best_gain": 12,
+        "after": 29
+      },
+      {
+        "sizes": [
+          5,
+          4,
+          1
+        ],
+        "bits": 7,
+        "m": 2,
+        "total": 45,
+        "curve": [
+          16,
+          45
+        ],
+        "saved_total": 16,
+        "best_gain": 20,
+        "after": 36
+      }
+    ]
+  }
+}

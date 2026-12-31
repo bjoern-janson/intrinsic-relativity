@@ -1,0 +1,365 @@
+{
+  "fixed_designs": {
+    "2": {
+      "chain": {
+        "probes": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "transcripts": 4,
+        "remaining_worlds": 4,
+        "probe_ppl": 2.0,
+        "lamp_ppl": 2,
+        "joint_bits": 2.0,
+        "guaranteed": 3,
+        "target_count": 6,
+        "extra": 1,
+        "pair_ppl": 1.4142135623730951,
+        "win": 0.75
+      },
+      "matching": {
+        "probes": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "transcripts": 4,
+        "remaining_worlds": 4,
+        "probe_ppl": 2.0,
+        "lamp_ppl": 2,
+        "joint_bits": 2.0,
+        "guaranteed": 2,
+        "target_count": 6,
+        "extra": 0,
+        "pair_ppl": 1.5874010519681996,
+        "win": 0.6666666666666667
+      }
+    },
+    "3": {
+      "chain": {
+        "probes": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "transcripts": 8,
+        "remaining_worlds": 8,
+        "probe_ppl": 2.0,
+        "lamp_ppl": 2,
+        "joint_bits": 3.0,
+        "guaranteed": 6,
+        "target_count": 15,
+        "extra": 3,
+        "pair_ppl": 1.515716566510398,
+        "win": 0.7
+      },
+      "matching": {
+        "probes": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "transcripts": 8,
+        "remaining_worlds": 8,
+        "probe_ppl": 2.0,
+        "lamp_ppl": 2,
+        "joint_bits": 3.0,
+        "guaranteed": 3,
+        "target_count": 15,
+        "extra": 0,
+        "pair_ppl": 1.7411011265922482,
+        "win": 0.6
+      }
+    },
+    "4": {
+      "chain": {
+        "probes": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "transcripts": 16,
+        "remaining_worlds": 16,
+        "probe_ppl": 2.0,
+        "lamp_ppl": 2,
+        "joint_bits": 4.0,
+        "guaranteed": 10,
+        "target_count": 28,
+        "extra": 6,
+        "pair_ppl": 1.5614183643114201,
+        "win": 0.6785714285714286
+      },
+      "matching": {
+        "probes": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            6,
+            7
+          ]
+        ],
+        "transcripts": 16,
+        "remaining_worlds": 16,
+        "probe_ppl": 2.0,
+        "lamp_ppl": 2,
+        "joint_bits": 4.0,
+        "guaranteed": 4,
+        "target_count": 28,
+        "extra": 0,
+        "pair_ppl": 1.8114473285278134,
+        "win": 0.5714285714285714
+      }
+    }
+  },
+  "census": {
+    "4": [
+      {
+        "transcripts": 4,
+        "guaranteed": 2,
+        "designs": 3
+      },
+      {
+        "transcripts": 4,
+        "guaranteed": 3,
+        "designs": 12
+      }
+    ],
+    "6": [
+      {
+        "transcripts": 4,
+        "guaranteed": 3,
+        "designs": 20
+      },
+      {
+        "transcripts": 8,
+        "guaranteed": 3,
+        "designs": 15
+      },
+      {
+        "transcripts": 8,
+        "guaranteed": 4,
+        "designs": 180
+      },
+      {
+        "transcripts": 8,
+        "guaranteed": 6,
+        "designs": 240
+      }
+    ],
+    "8": [
+      {
+        "transcripts": 8,
+        "guaranteed": 4,
+        "designs": 560
+      },
+      {
+        "transcripts": 8,
+        "guaranteed": 6,
+        "designs": 1050
+      },
+      {
+        "transcripts": 16,
+        "guaranteed": 4,
+        "designs": 105
+      },
+      {
+        "transcripts": 16,
+        "guaranteed": 5,
+        "designs": 2520
+      },
+      {
+        "transcripts": 16,
+        "guaranteed": 6,
+        "designs": 2520
+      },
+      {
+        "transcripts": 16,
+        "guaranteed": 7,
+        "designs": 6720
+      },
+      {
+        "transcripts": 16,
+        "guaranteed": 10,
+        "designs": 7000
+      }
+    ]
+  },
+  "same_degrees": [
+    {
+      "probes": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "transcripts": 32,
+      "remaining_worlds": 8,
+      "probe_ppl": 2.0,
+      "lamp_ppl": 2,
+      "joint_bits": 3.0,
+      "guaranteed": 11,
+      "target_count": 28,
+      "extra": 6,
+      "pair_ppl": 1.5232395649799562,
+      "win": 0.6964285714285714
+    },
+    {
+      "probes": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ]
+      ],
+      "transcripts": 32,
+      "remaining_worlds": 8,
+      "probe_ppl": 2.0,
+      "lamp_ppl": 2,
+      "joint_bits": 3.0,
+      "guaranteed": 9,
+      "target_count": 28,
+      "extra": 4,
+      "pair_ppl": 1.6005540851619309,
+      "win": 0.6607142857142857
+    }
+  ],
+  "target_45": {
+    "chain": 0.5,
+    "matching": 1
+  },
+  "reuse_surcharge": {
+    "chain": {
+      "price": 3,
+      "probes": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "transcripts": 4,
+      "remaining_worlds": 16,
+      "probe_ppl": 2.0,
+      "lamp_ppl": 2,
+      "joint_bits": 4.0,
+      "guaranteed": 3,
+      "target_count": 15,
+      "extra": 1,
+      "pair_ppl": 1.7411011265922482,
+      "win": 0.6
+    },
+    "matching": {
+      "price": 3,
+      "probes": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "transcripts": 8,
+      "remaining_worlds": 8,
+      "probe_ppl": 2.0,
+      "lamp_ppl": 2,
+      "joint_bits": 3.0,
+      "guaranteed": 3,
+      "target_count": 15,
+      "extra": 0,
+      "pair_ppl": 1.7411011265922482,
+      "win": 0.6
+    }
+  }
+}

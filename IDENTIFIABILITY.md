@@ -184,7 +184,7 @@ For the [four-bit hidden family](DELAYED.md),
 every pair survives every allowed delayed map. No member is common to all
 six pairs. The guarantee depends on the family and the available writes.
 
-## How the twenty-six studies fit
+## How the twenty-eight studies fit
 
 | Study | Question or stress test | What is supplied or withheld |
 |---|---|---|
@@ -214,6 +214,8 @@ six pairs. The guarantee depends on the family and the available writes.
 | [23](MOVING.md) | Can two readers decode equally well yet identify different tables? | Both decode each probe exactly. The display can change which probe comes next and whether the record identifies a unique table. |
 | [24](FORCE.md) | Is identifying the rule worth its cost? | At budget four and one flip per reference bit, buying one bit outperforms full identification. The remaining actions matter. |
 | [25](COMPOUND.md) | Does equal information preserve equal control? | Four independent comparisons identify 15 nonempty parities regardless of layout. The identities of those parities and the cost of refreshing them can differ. |
+| [26](POTENTIAL.md) | Can performance reveal the structure of the record? | From the exact optimal pair counts at every advance budget, recover the multiset of group sizes. Lamp identities remain hidden. |
+| [27](PERPLEXITY.md) | Can average log loss identify optimal action value? | It fixes accuracy in the pair task with certain or fair answers. A seven-mode noisy example breaks that implication on the same prediction target. |
 
 ## Scope and reproduction
 

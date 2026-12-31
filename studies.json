@@ -311,6 +311,34 @@
       "extensions": [
         "COMPOUND_PLAN.md"
       ]
+    },
+    {
+      "id": "26",
+      "document": "POTENTIAL.md",
+      "run": "potential.py",
+      "test": "test_potential.py",
+      "results": "potential.json",
+      "assumptions": "Independent fair lamps, exact comparisons at unit cost and free toggles. Optimal advance pair counts measured through first saturation.",
+      "result": "Profiles (5,2,2) and (4,4,1) cover 12 pairs each, then 22 and 28. The inverse recovers group sizes and passes exhaustive checks on 2,712 profiles.",
+      "limit": "No recovery of site labels, lamp values or the original tree. No noisy inversion claim.",
+      "extensions": [
+        "POTENTIAL_PLAN.md",
+        "test_frontier.py"
+      ]
+    },
+    {
+      "id": "27",
+      "document": "PERPLEXITY.md",
+      "run": "lamps.py",
+      "test": "test_perplexity.py",
+      "results": "perplexity.json",
+      "assumptions": "Finite uniform populations, exact binary conditional forecasts and optimal one-step actions.",
+      "result": "Pair perplexity determines accuracy in the lamp task. On the noisy binary task both losses are 6/7 bits, but forced accuracy is 5/7 versus 4/7. With abstention the ranking reverses above error cost 2.",
+      "limit": "The channels give different evidence. Equal average log loss does not require identical conditional predictions. No language models were tested.",
+      "extensions": [
+        "PERPLEXITY_PLAN.md",
+        "same_target.py"
+      ]
     }
   ],
   "evidence": "EVIDENCE.md",

@@ -8,7 +8,7 @@ The references are selected comparisons, not a systematic literature review.
 
 ## Which results could fail?
 
-The [common framework](IDENTIFIABILITY.md) connects the twenty-six studies. The
+The [common framework](IDENTIFIABILITY.md) connects the twenty-eight studies. The
 two-probe guarantee would fail if any compatible A@2, A@3 record allowed
 all three pairs, or lose minimality if any one allowed probe always
 certified a member. The separate-reader claim would fail if a third
@@ -41,6 +41,8 @@ complement could be answered from either endpoint alone. See the
 | [23](MOVING.md) | Independent fair answer bits, odd majority register, one irreversible update per encounter | Biased answers can break the half rate. Decoding the display before both updates removes the reversal. |
 | [24](FORCE.md) | Exhaustive control under eight invertible encoders, uniform inputs and goals, fixed prices | A better feasible decision refutes the optimum for its stated menu. Charging per calibration site moves the crossover. No additional force is modeled. |
 | [25](COMPOUND.md) | Four independent comparisons, fair lamps, exact parity targets and prescribed monitor access | The static tie follows from rank. Changing the query mix reverses the ranking. Allowing shared monitor endpoints removes the primary gap. |
+| [26](POTENTIAL.md) | Free toggles, unit-cost noiseless comparisons between any two lamps, exact optimal advance counts | Immediate pair coverage alone admits a collision at nine lamps. The inverse needs the full curve up to first saturation. |
+| [27](PERPLEXITY.md) | Exact binary posteriors, fixed channels, known costs and optimal actions | Scoring the pair itself closes the first gap. The noisy example separates equal average loss from equal posteriors. No language models were evaluated. |
 
 A proof for all sizes and a test at a handful of sizes carry different
 weight. The all-size arguments in 05, 06 and 09 are in their documents.

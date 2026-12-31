@@ -37,7 +37,7 @@ Both readers know the rule. They want to recover the last input after the machin
 
 The machine responded differently to the two possible inputs in either starting state. What changed between readers was access to history. An observer can miss a distinction the machine is sensitive to.
 
-Run from the repository root with Python 3.10+. Studies 00–10, 12–17 and 22–25 use the standard library. Studies 11 and 18–21 require NumPy and their tests skip when NumPy is absent. Study 11’s [recorded training runs](preparation/AUDIT.md#reproduce) used Python 3.12.16 and NumPy 2.3.5. Exact replay can depend on the numerical platform.
+Run from the repository root with Python 3.10+. Studies 00–10, 12–17 and 22–27 use the standard library. Studies 11 and 18–21 require NumPy and their tests skip when NumPy is absent. Study 11’s [recorded training runs](preparation/AUDIT.md#reproduce) used Python 3.12.16 and NumPy 2.3.5. Exact replay can depend on the numerical platform.
 
 ```sh
 python3 example.py
@@ -94,7 +94,7 @@ Run `python3 boundary.py` to reproduce the comparison.
 
 [Replication and rehearsal test](preparation/AUDIT.md) · [Experiment](preparation/run.py) · [Original results](preparation/results.json) · [Tests](test_preparation.py)
 
-## Twenty-six studies
+## Twenty-eight studies
 
 | Study | Question | Result within the model |
 |---|---|---|
@@ -124,6 +124,8 @@ Run `python3 boundary.py` to reproduce the comparison.
 | [23 · The moving question](MOVING.md) | Can a display change what a reader learns? | Inverting the signal to preferences reverses all 64 outcomes while both readers recover 32 tables. Decoding before both updates restores every trajectory. |
 | [24 · The force of understanding](FORCE.md) | When is it worth spending an action to learn the rule? | At four units a full display wins 13.28% of trials. Buying one reference bit raises this to 20.23%. Buying three at that price leaves too little control. |
 | [25 · The compounding value of understanding](COMPOUND.md) | Which four comparisons best prepare a reader for a hidden goal? | All strategies tie on uniform static parity tasks. After a change, disjoint monitoring favors distributed measurements. Sharing endpoints removes that aggregate advantage. |
+| [26 · The next measurement](POTENTIAL.md) | What does the gain from another comparison reveal? | Two readers start with 12 of 36 pairs and reach 22 or 28. The complete optimal advance curve determines the group sizes. |
+| [27 · Equal perplexity, unequal control](PERPLEXITY.md) | Does equal average log loss imply equal decision value? | At 6/7 bits each, two instruments get 120 and 96 of 168 decisions right. Allowing abstention reverses the ranking when errors cost more than two wins. |
 
 [Which claims survive the whirlpool analogy?](ARGUMENTS.md) compares the philosophical proposals with prior work, counterexamples and the limits of these experiments.
 
