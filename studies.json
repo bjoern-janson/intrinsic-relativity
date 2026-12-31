@@ -208,6 +208,22 @@
       "assumptions": "Three paths and 24 work units. One early hint, optional reliable marker. One meeting or follow-up monitoring.",
       "result": "A single meeting after three rounds gives 330 hits in 810 worlds at unit cost. At a four-round deadline, monitoring wins at zero cost and loses at unit cost.",
       "limit": "Supplied schedules, no learned motives. Monitoring added after initial comparison."
+    },
+    {
+      "id": "18",
+      "document": "SPIN.md",
+      "run": "spin.py",
+      "test": "test_spin.py",
+      "results": "spin.json",
+      "assumptions": "Fixed spherical reservoir, accumulated supervised ridge statistics, repeated noisy pairs.",
+      "result": "Tuned A accuracy on 32 fresh seeds 96.00% for boost, 93.29% normalized, 99.93% explicit product.",
+      "limit": "Synthetic data and supplied readout learning. No language training or adaptive recurrent weights.",
+      "extensions": [
+        "spin_check.py",
+        "spin_check.json",
+        "spin_delay.py",
+        "spin_delay.json"
+      ]
     }
   ],
   "evidence": "EVIDENCE.md",

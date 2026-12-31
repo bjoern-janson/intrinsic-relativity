@@ -184,7 +184,7 @@ For the [four-bit hidden family](DELAYED.md),
 every pair survives every allowed delayed map. No member is common to all
 six pairs. The guarantee depends on the family and the available writes.
 
-## How the eighteen studies fit
+## How the nineteen studies fit
 
 | Study | Question or stress test | What is supplied or withheld |
 |---|---|---|
@@ -206,6 +206,7 @@ six pairs. The guarantee depends on the family and the available writes.
 | [15](PASSAGE.md) | Can a later encounter erase access to an earlier one? | The same two maps in opposite orders can reveal a hidden difference or merge the states permanently. |
 | [16](BALANCE.md) | Does a joint optimum imply attraction? | Matching individual maxima can conceal different private incentives along the path. Recovery of a viable configuration need not restore the same roles. |
 | [17](EXPLORATION.md) | Does search diversity reveal separate controllers? | Three queues maintained by one scheduler reproduce the entire independent search trace under equal costs. |
+| [18](SPIN.md) | Does improved prediction locate the memory? | Resetting fast state leaves learned readout statistics intact. The boost inverse assumes a fixed field. |
 
 ## Scope and reproduction
 
