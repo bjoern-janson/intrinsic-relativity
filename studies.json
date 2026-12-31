@@ -298,6 +298,19 @@
       "extensions": [
         "FORCE_PLAN.md"
       ]
+    },
+    {
+      "id": "25",
+      "document": "COMPOUND.md",
+      "run": "compound.py",
+      "test": "test_compound.py",
+      "results": "compound.json",
+      "assumptions": "Eight fair lamps, four independent parity probes before the goal, uniform disturbance at fixed weight, disjoint calibrated pair monitors.",
+      "result": "All strategies score 71/127 on uniform static even queries. With one change and disjoint monitoring, distributed pairs retain 71/127 versus 68/127 for a five-site cluster.",
+      "limit": "Sharing monitor endpoints removes the aggregate difference. The ranking depends on the task mix and sensor constraints.",
+      "extensions": [
+        "COMPOUND_PLAN.md"
+      ]
     }
   ],
   "evidence": "EVIDENCE.md",
