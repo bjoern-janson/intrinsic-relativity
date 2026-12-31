@@ -1,0 +1,82 @@
+{
+  "total": {
+    "worlds": 9720,
+    "good": 8748,
+    "absolute": 5135,
+    "stable": 8263,
+    "robust": 5909,
+    "exact": 3073,
+    "global_balance": 5051,
+    "global_absolute": 2548,
+    "possible_from_zero": 5293,
+    "guaranteed_from_zero": 5293,
+    "schedule_sensitive": 2558
+  },
+  "no_partial": {
+    "worlds": 1458,
+    "good": 665,
+    "absolute": 179,
+    "stable": 665,
+    "robust": 0,
+    "exact": 0,
+    "global_balance": 0,
+    "global_absolute": 0,
+    "possible_from_zero": 0,
+    "guaranteed_from_zero": 0,
+    "schedule_sensitive": 665
+  },
+  "by_threshold": {
+    "1": {
+      "worlds": 2430,
+      "good": 2251,
+      "absolute": 1074,
+      "stable": 2180,
+      "robust": 2022,
+      "exact": 716,
+      "global_balance": 1893,
+      "global_absolute": 588,
+      "possible_from_zero": 2135,
+      "guaranteed_from_zero": 2135,
+      "schedule_sensitive": 200
+    },
+    "2": {
+      "worlds": 2430,
+      "good": 2211,
+      "absolute": 1074,
+      "stable": 2145,
+      "robust": 1576,
+      "exact": 696,
+      "global_balance": 1312,
+      "global_absolute": 588,
+      "possible_from_zero": 1312,
+      "guaranteed_from_zero": 1312,
+      "schedule_sensitive": 734
+    },
+    "3": {
+      "worlds": 2430,
+      "good": 2163,
+      "absolute": 1074,
+      "stable": 2025,
+      "robust": 1302,
+      "exact": 652,
+      "global_balance": 1062,
+      "global_absolute": 588,
+      "possible_from_zero": 1062,
+      "guaranteed_from_zero": 1062,
+      "schedule_sensitive": 804
+    },
+    "4": {
+      "worlds": 2430,
+      "good": 2123,
+      "absolute": 1913,
+      "stable": 1913,
+      "robust": 1009,
+      "exact": 1009,
+      "global_balance": 784,
+      "global_absolute": 784,
+      "possible_from_zero": 784,
+      "guaranteed_from_zero": 784,
+      "schedule_sensitive": 820
+    }
+  }
+}

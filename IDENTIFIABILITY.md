@@ -184,7 +184,7 @@ For the [four-bit hidden family](DELAYED.md),
 every pair survives every allowed delayed map. No member is common to all
 six pairs. The guarantee depends on the family and the available writes.
 
-## How the sixteen studies fit
+## How the seventeen studies fit
 
 | Study | Question or stress test | What is supplied or withheld |
 |---|---|---|
@@ -204,6 +204,7 @@ six pairs. The guarantee depends on the family and the available writes.
 | [13](SEVERANCE.md) | Does persistence identify what was learned? | Reversing the request separates action and match estimates. Replaying payoffs reproduces both without a recipient. |
 | [14](FORECAST.md) | Can all shortest representations agree and still fail? | A single bit flip can leave the source identifiable to a full reader while every minimum training projection selects the wrong action. |
 | [15](PASSAGE.md) | Can a later encounter erase access to an earlier one? | The same two maps in opposite orders can reveal a hidden difference or merge the states permanently. |
+| [16](BALANCE.md) | Does a joint optimum imply attraction? | Matching individual maxima can conceal different private incentives along the path. Recovery of a viable configuration need not restore the same roles. |
 
 ## Scope and reproduction
 
