@@ -265,6 +265,16 @@
         "adapt_check.py",
         "adapt_check.json"
       ]
+    },
+    {
+      "id": "22",
+      "document": "BLIND.md",
+      "run": "blind.py",
+      "test": "test_blind.py",
+      "results": "blind.json",
+      "assumptions": "Eight classical sites, fixed wiring, deterministic gates, uniform sources for statistical claims. Behavioral probes compare adjacent bits.",
+      "result": "Eight of 256 local rules preserve every pattern. Rule 150 makes all 64 single-site pairs independent while five output sites recover a source bit. Two channels preserving the same original behavior information diverge after copying again.",
+      "limit": "Rule 150 loses two bits on rings divisible by three. Repeated copying uses an external mechanism. No witness identity or atomic duplication test."
     }
   ],
   "evidence": "EVIDENCE.md",
