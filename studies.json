@@ -224,6 +224,21 @@
         "spin_delay.py",
         "spin_delay.json"
       ]
+    },
+    {
+      "id": "19",
+      "document": "VORTEX.md",
+      "run": "vortex.py",
+      "test": "test_vortex.py",
+      "results": "vortex.json",
+      "assumptions": "Fixed 64-site transport, separate ridge fits per delay, controlled cue access.",
+      "result": "Rim pair accuracy 496/2048 at 32 ticks and 2011/2048 at 64 ticks despite perfect individual decoding at both.",
+      "limit": "Designed circulation and exploratory follow-up. No learned transport.",
+      "extensions": [
+        "vortex_probe.py",
+        "vortex_probe.json",
+        "vortex.html"
+      ]
     }
   ],
   "evidence": "EVIDENCE.md",

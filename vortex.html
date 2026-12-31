@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vortex · Intrinsic Relativity / 19</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0a1013;color:#f3f0e5;font:16px/1.5 system-ui}main{max-width:1080px;margin:auto;padding:4vw}header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:12px}header,footer,label,.tag{font:12px monospace;letter-spacing:1px;color:#a6babb}header,footer{padding:18px 0;border-bottom:1px solid #304248}section{display:grid;grid-template-columns:58% 42%;align-items:center;padding:30px 0}article{padding:14px}canvas{width:100%;display:block}h1{font:normal clamp(38px,5vw,62px)/1.04 Georgia;letter-spacing:-.04em;margin:15px 0}p{color:#b4c6c6;margin:1.2em 0}b{color:#ffb378;font-weight:500}strong{font-size:30px;font-weight:400;font-variant-numeric:tabular-nums}button{background:#122127;color:#cbdbda;border:1px solid #3c5258;padding:9px 13px;border-radius:20px;cursor:pointer;font:14px monospace}button:hover,button.active{background:#abdfd2;color:#132025}input{width:100%;accent-color:#ffb378;margin:16px 0}footer{border-top:1px solid #304248;border-bottom:none;line-height:1.6}a{color:#abdfd2}.controls{display:flex;gap:6px;flex-wrap:wrap}#stats{border-top:1px solid #304248;margin-top:22px;padding-top:12px}small{color:#adbfbe} @media(max-width:720px){section{display:block;padding:0}canvas{max-width:430px;margin:auto}article{padding:0 6px}header,footer{font-size:10px}footer{margin-top:24px}}
+</style>
+<main><header><span>INTRINSIC RELATIVITY</span><span>19 / VORTEX</span></header>
+<section><canvas width="1120" height="1120" aria-label="Four rings with highlighted paths showing the sites carrying the first cue"></canvas>
+<article><label>01 &nbsp; / &nbsp; RIM INPUT</label><h1>When memory<br>comes around</h1>
+<p>Follow the <b>first cue</b> through 64 sites. Only the outer ring receives the second cue. A site can combine the two when they meet there.</p>
+<div class="row"><button id="play">Play</button><span class="tag" id="tick"></span></div>
+<input aria-label="Delay in ticks" type="range" min="0" max="64" value="8" step="1">
+<div class="controls"></div>
+<div id="stats"><div class="row"><small>Shared rim sites</small><strong id="sites"></strong></div>
+<div class="row"><small>Pair accuracy</small><strong id="acc"></strong></div>
+<div class="row"><small>First cue alone</small><strong id="first"></strong></div></div>
+<p style="font-size:13px">Select a measured delay above for results. Each delay uses a separately fitted readout. Chance is 25%. Dashes mark untested delays.</p>
+</article></section>
+<footer><span>16 SEEDS · 2,048 TESTS PER DELAY</span><a href="https://github.com/bjoern-janson/intrinsic-relativity/blob/main/VORTEX.md">Study notes ↗</a></footer></main>
+<script>
+const $=q=>document.querySelector(q),ctx=$('canvas').getContext('2d'),slider=$('input');
+const hits={0:[2043,2002],1:[2048,1990],2:[2048,1984],4:[2048,1959],8:[2048,1828],16:[2048,509],32:[2048,496],64:[2048,2011]};
+const gates=[0,2,5], path=[];let x=0;
+for(let i=0;i<64;i++){
+ path.push(x);let r=x>>4,j=(x%16+(r<2?1:3))%16;
+ if(gates[r]===j)r++;else if(gates[r-1]===j)r--;
+ x=16*r+j
+}
+function pos(u){
+ let i=Math.floor(u),a=path[(i%64+64)%64],b=path[((i+1)%64+64)%64],f=u-i;
+ let theta=(a%16+f*(a<32?1:3))*Math.PI/8-Math.PI/2;
+ let r=216-47*((a>>4)+((b>>4)-(a>>4))*f*f*(3-2*f));
+ return [r*Math.cos(theta),r*Math.sin(theta)]
+}
+function dot(v,r,color){ctx.fillStyle=color;ctx.beginPath();ctx.arc(...v,r,0,2*Math.PI);ctx.fill()}
+function trail(start,end,color,width){
+ ctx.beginPath();for(let i=0;i<=60;i++)ctx.lineTo(...pos(start+(end-start)*i/60));
+ ctx.strokeStyle=color;ctx.lineWidth=width;ctx.stroke()
+}
+function draw(t){
+ let k=Math.floor(t);slider.value=k;ctx.setTransform(2,0,0,2,560,560);ctx.clearRect(-280,-280,560,560);
+ ctx.lineCap='round';
+ for(let i=0;i<64;i++){trail(i,i+1,'#21363c',1);dot(pos(i),2,'#56727a')}
+ for(let i=0;i<16;i++){let p=pos(i);dot(p,10,'#20423f');dot(p,8,'#0a1013')}
+ for(let i=0;i<64;i++){
+  let h=i<16;
+  for(let n=0;n<12;n++)trail(i+t-(n+1)*.067,i+t-n*.067,h?'rgba(255,157,86,'+(.78-n*.06)+')':'rgba(126,199,192,'+(.38-n*.03)+')',h?3:1.6);
+  dot(pos(i+t),h?5:3,h?'#ffb378':'#90bdb8')
+ }
+ let overlap=path.concat(path).slice(k,k+16).filter(i=>i<16).length;
+ ctx.textAlign='center';ctx.fillStyle='#ffb378';ctx.font='36px Georgia';ctx.fillText(overlap,0,6);ctx.font='10px monospace';ctx.fillStyle='#b4c6c6';ctx.fillText('ON RIM',0,24);
+ $('#tick').textContent='DELAY   '+k+' / 64';$('#sites').textContent=overlap+' / 16';
+ const pct=i=>hits[k]?(100*hits[k][i]/2048).toFixed(2)+'%':'—';
+ $('#acc').textContent=pct(1);$('#first').textContent=pct(0);
+ document.querySelectorAll('.controls button').forEach(el=>el.classList.toggle('active',Number(el.textContent)===k))
+}
+let id,begin;
+function stop(){cancelAnimationFrame(id);id=null;$('#play').textContent='Play'}
+function frame(now){let t=Math.min(64,(now-begin)/330);draw(t);if(t===64)stop();else id=requestAnimationFrame(frame)}
+$('#play').onclick=()=>{if(id)return stop();begin=performance.now()-(+slider.value%64)*330;$('#play').textContent='Pause';id=requestAnimationFrame(frame)};
+slider.oninput=()=>{stop();draw(+slider.value)};
+for(let k of Object.keys(hits)){let el=document.createElement('button');el.textContent=k;el.onclick=()=>{stop();draw(+k)};$('.controls').append(el)}
+draw(8);
+</script></html>
