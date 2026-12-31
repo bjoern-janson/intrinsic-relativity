@@ -95,9 +95,28 @@ Four proposals deserve separate treatment. They can overlap.
 
 [Study 23](MOVING.md) supplies a feedback mechanism. Every change follows
 from the declared transitions. It gives no evidence for a fifth force,
-for experience, or for an increase in physical influence. To test the
-fourth proposal, compare achievable outcomes at equal resources with and
-without the learned information.
+for experience, or for an increase in physical influence.
+
+[Study 24](FORCE.md) tests a limited version of the fourth proposal.
+Give two agents the same four moves and the same complete display.
+The agent that knows the rule can hit 163 of 256 uniformly chosen goals
+on average. The agent uncertain about the rule hits 34. Both can flip
+the same lamps. The difference is in selecting the right flips. In the
+separate sensor task, four purchases can make prediction perfect while
+exhausting the budget for action.
+
+[Study 25](COMPOUND.md) gives a reason to be cautious about extrapolating
+that result. A control advantage disappears when monitors can share
+endpoints. [Studies 26](POTENTIAL.md) and [27](PERPLEXITY.md) show how
+timing and consequences change the comparison. The [framework](FRAMEWORK.md#from-recovery-to-control)
+spells out which histories must share a winning action.
+
+The stronger proposal concerns repeated investment. Can an agent use
+what it learns to design a better instrument, then use that instrument
+to discover a further improvement? The studies supply the instruments.
+They leave that loop open. Even a successful loop under the declared
+dynamics would leave the fifth-force conjecture without a distinctive
+prediction.
 
 ## Merger and the missing denominator
 
@@ -188,6 +207,7 @@ question.
 |---|---|---|
 | One physical substrate | Premise | Specify rivals with distinct physical predictions before treating observations as support. |
 | Every interaction has experience | Underdetermined here | Supply an independently motivated bridge with at least one divergent prediction. |
+| Better information always pays for itself | False under a shared budget in [24](FORCE.md) | Vary the price and compare the best affordable decisions on identical goals. |
 | Earlier listening changes later judgment | Open for this listener | Run the [matched music pilot](https://github.com/bjoern-janson/musictaxonomy/blob/2a92509dc6d95f33d6cb7a3f922f6eae05c41bf0/docs/PASSAGE.md), then replicate across new recordings with an effect size fixed in advance. |
 | Every population admits simultaneous flourishing | False for unrestricted interests | State which conflicts and resource constraints are excluded and justify each exclusion. |
 | Separate minds are required for divergent search | Unsupported | Give separate and integrated systems equal information and resources. Identify a capability the integrated one cannot reproduce. |

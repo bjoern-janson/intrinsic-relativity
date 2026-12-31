@@ -4,6 +4,8 @@
 
 [Intrinsic Relativity](README.md) · [Studies](studies.json)
 
+[How to identify a unit](#from-records-to-physical-units) · [When knowledge changes an action](#from-recovery-to-control)
+
 ## The proposal
 
 Take a whirlpool. It has a location and a history. Water moves through it. A second whirlpool can form in the same water. The fact that there is one ocean settles very little about how many whirlpools exist.
@@ -98,12 +100,84 @@ criterion, if any, individuates a witness.
 the history used to choose the next experiment. Evaluate both the final
 fraction of successes and which individual cases succeeded.
 
-- **Demonstrated in this controller.** An observation can change the
-  preference that selects the next probe. The update rule stays fixed.
-- **Open.** Which comparisons of scientific competence survive changes
-  in available probes, task weights and tolerances?
-- **Open.** At fixed resources, how much does acquiring a better model
-  change which physical outcomes a system can bring about?
+An observation can change the preference that selects the next probe.
+The controller's update rule stays fixed.
+
+## From recovery to control
+
+Fix a goal $g$, a remaining budget $b$ and a record $r$ that includes
+everything the reader knows, including the goal. Let $H(r)$ be the
+nonempty set of histories compatible with that record.
+Let $W(h,g,b)$ be the set of affordable actions that would achieve the
+goal in history $h$. A reader can guarantee success from this record
+with one decision exactly when
+
+$$
+\bigcap_{h\in H(r)} W(h,g,b) \ne \varnothing.
+$$
+
+The reader must choose the same action whenever it sees the same record.
+That action must work in every compatible history. Conversely, any member
+of the intersection does the job. For a fixed finite protocol the action
+can be a whole contingent plan, provided it branches only on available
+observations and meets the budget on every branch.
+
+This includes exact recovery as a special case. Let the action be reporting
+an answer and the only winning report be $q(h)$. The intersection is nonempty
+precisely when all compatible histories agree on that answer.
+
+For an example in the other direction, the record “these lamps differ”
+leaves two states, 01 and 10. Flipping the first lamp makes them agree
+in both states. Making both dark requires opposite choices. Even perfect
+state information would fail to make 11 dark with a single lamp flip.
+These are three separate questions about evidence, a common action and
+physical feasibility.
+
+### When certainty is too demanding
+
+Fix probabilities over histories and a payoff. For one decision with a
+known goal and a finite menu $A_b$ of affordable actions, write
+
+$$
+V(r,g,b) = \max_{a\in A_b} \mathbb E[u(h,g,a)\mid r,g].
+$$
+
+A free passive reading cannot reduce optimal expected value on average
+when the reader can ignore it. The old policy is still available.
+A purchased reading changes the budget. For a fixed-price probe $e$
+with outcome $Y$ and price $c\le b$, compare
+
+$$
+\mathbb E[V((r,Y),g,b-c)\mid r,g,e] - V(r,g,b).
+$$
+
+Here $V((r,Y),g,b-c)$ uses the posterior for the chosen probe $e$. This expression
+assumes a passive probe apart from its cost. If the probe changes the
+world, include the transition in the model. If the goal is revealed
+later, choose the probe without conditioning on the hidden goal.
+
+### What the studies resolve
+
+| Change just one condition | Consequence in the model |
+|---|---|
+| Price of a reference reading, [24](FORCE.md) | With four units, the full display alone scores 13.28%. Purchasing one reference bit raises success to 20.23%. Buying three identifying bits leaves one flip and scores 3.52%. |
+| Wiring of the monitors, [25](COMPOUND.md) | After one random change, four disjoint pairs beat a five-lamp cluster on uniform even parity tasks. Let monitors share endpoints and both score 71/127. |
+| Timing of the goal, [26](POTENTIAL.md) | Two groupings tie under every reactive pair budget. A single advance comparison separates them. The complete optimal advance curve identifies the group sizes. |
+| Penalty for an error, [27](PERPLEXITY.md) | At the same average log loss, two readers exchange rank as the error cost passes two, with one unit for success and zero for abstention. |
+
+The examples use different goals. Study 25 asks for even parity, whereas
+Study 26 asks for agreement of all selected lamps. The goals coincide on
+pairs. Four lamps in state 0011 already have even parity and still disagree.
+
+### What remains open
+
+Can a reader learn which observations to maintain when the task mix and
+the observation costs both change? A useful test would hide the change
+schedule, charge for monitoring, compare against a fixed policy with the
+same budget, and report losses during adaptation as well as final success.
+The current models supply their menus and evaluation rules. Extending
+their results to historical science or a theory of experience requires
+independent evidence.
 
 ## Intellectual neighbors
 

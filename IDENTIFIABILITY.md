@@ -217,6 +217,21 @@ six pairs. The guarantee depends on the family and the available writes.
 | [26](POTENTIAL.md) | Can performance reveal the structure of the record? | From the exact optimal pair counts at every advance budget, recover the multiset of group sizes. Lamp identities remain hidden. |
 | [27](PERPLEXITY.md) | Can average log loss identify optimal action value? | It fixes accuracy in the pair task with certain or fair answers. A seven-mode noisy example breaks that implication on the same prediction target. |
 
+## When the record is a performance curve
+
+[Study 26](POTENTIAL.md) reverses the direction of inference. The reader
+now observes the optimal count of solvable pairs at successive budgets.
+The unknown is the grouping of the lamps. With nine lamps the count 12
+admits both (5,2,2) and (4,4,1). A second count of 22 excludes the latter.
+The inverse proof recovers the full size profile from the exact advance
+curve through first saturation. Permuting lamp names still leaves every
+count unchanged.
+
+This is the same record test as in Study 05. Specify what a reader sees
+and ask which claims agree across every compatible mechanism. For the
+reverse question of which actions work across those mechanisms, see
+[From recovery to control](FRAMEWORK.md#from-recovery-to-control).
+
 ## Scope and reproduction
 
 An occurrence is a specific event. A response graph summarizes several

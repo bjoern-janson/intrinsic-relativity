@@ -2,7 +2,15 @@
 
 Liquid Wood Labs · [Identifiability](IDENTIFIABILITY.md) · [Research framework](FRAMEWORK.md) · [Evidence and attribution](EVIDENCE.md) · [Study index (JSON)](studies.json)
 
-**How much of a system’s organization can a reader establish with the observations and interventions available to it?**
+**What can a reader establish from a record, and what can it do with what it knows?**
+
+Take two lamps behind a screen. A meter says they differ. You still don't know which lamp is on. To make them agree, flip the left one. To make them both dark, you need more evidence. The same record settles one decision and leaves the other open.
+
+- [Identifying a unit](IDENTIFIABILITY.md) starts with hidden feedback in a three-bit machine. How much of a boundary survives a change of instrument?
+- [Acting under uncertainty](FRAMEWORK.md#from-recovery-to-control) asks when a reader should spend its next move on learning. [Try the nine-lamp example](#what-is-the-next-measurement-worth).
+- [The philosophical argument](ARGUMENTS.md) asks what would justify counting a pattern of interactions as one point of view.
+
+## What can a reader establish?
 
 In the 768 three-bit machines allowed by Study 05, two experiments always identify at least one member of a hidden feedback pair. Naming the whole pair takes three adaptive experiments or five fixed ones. [Start with the argument](IDENTIFIABILITY.md) or run `python3 identifiability.py` for the decoder and counts.
 
@@ -16,7 +24,7 @@ Imagine a computer running a universe in which another computer runs a second un
 
 **Relative** names a question we can test. Which distinctions survive a change in what an observer can access? Here an observer can be as simple as a readout function. No experience is attributed to it by the code.
 
-The studies test which distinctions a reader can recover. None measures subjective experience. The [evidence guide](EVIDENCE.md) lists assumptions, possible counterexamples and earlier work.
+The studies test which distinctions a reader can recover and how they affect its choices. None measures subjective experience. The [evidence guide](EVIDENCE.md) lists assumptions, possible counterexamples and earlier work.
 
 **New to Liquid Wood Labs?** [What passes through, what stays?](reader/guide.md) follows one idea from a whirlpool to a listening experiment, a shared language and a rotating memory. [See how two fresh readers did](reader/README.md) on an unfamiliar case.
 
@@ -94,7 +102,33 @@ Run `python3 boundary.py` to reproduce the comparison.
 
 [Replication and rehearsal test](preparation/AUDIT.md) · [Experiment](preparation/run.py) · [Original results](preparation/results.json) · [Tests](test_preparation.py)
 
+## What changes after an encounter?
+
+A learner keeps helping a former partner. Is it following the partner's request or repeating an old action? [Study 12](MORAL.md) varies the reasons to help. [Study 13](SEVERANCE.md) changes the request. [Study 14](FORECAST.md) shows how a donor can correctly anticipate its own cost and still deliver the wrong resource.
+
+[Passage](PASSAGE.md) asks which later encounters reveal or erase a trace. [Balance](BALANCE.md) and [Exploration](EXPLORATION.md) move to groups. Agreement on a desirable outcome leaves open how to reach it, and one scheduler can reproduce the behavior of several explorers.
+
+## Can the reader arrange a better record?
+
+[Study 18](SPIN.md) separates memory inside a trial from learning across trials. In [19](VORTEX.md), a linear reader can recover either cue while struggling with their joint label. [20](PLANET.md) changes where the cues land. [21](ADAPT.md) lets a controller choose the conditions. Its advantage depends on which decoder we compare it with.
+
+In [The blind copy](BLIND.md), every single output bit can be statistically independent of every single input bit while the complete output preserves the input. [The moving question](MOVING.md) adds feedback. Two readers can decode each answer correctly and then choose different questions.
+
+## What is the next measurement worth?
+
+On nine lamps, six comparisons have already established which lamps agree within each group. One reader has groups of sizes 5, 2 and 2. Another has groups of sizes 4, 4 and 1. Both can make **12 of 36 pairs** agree for certain without another comparison.
+
+Give each reader one comparison before naming the target. Joining two groups reveals every relationship across them. The first reader adds 5 × 2 = 10 pairs. The second adds 4 × 4 = 16. **Reveal the target first** and both can solve every pair with that same budget. [Study 26](POTENTIAL.md) proves the general result and works backward from performance to group sizes.
+
+Three variations explain why a single score can mislead.
+
+- [24 · Price](FORCE.md) charges for learning and acting from one budget. Complete diagnosis can leave too few moves to use it.
+- [25 · Maintenance](COMPOUND.md) lets the lamps change. Whether sensors can share lamps affects which knowledge survives.
+- [27 · Consequences](PERPLEXITY.md) holds average prediction loss fixed. Changing the penalty for a mistake reverses which reader earns more when abstention is available.
+
 ## Twenty-eight studies
+
+[Machine-readable reading paths](studies.json) · [Index checks](test_index.py)
 
 | Study | Question | Result within the model |
 |---|---|---|

@@ -99,6 +99,68 @@ lesson for the tested pair is removed along with half the other lessons.
 
 **12.** [Skalse et al.](https://arxiv.org/abs/2203.07475) study partial identification of rewards from behavior. Here the unknown is a decision rule or its causal implementation. The finite family and trial counts are local to this study.
 
+**13–14 · What transfers after training?** Langosco et al. study
+[goal misgeneralization](https://proceedings.mlr.press/v162/langosco22a.html)
+in reinforcement learning. A related diagnostic here is to change the
+recipient's request after the donor has learned a profitable response.
+Study 13 supplies alternative features. Study 14 changes the sensor
+record and tests which action follows. These controls can reveal a
+failure to generalize without identifying a motive.
+
+**15–17 · History and coordination.** Keim et al. review
+[memory formation in matter](https://arxiv.org/abs/1810.08587).
+Study 15 assumes an initial difference and tests its later accessibility.
+Study 16 uses the improvement-path reasoning of
+[potential games](https://doi.org/10.1006/game.1996.0044).
+Bernstein, Shore and Lazer studied
+[intermittent interaction](https://pubmed.ncbi.nlm.nih.gov/30104371/)
+in human groups. Study 17 isolates the cost and timing of communication
+in a supplied search problem. Its single-scheduler control limits what
+we can infer about the number of independent decision makers.
+
+**18–21 · Where the memory lives.** [Study 18](SPIN.md#scope) identifies
+the spinor draft and equations used for its update. The
+[reservoir computing](https://www.scholarpedia.org/article/Echo_state_network)
+comparison matters because a trained readout can improve while the
+recurrent rule stays fixed. Studies 19 and 20 vary signal contact and
+which delays enter training. Study 21 calibrates the environment around
+a frozen decoder. Its separately trained specialist wins the follow-up.
+These are synthetic cue tasks.
+
+**22 · Copying.** [Formal Languages and Finite Cellular Automata](https://content.wolfram.com/sites/13/2018/02/03-1-5.pdf)
+gives prior context for the dependence of Rule 150 on ring length.
+The [copy experiment](BLIND.md) compares individual statistical clues,
+interventions on individual bits and recovery from several sites together.
+
+**23–24 · Choosing and buying evidence.** The
+[active learning survey](https://minds.wisc.edu/items/37538f44-36ae-413e-8967-e6c831e17a8e)
+by Settles describes learners choosing which examples to query.
+Study 23 asks how a display influences which questions get asked.
+Blackwell's [comparison of experiments](https://doi.org/10.1214/aoms/1177729032)
+asks when one information source is at least as useful as another
+across decision problems. Study 24 fixes a task and charges the reader
+for information from the same budget it spends on control. A reader
+free to ignore a free signal has a different decision problem.
+
+**25–26 · Marginal gains.** Golovin and Krause study
+[adaptive submodularity](https://ocs.aaai.org/Library/JAIR/Vol42/jair42-012.php),
+a diminishing-returns condition for sequential decisions. Check the
+condition before appealing to it here. A comparison between two isolated
+lamps adds one known pair. First link one of them to a third lamp and
+the very same comparison adds two. Study 26 proves the optimal merging
+rule for advance pair coverage directly by majorization. Its inverse
+requires exact optimal counts, a stronger assumption than observing a
+learner's realized scores.
+
+**27 · Prediction and action.** Feder and Merhav give
+[tight entropy and error bounds](https://cris.tau.ac.il/en/publications/relations-between-entropy-and-error-probability-2/).
+Chow studies the [tradeoff between errors and rejection](https://cir.nii.ac.jp/crid/1362825895557187200?lang=en).
+Study 27 first shows when pair perplexity determines accuracy, then
+constructs two calibrated channels whose average losses agree while
+their optimal decisions differ. Their payoff curves cross. Neither
+channel dominates the other across all decision problems. No frontier
+model is evaluated.
+
 ## Interpretation
 
 An internal value trace is an observation available to a modelled reader.

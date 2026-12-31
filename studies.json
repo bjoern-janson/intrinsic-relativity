@@ -207,7 +207,10 @@
       "results": "exploration.json",
       "assumptions": "Three paths and 24 work units. One early hint, optional reliable marker. One meeting or follow-up monitoring.",
       "result": "A single meeting after three rounds gives 330 hits in 810 worlds at unit cost. At a four-round deadline, monitoring wins at zero cost and loses at unit cost.",
-      "limit": "Supplied schedules, no learned motives. Monitoring added after initial comparison."
+      "limit": "Supplied schedules, no learned motives. Monitoring added after initial comparison.",
+      "extensions": [
+        "EXPLORATION_PLAN.md"
+      ]
     },
     {
       "id": "18",
@@ -249,7 +252,10 @@
       "assumptions": "Rotating antipodal grid, binary hemisphere exposure, four tilts, 64 ticks per turn.",
       "result": "At half a turn the fixed-vector pair score rises from 529 to 1921 of 2048 when tilt increases from 0 to 30 degrees.",
       "limit": "Designed sampling geometry. A separate readout per delay does not test transfer to unseen phases.",
-      "visual": "planet.html"
+      "visual": "planet.html",
+      "extensions": [
+        "planet.png"
+      ]
     },
     {
       "id": "21",
@@ -284,7 +290,8 @@
       "results": "moving.json",
       "assumptions": "Independent fair tables, supplied histories, calibrated probes and odd majority memory.",
       "result": "32/64 recover the table. Inverting the display only for preference updates reverses every outcome. Decoding before both updates restores every trajectory.",
-      "limit": "The preference update rule and probes are supplied. No measurement of experience or new interaction."
+      "limit": "The preference update rule and probes are supplied. No measurement of experience or new interaction.",
+      "visual": "moving.html"
     },
     {
       "id": "24",
@@ -349,5 +356,70 @@
     "results": "identification.json",
     "scope": "Cross-study framework. Numerical results use Study 05, three-bit formation promise and reset access.",
     "result": "Exactly two trials certify at least one member. Single readers at delays 2 and 3 after flipping A share one binary distinction up to complementation. Adding delay 4 as a separate reader leaves only constants."
-  }
+  },
+  "arguments": "ARGUMENTS.md",
+  "example_test": "test_example.py",
+  "reader": {
+    "guide": "reader/guide.md",
+    "protocol": "reader/README.md",
+    "baseline": "reader/baseline.txt",
+    "case": "reader/CASE.md",
+    "scoring": "reader/KEY.md",
+    "responses": [
+      "reader/answer-a.md",
+      "reader/answer-b.md"
+    ],
+    "limit": "One response per condition. Both scored 8/8 on a prompted case."
+  },
+  "reading_paths": [
+    {
+      "question": "What does a record establish about a system?",
+      "studies": [
+        "00",
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "10"
+      ]
+    },
+    {
+      "question": "How does past experience change a later response?",
+      "studies": [
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17"
+      ]
+    },
+    {
+      "question": "Which physical and learned structures preserve a distinction?",
+      "studies": [
+        "18",
+        "19",
+        "20",
+        "21",
+        "22"
+      ]
+    },
+    {
+      "question": "When is it worth learning more before acting?",
+      "studies": [
+        "23",
+        "24",
+        "25",
+        "26",
+        "27"
+      ]
+    }
+  ],
+  "index_test": "test_index.py"
 }
