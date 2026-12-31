@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daylight · Intrinsic Relativity / 20</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#070c13;color:#edece2;font:16px/1.5 system-ui}main{max-width:1180px;margin:auto;padding:2vw 4vw}header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:12px}header,footer,label,.tag{font:12px monospace;letter-spacing:1.2px;color:#a6babb}header,footer{padding:18px 0;border-bottom:1px solid #273540}section{display:grid;grid-template-columns:58% 42%;align-items:center;padding:18px 0}article{padding:14px}canvas{width:100%;display:block}h1{font:normal clamp(38px,5vw,62px)/1.04 Georgia;letter-spacing:-.04em;margin:8px 0}p{color:#b4c6cc;margin:1.2em 0}b{color:#ffb378;font-weight:500}strong{font-size:23px;font-weight:400;font-variant-numeric:tabular-nums}button{background:#122127;color:#cbdbda;border:1px solid #3c5258;padding:9px 14px;border-radius:20px;cursor:pointer;font:14px monospace}button:hover,button.active{background:#abdfd2;color:#132025}input{width:100%;accent-color:#ffb378;margin:14px 0}button:focus-visible{outline:2px solid #ffb378}#stats{border-top:1px solid #304248;margin-top:12px;padding-top:10px}small{color:#adbfbe}footer{border-top:1px solid #304248;border-bottom:none;line-height:1.6}a{color:#abdfd2}.controls{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 16px}#chart{margin:10px 0} @media(max-width:720px){section{display:block;padding:0}canvas#globe{max-width:430px;margin:auto}article{padding:0 6px}header,footer{font-size:10px}footer{margin-top:24px}}
+</style>
+<main><header><span>INTRINSIC RELATIVITY</span><span>20 / ROTATING MEMORY</span></header>
+<section><canvas id="globe" width="1200" height="1200" aria-label="Rotating planet with 64 sites. Copper points carry the first cue. Illuminated points receive the second."></canvas>
+<article><label>SPHERICAL RECEIVER</label><h1>Daylight</h1>
+<p>Sunlight writes to half the planet. The <b>first signal</b> travels with the surface. Where can the second signal meet it?</p>
+<label>AXIS TILT TOWARD THE SUN</label><div class="controls" id="tilts"></div>
+<div class="row"><button id="play">Play</button><span class="tag" id="tick"></span></div>
+<input aria-label="Delay in ticks" type="range" min="0" max="64" value="32" step="1">
+<div class="row"><small>Shared sites · including hidden side</small><strong id="sites"></strong></div>
+<div id="stats"><label>PAIR ACCURACY · EVERY 4 TICKS</label>
+<canvas id="chart" width="800" height="190" aria-label="Pair accuracy by delay, with separate readouts in mint and a shared readout in gold"></canvas>
+<div class="row"><small style="color:#abdfd2">Readout fitted at this delay</small><strong id="local"></strong></div>
+<div class="row"><small style="color:#ffb378">One readout across delays</small><strong id="pool"></strong></div>
+</div>
+<p style="font-size:13px">Pause to snap to a measured tick. Each point covers 2,048 trials. The shared readout trained at ticks 0, 8, …, 56. Surface vectors ride with the planet.</p>
+</article></section>
+<footer><span>64 SITES · 1 TURN IN 64 TICKS · 25% CHANCE</span><a href="https://github.com/bjoern-janson/intrinsic-relativity/blob/main/PLANET.md">Study notes ↗</a></footer></main>
+<script>
+const $=q=>document.querySelector(q),ctx=$('#globe').getContext('2d'),ch=$('#chart').getContext('2d'),slider=$('input'),pi=Math.PI;
+const scores={"0": [[2041, 2037], [2037, 1412], [2035, 1986], [2030, 1313], [2020, 1901], [1989, 1132], [1904, 1627], [1563, 727], [529, 507], [1379, 652], [1753, 1474], [1931, 1029], [1996, 1848], [2018, 1204], [2034, 1977], [2035, 1376], [2041, 2037]], "30": [[2039, 2033], [2034, 1706], [2036, 2018], [2031, 1103], [2024, 1988], [2009, 1517], [1975, 1930], [1959, 1379], [1921, 1898], [1885, 1370], [1955, 1907], [2006, 1512], [2020, 1997], [2028, 1567], [2032, 2022], [2036, 1676], [2039, 2033]], "60": [[2041, 2036], [2040, 2011], [2040, 2036], [2037, 1926], [2035, 2036], [2034, 1993], [2030, 2034], [2027, 1967], [2026, 2032], [2022, 1943], [2030, 2033], [2030, 2033], [2032, 2034], [2037, 1996], [2036, 2035], [2037, 2015], [2041, 2036]], "90": [[2040, 2043], [2040, 2043], [2040, 2043], [2040, 2043], [2040, 2043], [2040, 2043], [2040, 2043], [2040, 2043], [2040, 2043], [2040, 2043], [2040, 2043], [2040, 2043], [2040, 2043], [2040, 2043], [2040, 2043], [2040, 2043], [2040, 2043]]};
+const xyz=[];for(let i=0;i<32;i++){let z=(i+.5)/32,p=pi*(3-Math.sqrt(5))*i+.13,r=Math.sqrt(1-z*z);xyz.push([r*Math.cos(p),r*Math.sin(p),z])}
+xyz.push(...xyz.map(v=>v.map(a=>-a)));
+let tilt=30,time=32,id=null,begin;
+function project([x,y,z],t){
+ let theta=t*pi/32,a=tilt*pi/180,u=x*Math.cos(theta)-y*Math.sin(theta);
+ return [-(u*Math.cos(a)+z*Math.sin(a)),u*Math.sin(a)-z*Math.cos(a),x*Math.sin(theta)+y*Math.cos(theta)]
+}
+function dot(x,y,r,color){ctx.beginPath();ctx.arc(x,y,r,0,2*pi);ctx.fillStyle=color;ctx.fill()}
+function curve(fn,n,style,w){
+ ctx.beginPath();let last=false;
+ for(let i=0;i<=n;i++){let [x,y,z]=fn(i/n);
+ if(z>0){if(last)ctx.lineTo(215*x,215*y);else ctx.moveTo(215*x,215*y)}
+ last=z>0}ctx.strokeStyle=style;ctx.lineWidth=w;ctx.stroke()
+}
+function draw(t){
+ time=t;slider.value=Math.round(t);ctx.setTransform(2,0,0,2,600,600);
+ ctx.fillStyle='#070c13';ctx.fillRect(-300,-300,600,600);
+ for(let i=0;i<500;i++)dot(295*Math.sin(i*238.4),292*Math.sin(i*1353.55),i%7===0?1:.5,'#b7d5e03e');
+ let glow=ctx.createRadialGradient(0,0,203,0,0,263);glow.addColorStop(0,'#69ccdf77');glow.addColorStop(.33,'#4890b52a');glow.addColorStop(1,'#070c1300');dot(0,0,264,glow);
+ let dark=ctx.createRadialGradient(-175,-80,10,0,0,216);dark.addColorStop(0,'#23575f');dark.addColorStop(.85,'#0c1826');dark.addColorStop(1,'#172f44');dot(0,0,215,dark);
+ let day=ctx.createLinearGradient(-215,0,0,0);['#d8fbec','#66a6a8','#356f80','#214f63','#152d40'].forEach((s,i)=>day.addColorStop([0,.045,.4,.7,1][i],s));
+ ctx.beginPath();ctx.arc(0,0,215,pi/2,1.5*pi);ctx.fillStyle=day;ctx.fill();
+ for(let i=-8;i<=8;i++){let a=pi*i/18;
+ curve(u=>project([Math.cos(a)*Math.cos(2*pi*u),Math.cos(a)*Math.sin(2*pi*u),Math.sin(a)],t),180,i===0?'#abdfd299':'#96dce03a',i===0?1.2:.65)}
+ for(let i=0;i<24;i++){let a=pi*i/12;
+ curve(u=>project([Math.sin(pi*u)*Math.cos(a),Math.sin(pi*u)*Math.sin(a),Math.cos(pi*u)],t),90,'#96dce03a',.65)}
+ let axis=project([0,0,1],t);ctx.setLineDash([4,5]);ctx.strokeStyle='#e2f1e98c';ctx.beginPath();ctx.moveTo(-256*axis[0],-256*axis[1]);ctx.lineTo(256*axis[0],256*axis[1]);ctx.stroke();ctx.setLineDash([]);
+ ctx.font='12px monospace';ctx.fillStyle='#afcace';ctx.textAlign='center';ctx.fillText('N',axis[0]*270,axis[1]*270+4);
+ let overlap=0;
+ for(let v of xyz){
+ let [x,y,z]=project(v,t),first=project(v,0)[0]<0;
+ if(first&&x<0)overlap++;
+ if(z<0)continue;
+ let col=first?'#ffb378':'#a3d8e6';
+ curve(u=>project(v,t-3+3*u),14,first?'#ffb37888':'#97cedb66',1.8);
+ if(x<0)dot(215*x,215*y,8,'#dafff3');
+ dot(215*x,215*y,6,'#08141e');dot(215*x,215*y,4,col)}
+ ctx.fillStyle='#a1bec5';ctx.fillText('DAY',-112,262);ctx.fillText('NIGHT',112,262);
+ $('#sites').textContent=overlap+' / 32';$('#tick').textContent='DELAY   '+Math.round(t)+' / 64';
+ ch.setTransform(2,0,0,2,0,0);ch.clearRect(0,0,400,95);
+ for(let [a,b,c,d] of [[8,65,392,65],[8+t*6,2,8+t*6,82]]){ch.strokeStyle='#586778';ch.lineWidth=1;ch.beginPath();ch.moveTo(a,b);ch.lineTo(c,d);ch.stroke()}
+ for(let j of [1,0]){let color=j?'#ffb378':'#abdfd2';
+ ch.beginPath();scores[tilt].forEach((v,i)=>ch.lineTo(8+24*i,85-80*v[j]/2048));ch.strokeStyle=color;ch.lineWidth=2;ch.stroke();
+ scores[tilt].forEach((v,i)=>{ch.beginPath();ch.arc(8+24*i,85-80*v[j]/2048,2.6,0,pi*2);ch.fillStyle=color;ch.fill()});
+ $(j?'#pool':'#local').textContent=t%4===0?(scores[tilt][t/4][j]*100/2048).toFixed(2)+'%':'—'}
+ document.querySelectorAll('#tilts button').forEach(el=>el.classList.toggle('active',parseInt(el.textContent)===tilt))
+}
+function stop(){cancelAnimationFrame(id);id=null;$('#play').textContent='Play'}
+function frame(now){let t=Math.min(64,(now-begin)/220);draw(t);if(t===64)stop();else id=requestAnimationFrame(frame)}
+$('#play').onclick=()=>{if(id){stop();draw(4*Math.round(time/4));return}begin=performance.now()-(time%64)*220;$('#play').textContent='Pause';id=requestAnimationFrame(frame)};
+slider.oninput=()=>{stop();draw(+slider.value)};slider.onchange=()=>draw(4*Math.round(+slider.value/4));
+for(let k of [0,30,60,90]){let el=document.createElement('button');el.textContent=k+'°';el.onclick=()=>{tilt=k;draw(time)};$('#tilts').append(el)}
+draw(32);
+</script></html>

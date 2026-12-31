@@ -35,7 +35,7 @@ Both readers know the rule. They want to recover the last input after the machin
 
 The machine responded differently to the two possible inputs in either starting state. What changed between readers was access to history. An observer can miss a distinction the machine is sensitive to.
 
-Run from the repository root with Python 3.10+. Studies 00–10 and 12–17 use the standard library. Studies 11, 18 and 19 require NumPy and their tests skip when NumPy is absent. Study 11’s [recorded training runs](preparation/AUDIT.md#reproduce) used Python 3.12.16 and NumPy 2.3.5. Exact replay can depend on the numerical platform.
+Run from the repository root with Python 3.10+. Studies 00–10 and 12–17 use the standard library. Studies 11 and 18–20 require NumPy and their tests skip when NumPy is absent. Study 11’s [recorded training runs](preparation/AUDIT.md#reproduce) used Python 3.12.16 and NumPy 2.3.5. Exact replay can depend on the numerical platform.
 
 ```sh
 python3 example.py
@@ -92,7 +92,7 @@ Run `python3 boundary.py` to reproduce the comparison.
 
 [Replication and rehearsal test](preparation/AUDIT.md) · [Experiment](preparation/run.py) · [Original results](preparation/results.json) · [Tests](test_preparation.py)
 
-## Twenty studies
+## Twenty-one studies
 
 | Study | Question | Result within the model |
 |---|---|---|
@@ -116,6 +116,7 @@ Run `python3 boundary.py` to reproduce the comparison.
 | [17 · Exploration](EXPLORATION.md) | When should a shared lead redirect everyone? | At a four-round deadline, monitoring beats one meeting when free and loses when each report costs one unit. |
 | [18 · Spherical memory](SPIN.md) | Where does memory persist? | A spherical reservoir beats one normalized control on noisy pairs. Explicit two-cue products win. Readout statistics persist across resets. |
 | [19 · Vortex](VORTEX.md) | Can a cue remain readable while its interaction disappears? | Both identities decode perfectly at 32 ticks, yet pair accuracy is 24.22%. Reuniting them on the rim at 64 ticks restores 98.19%. |
+| [20 · Daylight](PLANET.md) | Can a spinning sphere keep two cues in contact? | Tilting the axis from 0° to 30° leaves ten shared sites at half a turn. Pair accuracy rises from 25.83% to 93.80%. |
 
 [Which claims survive the whirlpool analogy?](ARGUMENTS.md) compares the philosophical proposals with prior work, counterexamples and the limits of these experiments.
 
