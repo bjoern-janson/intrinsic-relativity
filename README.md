@@ -18,6 +18,8 @@ Imagine a computer running a universe in which another computer runs a second un
 
 The studies test which distinctions a reader can recover. None measures subjective experience. The [evidence guide](EVIDENCE.md) lists assumptions, possible counterexamples and earlier work.
 
+**New to Liquid Wood Labs?** [What passes through, what stays?](reader/guide.md) follows one idea from a whirlpool to a listening experiment, a shared language and a rotating memory. [See how two fresh readers did](reader/README.md) on an unfamiliar case.
+
 ## One machine, two readers
 
 A machine starts in A. Each row says where it goes next.

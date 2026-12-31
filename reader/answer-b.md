@@ -1,0 +1,7 @@
+Press then Turn distinguishes the saved hands. Assuming the demonstration was the only difference between workshops, it changed how the exposed hand responds after the visitor left. The displays tell us neither whether any visitor material remains nor whether the hand learned the gesture itself.
+
+Turn then Press leaves both displays gray. Turn could put both hands into a temporary lockout while preserving an exposure flag. Press could clear the lockout and arm the display. From fresh copies, try **Turn, Press, Turn**. This mechanism predicts blue on the final Turn for the exposed hand and gray for the control. A permanent wipe predicts identical colors throughout. Another match would leave longer sequences untested.
+
+Following **“When can you tell?”**, obtain the complete transition and display rules for both finite machines. Starting with the pair of states after Turn, try every allowed command from every reachable pair. If no displays ever differ, the distinction is permanently inaccessible through these displays. Internal differences could remain.
+
+Following **“Can somebody else pick up the word?”**, pit a color-name mimic against a learner who knows how the gesture changes a scene. Choose unfamiliar starting scenes where repeating the demonstrated final colors conflicts with applying the gesture. Have the second workshop perform it before revealing the first workshop’s results. Consistent success supports a shared convention while leaving shared experience open.

@@ -1,0 +1,56 @@
+# Intrinsic Relativity
+
+Liquid Wood Labs · [Identifiability](IDENTIFIABILITY.md) · [Research framework](FRAMEWORK.md) · [Evidence and attribution](EVIDENCE.md) · [Study index (JSON)](studies.json)
+
+**How much of a system’s organization can a reader establish with the observations and interventions available to it?**
+
+In the 768 three-bit machines allowed by Study 05, two experiments always identify at least one member of a hidden feedback pair. Naming the whole pair takes three adaptive experiments or five fixed ones. [Start with the argument](IDENTIFIABILITY.md) or run `python3 identifiability.py` for the decoder and counts.
+
+We evaluate proposed ways of identifying units. [What survives a change of display?](INVARIANTS.md) gives a complete classification for reversible rules under Study 06's display constraints and describes exactly which channel groupings remain after partial calibration.
+
+The motivating question is philosophical. If every physical interaction has an experiential aspect, what makes some interactions belong to the same point of view?
+
+Imagine a computer running a universe in which another computer runs a second universe. We can describe one physical process at three levels. How many witnesses have we described? What would justify counting them separately?
+
+**Intrinsic** names a hypothesis. We call the experiential aspect of physical interaction *witnessing*. A *witness* would be a distinct, unified perspective. Whether witnessing requires a witness is open.
+
+**Relative** names a question we can test. Which distinctions survive a change in what an observer can access? Here an observer can be as simple as a readout function. No experience is attributed to it by the code.
+
+The studies test which distinctions a reader can recover. None measures subjective experience. The [evidence guide](EVIDENCE.md) lists assumptions, possible counterexamples and earlier work.
+
+# Utterance · A first model for inventing language
+
+[Utterance v0.5 · The Mirror](v05/README.md) tests simultaneous learning with private views and includes a MusicTax ledger audit.
+[Utterance v0.4 · The stranger without a name](v04/README.md) removes partner identities and tests anonymous adaptation.
+[Utterance v0.3 · Babel](v03/README.md) tests stranger adaptation and partner memory.
+[Utterance v0.2 · Before language](v02/README.md) tests communication without the shared transformation class.
+Two agents must tell each other how to change a scene. They see the same four lamps through different private wiring and polarity. They can demonstrate a change in a jointly observed scene. They start without shared words or a translation between their displays.
+
+Run with Python 3.12 and no packages.
+
+```sh
+python3 speak.py
+python3 speak.py 0110 bona tesu
+python3 run.py > /tmp/utterance.json
+python3 dialect.py > /tmp/dialect.json
+python3 check.py
+```
+
+## The first conversation
+
+In seed zero A coined **tesu**. B coined **bone**. Together these two changes can express all 384 possible rearrangements and independent inversions. The agents learned each other's order in two more lessons. On B's display, starting from 0000, A's message *tesu bone* gives 1011 and *bone tesu* gives 1101. In a later compression task, A defined **bona** as *bone tesu bone*. The meaning holds across all 16 starting scenes.
+
+## What was supplied
+
+The model is symbolic. I supplied the 384 candidate transformations in local coordinates, an inventory of possible sounds, turn taking, shared attention, a reliable demonstration channel, and the idea that sentences apply transformations in one of two orders. Each speaker's order is randomly fixed. Each listener infers it. The model learns the lexicon, conventions for interpretation, and a useful abbreviation. It does not discover the category of verbs or the idea of composition. The spellings are random labels and have no intended English meaning.
+
+# What does one recording leave in the next?
+
+[Sequencing](SEQUENCING.md) · [Study 15 in Intrinsic Relativity](https://github.com/bjoern-janson/intrinsic-relativity/blob/7edf0c3fe19f3fc4a82a6e55e8a0847520b70708/PASSAGE.md)
+
+A recording can matter in three places. It may change what you feel while
+it plays, leave something recognizable after it ends, or change what you
+hear in a later recording. A remembered hook and a changed response can
+come apart. The third possibility gives sequencing a particularly useful
+question. **Can two identical transitions land differently because of
+what happened two songs earlier?**
